@@ -1,14 +1,4 @@
 node_modules/
-.wrangler/
+workerd.exe
 *.log
-tmp/
-knox/
-knoxdemand/
-__pycache__/
-.gitignore
-*.pyc
-search2.json
-
-# Cloudflare Pages deploy artifacts
-wrangler.toml
-
+.DS_Store
