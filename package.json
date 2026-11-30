@@ -1,0 +1,23 @@
+{
+  "name": "knox",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Aluminary/knox-demand.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Aluminary/knox-demand/issues"
+  },
+  "homepage": "https://github.com/Aluminary/knox-demand#readme",
+  "description": "",
+  "dependencies": {
+    "wrangler": "^4.169.1"
+  }
+}
