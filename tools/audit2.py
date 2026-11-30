@@ -75,22 +75,21 @@ def main():
     print(f"Audit started: {total} pages", flush=True)
 
     results = []
-    missing_index = []
-    workers = 16
+    total_200 = 0
+    missing_fetch = []
+    incomplete = []
     batch_size = 50
 
     for start in range(0, total, batch_size):
         batch = pages[start:start+batch_size]
-        batch_results = []
         for p in batch:
             slug = p.get("slug", "")
-            success, html = fetch_page(slug)
-            if success != 0:
-                missing_index.append(slug)
-                batch_results.append((slug, "ERR", "", "", "", "", "NOT FETCHABLE"))
+            status, html = fetch_page(slug)
+            if status != 200:
+                missing_fetch.append(slug)
+                results.append((slug, status, "", "", "", "", "NOT FETCHABLE"))
                 continue
             title, h1, meta_desc, schema = extract_fields(html)
-            status = "OK" if 200 <= success < 400 else "HTTP_ERR"
             missing = ""
             if not title:
                 missing += "TITLE "
@@ -101,9 +100,9 @@ def main():
             if schema == "MISSING":
                 missing += "SCHEMA "
             if missing:
+                incomplete.append(slug)
                 status = "INCOMPLETE"
-            batch_results.append((slug, success, title, h1, meta_desc, schema, missing.strip() if missing else "OK"))
-        results.extend(batch_results)
+            results.append((slug, status, title, h1, meta_desc, schema, missing.strip() if missing else "OK"))
         print(f"  {start+len(batch)}/{total} ... {len(results)} records", flush=True)
 
     # Write CSV with proper quoting
@@ -113,10 +112,10 @@ def main():
             f.write(",".join(str(c) for c in row) + "\n")
 
     ok_count = sum(1 for r in results if r[6] == "OK" and str(r[1]) == "200")
+    total_200 = sum(1 for r in results if str(r[1]) == "200")
     incomplete = [r for r in results if r[6] != ""]
     err_count = sum(1 for r in results if r[6] == "NOT FETCHABLE")
     http_err = [r for r in results if r[6] == "NOT FETCHABLE"]
-    total_200 = sum(1 for r in results if str(r[1]) == "200")
 
     print(f"\n=== SUMMARY ===")
     print(f"Total pages checked: {len(results)}")
