@@ -5,18 +5,18 @@ Disallow: /templates/
 Disallow: /generate_pages.py
 Disallow: /keywords.txt
 
-Sitemap: https://a2d8cfc8.knox-demand.pages.dev/sitemap.xml
+Sitemap: https://3cae537a.knox-demand.pages.dev/sitemap.xml
 
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-fix.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-garden.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-winter.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-safety.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-pest.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-hvac.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-roof.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-plumbing.png
-Image: https://a2d8cfc8.knox-demand.pages.dev/shape-home-electrical.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-fix.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-garden.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-winter.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-safety.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-pest.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-hvac.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-roof.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-plumbing.png
+Image: https://3cae537a.knox-demand.pages.dev/shape-home-electrical.png
 
 Priority: / (priority: 1.0)
 Priority: /index.html (priority: 1.0)
