@@ -7,8 +7,10 @@ import subprocess
 import sys
 
 BASE = "https://5cd66aa1.knox-demand.pages.dev"
-INDEX = "/c/Users/Nathans first comput/knox/tools/search-index.json"
-OUT = "/c/Users/Nathans first comput/knox/tools/audit_results.csv"
+# Use the directory of this script as the base for local files
+SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+INDEX = os.path.join(SCRIPT_DIR, "search-index.json")
+OUT = os.path.join(SCRIPT_DIR, "audit_results.csv")
 
 def extract_fields(html):
     title = ""
@@ -40,12 +42,26 @@ def extract_fields(html):
 def fetch_page(slug):
     url = BASE + "/" + slug
     try:
+        # First, get HTTP status code using -D - (dump headers)
         r = subprocess.run(
+            ["curl", "-sL", "--max-time", "10", "-D", "-", "-o", "/dev/null", url],
+            capture_output=True, timeout=15
+        )
+        # Parse HTTP status from headers
+        status = 0
+        header_out = r.stdout.decode("utf-8", errors="replace")
+        for line in header_out.split("\n"):
+            if line.startswith("HTTP/"):
+                parts = line.split()
+                if len(parts) >= 2:
+                    status = int(parts[1])
+                break
+        # Now fetch the actual content
+        r2 = subprocess.run(
             ["curl", "-sL", "--max-time", "10", url],
             capture_output=True, timeout=15
         )
-        status = r.returncode
-        html = r.stdout.decode("utf-8", errors="replace") if r.returncode == 0 else ""
+        html = r2.stdout.decode("utf-8", errors="replace") if r2.returncode == 0 else ""
         return status, html
     except Exception:
         return 0, ""
@@ -94,25 +110,27 @@ def main():
     with open(OUT, "w") as f:
         f.write("Page,HTTP,Title,H1,Meta,Schema,Status\n")
         for row in results:
-            f.write(",".join(row) + "\n")
+            f.write(",".join(str(c) for c in row) + "\n")
 
-    ok_count = sum(1 for r in results if r[6] == "OK" and r[1] == 200)
+    ok_count = sum(1 for r in results if r[6] == "OK" and str(r[1]) == "200")
     incomplete = [r for r in results if r[6] != ""]
-    err_count = sum(1 for r in results if r[1] == "ERR")
-    http_err = [r for r in results if r[1] == "HTTP_ERR"]
+    err_count = sum(1 for r in results if r[6] == "NOT FETCHABLE")
+    http_err = [r for r in results if r[6] == "NOT FETCHABLE"]
+    total_200 = sum(1 for r in results if str(r[1]) == "200")
 
     print(f"\n=== SUMMARY ===")
     print(f"Total pages checked: {len(results)}")
-    print(f"OK: {ok_count}")
+    print(f"Pages with HTTP 200: {total_200}")
+    print(f"OK (complete): {ok_count}")
     print(f"Incomplete: {len(incomplete)}")
-    print(f"Connection errors: {len(err_count)}")
-    print(f"HTTP errors: {len(http_err)}")
+    print(f"Connection errors: {err_count}")
+    print(f"Fetch failures: {len(http_err)}")
     if incomplete:
         print(f"\nIncomplete pages ({len(incomplete)}):")
         for r in incomplete[:50]:
             print(f"  {r[0]}: {r[6]}")
     if http_err:
-        print(f"\nHTTP error pages ({len(http_err)}):")
+        print(f"\nFetch failure pages ({len(http_err)}):")
         for r in http_err[:20]:
             print(f"  {r[0]}: {r[1]}")
     print(f"\nResults written to {OUT}")
