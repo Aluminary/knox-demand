@@ -1,6 +1,6 @@
 import json, re, subprocess, html as h
 
-BASE = "https://5cd66aa1.knox-demand.pages.dev"
+BASE = "https://3cae537a.knox-demand.pages.dev"
 
 with open('C:/Users/Nathans first comput/knox/search-index.json') as f:
     data = json.load(f)
