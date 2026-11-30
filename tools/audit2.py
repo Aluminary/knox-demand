@@ -112,26 +112,32 @@ def main():
             f.write(",".join(str(c) for c in row) + "\n")
 
     ok_count = sum(1 for r in results if r[6] == "OK" and str(r[1]) == "200")
+    incomplete_pages = [r for r in results if str(r[1]) == "200" and r[6] != "OK"]
+    http_err_pages = [r for r in results if str(r[1]) != "200" and r[6] != "NOT FETCHABLE"]
     total_200 = sum(1 for r in results if str(r[1]) == "200")
-    incomplete = [r for r in results if r[6] != ""]
-    err_count = sum(1 for r in results if r[6] == "NOT FETCHABLE")
-    http_err = [r for r in results if r[6] == "NOT FETCHABLE"]
+    missing_meta = [r for r in results if r[6] == "META"]
+    missing_h1 = [r for r in results if r[6] == "H1"]
+    missing_schema = [r for r in results if r[6] == "SCHEMA"]
 
     print(f"\n=== SUMMARY ===")
     print(f"Total pages checked: {len(results)}")
     print(f"Pages with HTTP 200: {total_200}")
     print(f"OK (complete): {ok_count}")
-    print(f"Incomplete: {len(incomplete)}")
-    print(f"Connection errors: {err_count}")
-    print(f"Fetch failures: {len(http_err)}")
-    if incomplete:
-        print(f"\nIncomplete pages ({len(incomplete)}):")
-        for r in incomplete[:50]:
+    print(f"Incomplete (HTTP 200, missing fields): {len(incomplete_pages)}")
+    print(f"Connection errors: {len(http_err_pages)}")
+    print(f"NOT FETCHABLE: {sum(1 for r in results if r[6] == 'NOT FETCHABLE')}")
+    if missing_meta:
+        print(f"\nMissing Meta Description: {len(missing_meta)}")
+        for r in missing_meta[:20]:
             print(f"  {r[0]}: {r[6]}")
-    if http_err:
-        print(f"\nFetch failure pages ({len(http_err)}):")
-        for r in http_err[:20]:
-            print(f"  {r[0]}: {r[1]}")
+    if missing_h1:
+        print(f"\nMissing H1: {len(missing_h1)}")
+        for r in missing_h1[:20]:
+            print(f"  {r[0]}: {r[6]}")
+    if missing_schema:
+        print(f"\nMissing JSON-LD Schema: {len(missing_schema)}")
+        for r in missing_schema[:20]:
+            print(f"  {r[0]}: {r[6]}")
     print(f"\nResults written to {OUT}")
     return 0
 
