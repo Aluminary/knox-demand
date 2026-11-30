@@ -42,21 +42,21 @@ def extract_fields(html):
 def fetch_page(slug):
     url = BASE + "/" + slug
     try:
-        # First, get HTTP status code using -D - (dump headers)
+        # First, get HTTP status code using -D - (dump headers) with -L to follow redirects
         r = subprocess.run(
             ["curl", "-sL", "--max-time", "10", "-D", "-", "-o", "/dev/null", url],
             capture_output=True, timeout=15
         )
-        # Parse HTTP status from headers
+        # Parse HTTP status from headers (get the LAST status, after redirects)
         status = 0
         header_out = r.stdout.decode("utf-8", errors="replace")
-        for line in header_out.split("\n"):
+        for line in reversed(header_out.split("\n")):
             if line.startswith("HTTP/"):
                 parts = line.split()
                 if len(parts) >= 2:
                     status = int(parts[1])
                 break
-        # Now fetch the actual content
+        # Now fetch the actual content (with -L to follow redirects)
         r2 = subprocess.run(
             ["curl", "-sL", "--max-time", "10", url],
             capture_output=True, timeout=15
