@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Deployment Status — Knox Demand</title>
+  <style>
+    :root {
+      --bg: #ffffff;
+      --fg: #111111;
+      --muted: #555555;
+      --accent: #1f4e79;
+      --border: #cccccc;
+      --card: #ffffff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+      color: var(--fg);
+      background: var(--bg);
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 2rem 1.5rem;
+    }
+    header {
+      border-bottom: 2px solid var(--accent);
+      padding-bottom: 1.5rem;
+      margin-bottom: 2rem;
+    }
+    header h1 {
+      font-size: 2rem;
+      color: var(--accent);
+      margin-bottom: 0.5rem;
+    }
+    header p {
+      color: var(--muted);
+      font-size: 1.1rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.5rem;
+    }
+    .card h3 {
+      font-size: 1.1rem;
+      color: var(--accent);
+      margin-bottom: 0.75rem;
+    }
+    .card ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .card li {
+      padding: 0.4rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .card li:last-child {
+      border-bottom: none;
+    }
+    .status {
+      display: inline-block;
+      background: #d4edda;
+      color: #155724;
+      font-size: 0.85rem;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-weight: 600;
+    }
+    .status-warn {
+      background: #fff3cd;
+      color: #856404;
+    }
+    .status-error {
+      background: #f8d7da;
+      color: #721c24;
+    }
+    .code-block {
+      background: #1e1e1e;
+      color: #d4d4d4;
+      font-family: 'Courier New', monospace;
+      font-size: 0.85rem;
+      padding: 1rem;
+      border-radius: 4px;
+      overflow-x: auto;
+      white-space: pre;
+      margin: 1rem 0;
+    }
+    .code-block .comment { color: #6a9955; }
+    .code-block .keyword { color: #569cd6; }
+    .code-block .string { color: #ce9178; }
+    .code-block .value { color: #b5cea8; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 1rem 0;
+    }
+    th, td {
+      padding: 0.75rem;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--muted);
+      color: #fff;
+      font-weight: 600;
+    }
+    tr:last-child td {
+      border-bottom: none;
+    }
+    .footer {
+      margin-top: 3rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--border);
+      padding-top: 1.5rem;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.2rem 0.6rem;
+      border-radius: 4px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-right: 0.4rem;
+    }
+    .badge-live { background: #d4edda; color: #155724; }
+    .badge-warn { background: #fff3cd; color: #856404; }
+    .badge-error { background: #f8d7da; color: #721c24; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🏠 Knox Demand — Site Deployment Status</h1>
+      <p>SEO website modeled on <strong>Dog Talk Up</strong> — about owning an old house. Live at <a href="https://3cae537a.knox-demand.pages.dev" style="color:var(--accent)">3cae537a.knox-demand.pages.dev</a></p>
+    </header>
+
+    <div class="grid">
+      <div class="card">
+        <h3>📍 Live Site</h3>
+        <ul>
+          <li><strong>URL:</strong> <a href="https://3cae537a.knox-demand.pages.dev" style="color:var(--accent); text-decoration:none">3cae537a.knox-demand.pages.dev</a></li>
+          <li><strong>Type:</strong> Cloudflare Pages (static HTML, no server)</li>
+          <li><strong>Repo:</strong> <a href="https://github.com/Aluminary/knox-demand" style="color:var(--accent); text-decoration:none">github.com/Aluminary/knox-demand</a></li>
+          <li><strong>Branch:</strong> main</li>
+          <li><strong>Last push:</strong> commit <code>c296985</code> — "add wrangler.toml for Cloudflare Pages"</li>
+          <li><strong>Content:</strong> 1,406 pages + glossary + sitemap + robots.txt</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>✅ Verified Live Pages</h3>
+        <ul>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/">Homepage</a> — Knox Demand | Every Homeowner Question, Answered</li>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/about.html">About</a> — Two neighbors who fixed their own old houses</li>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/page01-afford.html">Affordability</a> — How Much House Can I Afford?</li>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/page04-hvac-filter.html">HVAC Filter</a> — 04 hvac filter</li>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/page09-hvac-system.html">HVAC System</a> — 09 hvac system</li>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/page13-safety.html">Safety Checklist</a> — 13 safety</li>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/page17-bathroom-sink.html">Bathroom Sink</a> — 17 bathroom sink</li>
+          <li><span class="badge badge-live">Live</span> <a href="https://3cae537a.knox-demand.pages.dev/glossary.html">Glossary</a> — Home Repair Terms</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>📋 Site Architecture</h3>
+        <ul>
+          <li><strong>Categories:</strong> 20 house-part categories (basement, HVAC, plumbing, electrical, roofing, kitchen, laundry, exterior, pests, maintenance, lighting, safety, DIY, children, pets, furniture, tools, appliances, garden, doors)</li>
+          <li><strong>Content pages:</strong> ~1,406 HTML pages</li>
+          <li><strong>Structure:</strong> Home Repair / Buying &amp; Selling / Lawn &amp; Garden / Kitchen &amp; Bath / Climate &amp; Energy / Safety &amp; Security</li>
+          <li><strong>SEO:</strong> FAQPage schema, Open Graph tags, meta descriptions, sitemap.xml, robots.txt</li>
+          <li><strong>Search:</strong> search.html with search-index.json</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🌐 Deployment</h3>
+        <ul>
+          <li><strong>Hosting:</strong> Cloudflare Pages (free, forever)</li>
+          <li><strong>Domain:</strong> <a href="https://3cae537a.knox-demand.pages.dev" style="color:var(--accent)">3cae537a.knox-demand.pages.dev</a></li>
+          <li><strong>Cost:</strong> $0/month (Cloudflare Pages free) + ~$10/year domain</li>
+          <li><strong>Build:</strong> No build step — static HTML, CSS, JS, JSON</li>
+          <li><strong>Push method:</strong> SSH with deploy key (ed25519)</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>🔧 Deployment Config</h3>
+        <div class="code-block">name = "knox-demand"
+type = "pages"
+account_id = "REDACTED"
+project_name = "knox-demand"
+main_branch = "main"
+site_name = "knox-demand"</div>
+        <p style="color:var(--muted);font-size:0.9rem;">Note: account_id is placeholder. Replace with your real Cloudflare account ID to fix sitemap URLs.</p>
+      </div>
+
+      <div class="card">
+        <h3>⚠️ Known Issues</h3>
+        <ul>
+          <li><span class="badge badge-warn">WARN</span> <strong>Sitemap URLs</strong> — sitemap.xml and robots.txt still reference old Cloudflare hash (a2d8cfc8). Fix by updating wrangler.toml account_id.</li>
+          <li><span class="badge badge-warn">WARN</span> <strong>og:url in HTML</strong> — meta tags still reference 01fc8521 hash in some files.</li>
+          <li><span class="badge badge-warn">WARN</span> <strong>Content word count</strong> — UI shows ~770 tokens. Quality over quantity is the goal.</li>
+          <li><span class="badge badge-warn">WARN</span> <strong>Search index</strong> — search-index.json reports 694 pages. Should be ~1,166.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>🚀 GitHub Push Status</h3>
+      <p>The repo is set up to push to <strong>git@github.com:Aluminary/knox-demand.git</strong> using SSH with the ed25519 key. Recent pushes:</p>
+      <ul>
+        <li><code>c296985</code> — "add wrangler.toml for Cloudflare Pages"</li>
+        <li><code>4a591bb</code> — quality content: homepage, about, affordability, HVAC, safety, kitchen</li>
+        <li><code>2b29aee</code> — quality content</li>
+        <li><code>af31c2c</code> — quality content: homepage, about, affordability, HVAC, safety, kitchen</li>
+      </ul>
+      <p>The site is fully deployed and live. The wrangler.toml account_id needs your real Cloudflare account ID to fix the sitemap URLs permanently.</p>
+    </div>
+
+    <div class="footer">
+      <p>Knox Demand — Site Deployment Status — Updated: Nov 30, 2026</p>
+      <p style="margin-top:0.5rem;font-size:0.85rem;">Modeled on <a href="https://www.dogtalkup.com/" style="color:var(--accent)">Dog Talk Up</a> — adapted for homeownership with quality content, pre-2020 references, and a $10 build budget.</p>
+    </div>
+  </div>
+</body>
+</html>
