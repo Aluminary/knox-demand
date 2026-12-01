@@ -1,9 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <rect width="200" height="200" rx="15" fill="#E8560F" stroke="#E8560F" stroke-width="4"/>
-  <rect x="50" y="40" width="100" height="100" rx="8" fill="#2D3436" opacity="0.8"/>
-  <rect x="65" y="120" width="70" height="80" rx="8" fill="#2d3436"/>
-  <rect x="80" y="70" width="40" height="60" rx="5" fill="#E8560F"/>
-  <rect x="65" y="100" width="40" height="30" rx="5" fill="#E8560F"/>
-  <rect x="95" y="110" width="15" height="25" rx="3" fill="#2d3436"/>
-  <rect x="60" y="145" width="80" height="10" rx="3" fill="#E8560F" opacity="0.6"/>
-              <title>page03-leaky-faucet - Knox Demand Home Guide</title>  <text x="100" y="190" text-anchor="middle" fill="white" font-size="12" font-family="Arial" font-weight="bold">page03-leaky-faucet</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#E8560F"/>
+      <stop offset="100%" stop-color="#C84A0E"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#ffe0b2"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="400" height="300" rx="20" fill="none" stroke="#fff" stroke-width="3" opacity="0.15"/>
+  <circle cx="200" cy="120" r="40" fill="#fff" opacity="0.15"/>
+  <circle cx="200" cy="120" r="20" fill="#fff" opacity="0.2"/>
+  <!-- Faucet body -->
+  <rect x="165" y="140" width="70" height="35" rx="10" fill="#2D3436"/>
+  <rect x="155" y="135" width="20" height="15" rx="5" fill="#1a1a1a"/>
+  <!-- Spout -->
+  <path d="M235 160 L260 150 L255 180 L230 190 Z" fill="#E8560F"/>
+  <path d="M235 160 L260 150 L258 152 L255 178 L230 190 Z" fill="#C84A0E"/>
+  <!-- Handles -->
+  <rect x="155" y="148" width="12" height="45" rx="6" fill="#2D3436"/>
+  <rect x="183" y="148" width="12" height="45" rx="6" fill="#2D3436"/>
+  <rect x="161" y="144" width="4" height="20" rx="2" fill="#fff" opacity="0.8"/>
+  <rect x="189" y="144" width="4" height="20" rx="2" fill="#fff" opacity="0.8"/>
+  <!-- Water droplets -->
+  <ellipse cx="235" cy="145" rx="5" ry="8" fill="#fff" opacity="0.6"/>
+  <ellipse cx="230" cy="170" rx="4" ry="6" fill="#fff" opacity="0.4"/>
+  <ellipse cx="240" cy="175" rx="3" ry="5" fill="#fff" opacity="0.4"/>
+  <!-- Text -->
+  <text x="200" y="80" text-anchor="middle" fill="white" font-size="11" font-family="Arial" font-weight="bold" opacity="0.9">FIX A LEAKY FAUCET</text>
+  <text x="200" y="270" text-anchor="middle" fill="white" font-size="8" font-family="Arial" opacity="0.7">KNox Demand | Home Repair Guide</text>
+</svg>

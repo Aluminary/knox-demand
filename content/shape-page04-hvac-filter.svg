@@ -1,9 +1,27 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
-  <rect width="200" height="200" rx="15" fill="#7B2CBF" stroke="#E8560F" stroke-width="4"/>
-  <rect x="30" y="40" width="140" height="120" rx="8" fill="#2D3436" opacity="0.7"/>
-  <rect x="40" y="100" width="60" height="40" rx="5" fill="#E8560F"/>
-  <rect x="100" y="100" width="60" height="40" rx="5" fill="#E8560F"/>
-  <rect x="50" y="150" width="100" height="10" rx="3" fill="#2d3436"/>
-  <circle cx="70" cy="70" r="10" fill="#00B4D8"/>
-  <circle cx="130" cy="70" r="10" fill="#00B4D8"/>
-              <title>page04-hvac-filter - Knox Demand Home Guide</title>  <text x="100" y="190" text-anchor="middle" fill="white" font-size="12" font-family="Arial" font-weight="bold">page04-hvac-filter</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" width="400" height="300">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1565C0"/>
+      <stop offset="100%" stop-color="#0D47A1"/>
+    </linearGradient>
+    <linearGradient id="textGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff"/>
+      <stop offset="100%" stop-color="#B3E5FC"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" rx="20" fill="url(#bg)"/>
+  <rect width="400" height="300" rx="20" fill="none" stroke="#fff" stroke-width="3" opacity="0.15"/>
+  <circle cx="200" cy="120" r="60" fill="#fff" opacity="0.15"/>
+  <circle cx="200" cy="120" r="45" fill="#fff" opacity="0.2"/>
+  <ellipse cx="200" cy="120" rx="35" ry="30" fill="#B3E5FC" opacity="0.6"/>
+  <ellipse cx="200" cy="120" rx="25" ry="22" fill="#90CAF9" opacity="0.5"/>
+  <ellipse cx="200" cy="120" rx="15" ry="14" fill="#64B5F6" opacity="0.4"/>
+  <rect x="168" y="90" width="64" height="60" rx="10" fill="#fff" stroke="#0D47A1" stroke-width="2"/>
+  <rect x="165" y="87" width="70" height="66" rx="12" fill="none" stroke="#0D47A1" stroke-width="1" opacity="0.4"/>
+  <path d="M180 150 L150 180" stroke="#1565C0" stroke-width="3" stroke-linecap="round"/>
+  <path d="M220 150 L250 180" stroke="#1565C0" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="155" cy="178" r="6" fill="#1565C0" opacity="0.5"/>
+  <circle cx="245" cy="178" r="6" fill="#1565C0" opacity="0.5"/>
+  <text x="200" y="75" text-anchor="middle" fill="white" font-size="12" font-family="Arial" font-weight="bold" opacity="0.9">CHANGE YOUR AIR FILTER</text>
+  <text x="200" y="270" text-anchor="middle" fill="white" font-size="8" font-family="Arial" opacity="0.7">KNox Demand | Home Repair Guide</text>
+</svg>
