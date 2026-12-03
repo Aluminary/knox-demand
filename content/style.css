@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&family=Patrick+Hand&display=swap');
+
 :root{
   --fg:#1a1a1a; --muted:#666666; --accent:#1f4e79; --accent2:#2e7d32;
   --border:#dddddd; --card:#f8f9fa; --ok:#2e7d32; --danger:#c62828;
@@ -5,7 +7,7 @@
 }
 *{box-sizing:border-box; margin:0; padding:0;}
 body{
-  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  font-family: 'Nunito', 'Fredoka', 'Patrick Hand', system-ui, -apple-system, sans-serif;
   line-height: 1.75; color: var(--fg); background: var(--bg);
   padding-top: 70px;
 }
