@@ -1,0 +1,1168 @@
+Page,HTTP,Title,H1,Meta,Schema,Status,Final URL,In Search Index
+index.html,200,"Knox Demand | Every Homeowner Question, Answered",1,145,"2 (Organization, Article)",OK,/,yes
+about.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/about.html,no
+glossary.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/glossary.html,no
+search.html,200,Search — Knox Demand,0,84,SearchPage,WARN_META+WARN_TITLE+WARN_H1,/search,no
+page01-afford.html,200,How Much House Can I Afford? | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page01-afford,yes
+page02-preapproval.html,200,What Is Mortgage Pre-Approval? | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page02-preapproval,yes
+page03-leaky-faucet.html,200,How to Fix a Leaky Kitchen Faucet | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page03-leaky-faucet,yes
+page04-hvac-filter.html,200,How to Change Your HVAC Air Filter | Knox Demand,1,134,FAQPage,WARN_META+WARN_TITLE,/page04-hvac-filter,yes
+page05-unclog-sink.html,200,How to Unclog a Kitchen Sink | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page05-unclog-sink,yes
+page06-electrical.html,200,How to Fix a Tripped Breaker | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page06-electrical,yes
+page07-toilet.html,200,How to Fix a Running Toilet | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page07-toilet,yes
+page08-electrical.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page08-electrical.html,no
+page09-hvac-system.html,200,How to Maintain Your HVAC System | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page09-hvac-system,yes
+page10-roof-gut.html,200,How to Inspect Your Roof & Gutters | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page10-roof-gut,yes
+page100_appliances-appliance-repairs-near-me.html,200,Home Appliances Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page100_appliances-appliance-repairs-near-me,yes
+page100_doors-doors-repairs-near-me.html,200,Home Doors Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page100_doors-doors-repairs-near-me,yes
+page100_exterior-exterior-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page100_exterior-exterior-repair-cost.html,no
+page100_fabric-fabric-repair-services.html,200,Home Fabric Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page100_fabric-fabric-repair-services,yes
+page100_home-repair-home-repairs.html,200,Home Home Repair — Knox Demand Guide,1,109,Article,WARN_META+WARN_TITLE,/page100_home-repair-home-repairs,yes
+page100_stairs-stairs-repairs.html,200,Home Stairs Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page100_stairs-stairs-repairs,yes
+page101_exterior-exterior-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page101_exterior-exterior-repair-services.html,no
+page101_repair-service-repair-service-checklist.html,200,Home Repair Service — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page101_repair-service-repair-service-checklist,yes
+page102_exterior-exterior-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page102_exterior-exterior-repairs-near-me.html,no
+page102_fabric-fabric-repairs-near-me.html,200,Home Fabric Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page102_fabric-fabric-repairs-near-me,yes
+page102_home-repair-home-repair-checklist.html,200,Home Home Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page102_home-repair-home-repair-checklist,yes
+page102_plumbing-repair-plumbing-repair.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page102_plumbing-repair-plumbing-repair,yes
+page102_siding-siding-repair.html,200,Home Siding Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page102_siding-siding-repair,yes
+page102_stairs-stairs-repair-checklist.html,200,Home Stairs Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page102_stairs-stairs-repair-checklist,yes
+page103_interior-interior-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page103_interior-interior-repair.html,no
+page103_repair-service-repair-home-service.html,200,Home Repair Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page103_repair-service-repair-home-service,yes
+page104_dry-cleaning-dry-cleaning.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page104_dry-cleaning-dry-cleaning,yes
+page104_home-repair-home-home-repair.html,200,Home Home Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page104_home-repair-home-home-repair,yes
+page104_interior-interior-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page104_interior-interior-repair-near-me.html,no
+page104_plumbing-repair-plumbing-repair-near-me.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,136,Article,WARN_META+WARN_TITLE,/page104_plumbing-repair-plumbing-repair-near-me,yes
+page104_siding-siding-repair-near-me.html,200,Home Siding Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page104_siding-siding-repair-near-me,yes
+page104_stairs-stairs-home-repair.html,200,Home Stairs Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page104_stairs-stairs-home-repair,yes
+page105_interior-interior-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page105_interior-interior-repair-tips.html,no
+page105_repair-service-repair-service-guide.html,200,Home Repair Service — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page105_repair-service-repair-service-guide,yes
+page106_dry-cleaning-dry-cleaning-near-me.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page106_dry-cleaning-dry-cleaning-near-me,yes
+page106_home-repair-home-repair-guide.html,200,Home Home Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page106_home-repair-home-repair-guide,yes
+page106_interior-interior-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page106_interior-interior-repairs.html,no
+page106_plumbing-repair-plumbing-repair-tips.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page106_plumbing-repair-plumbing-repair-tips,yes
+page106_siding-siding-repair-tips.html,200,Home Siding Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page106_siding-siding-repair-tips,yes
+page106_stairs-stairs-repair-guide.html,200,Home Stairs Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page106_stairs-stairs-repair-guide,yes
+page107_interior-interior-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page107_interior-interior-repair-checklist.html,no
+page107_repair-service-repair-service-cost.html,200,Home Repair Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page107_repair-service-repair-service-cost,yes
+page108_dry-cleaning-dry-cleaning-tips.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page108_dry-cleaning-dry-cleaning-tips,yes
+page108_home-repair-home-repair-cost.html,200,Home Home Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page108_home-repair-home-repair-cost,yes
+page108_interior-interior-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page108_interior-interior-home-repair.html,no
+page108_plumbing-repair-plumbing-repairs.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page108_plumbing-repair-plumbing-repairs,yes
+page108_siding-siding-repairs.html,200,Home Siding Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page108_siding-siding-repairs,yes
+page108_stairs-stairs-repair-cost.html,200,Home Stairs Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page108_stairs-stairs-repair-cost,yes
+page109_interior-interior-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page109_interior-interior-repair-guide.html,no
+page109_repair-service-repair-service-providers.html,200,Home Repair Service — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page109_repair-service-repair-service-providers,yes
+page11-lawn.html,200,How to Maintain Your Lawn & Yard | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page11-lawn,yes
+page110_dry-cleaning-dry-cleanings.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page110_dry-cleaning-dry-cleanings,yes
+page110_home-repair-home-repair-services.html,200,Home Home Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page110_home-repair-home-repair-services,yes
+page110_interior-interior-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page110_interior-interior-repair-cost.html,no
+page110_plumbing-repair-plumbing-repair-checklist.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,138,Article,WARN_META+WARN_TITLE,/page110_plumbing-repair-plumbing-repair-checklist,yes
+page110_siding-siding-repair-checklist.html,200,Home Siding Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page110_siding-siding-repair-checklist,yes
+page110_stairs-stairs-repair-services.html,200,Home Stairs Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page110_stairs-stairs-repair-services,yes
+page111_interior-interior-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page111_interior-interior-repair-services.html,no
+page111_repair-service-repair-service-near-me.html,200,Home Repair Service — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page111_repair-service-repair-service-near-me,yes
+page112_dry-cleaning-dry-cleaning-checklist.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page112_dry-cleaning-dry-cleaning-checklist,yes
+page112_home-repair-home-repairs-near-me.html,200,Home Home Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page112_home-repair-home-repairs-near-me,yes
+page112_interior-interior-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page112_interior-interior-repairs-near-me.html,no
+page112_plumbing-repair-plumbing-home-repair.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page112_plumbing-repair-plumbing-home-repair,yes
+page112_siding-siding-home-repair.html,200,Home Siding Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page112_siding-siding-home-repair,yes
+page112_stairs-stairs-repairs-near-me.html,200,Home Stairs Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page112_stairs-stairs-repairs-near-me,yes
+page113_foundation-foundation-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page113_foundation-foundation-repair.html,no
+page113_maintenance-maintenance.html,200,Home Maintenance — Knox Demand Guide,1,108,Article,WARN_META+WARN_TITLE,/page113_maintenance-maintenance,yes
+page114_dry-cleaning-dry-cleaning-home-repair.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page114_dry-cleaning-dry-cleaning-home-repair,yes
+page114_foundation-foundation-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page114_foundation-foundation-repair-near-me.html,no
+page114_handyman-services-handyman.html,200,Home Handyman Services — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page114_handyman-services-handyman,yes
+page114_plumbing-repair-plumbing-repair-guide.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page114_plumbing-repair-plumbing-repair-guide,yes
+page114_railing-railing-repair.html,200,Home Railing Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page114_railing-railing-repair,yes
+page114_services-service.html,200,Home Services — Knox Demand Guide,1,101,Article,WARN_META+WARN_TITLE,/page114_services-service,yes
+page114_siding-siding-repair-guide.html,200,Home Siding Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page114_siding-siding-repair-guide,yes
+page114_upholstery-upholstery-repair.html,200,Home Upholstery Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page114_upholstery-upholstery-repair,yes
+page115_foundation-foundation-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page115_foundation-foundation-repair-tips.html,no
+page115_maintenance-maintenance-near-me.html,200,Home Maintenance — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page115_maintenance-maintenance-near-me,yes
+page116_dry-cleaning-dry-cleaning-guide.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page116_dry-cleaning-dry-cleaning-guide,yes
+page116_foundation-foundation-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page116_foundation-foundation-repairs.html,no
+page116_handyman-services-handyman-near-me.html,200,Home Handyman Services — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page116_handyman-services-handyman-near-me,yes
+page116_plumbing-repair-plumbing-repair-cost.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page116_plumbing-repair-plumbing-repair-cost,yes
+page116_railing-railing-repair-near-me.html,200,Home Railing Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page116_railing-railing-repair-near-me,yes
+page116_services-service-near-me.html,200,Home Services — Knox Demand Guide,1,109,Article,WARN_META+WARN_TITLE,/page116_services-service-near-me,yes
+page116_siding-siding-repair-cost.html,200,Home Siding Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page116_siding-siding-repair-cost,yes
+page116_upholstery-upholstery-repair-near-me.html,200,Home Upholstery Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page116_upholstery-upholstery-repair-near-me,yes
+page117_foundation-foundation-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page117_foundation-foundation-repair-checklist.html,no
+page117_maintenance-maintenance-tips.html,200,Home Maintenance — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page117_maintenance-maintenance-tips,yes
+page118_dry-cleaning-dry-cleaning-cost.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page118_dry-cleaning-dry-cleaning-cost,yes
+page118_foundation-foundation-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page118_foundation-foundation-home-repair.html,no
+page118_handyman-services-handyman-tips.html,200,Home Handyman Services — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page118_handyman-services-handyman-tips,yes
+page118_plumbing-repair-plumbing-repair-services.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,137,Article,WARN_META+WARN_TITLE,/page118_plumbing-repair-plumbing-repair-services,yes
+page118_railing-railing-repair-tips.html,200,Home Railing Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page118_railing-railing-repair-tips,yes
+page118_services-service-tips.html,200,Home Services — Knox Demand Guide,1,106,Article,WARN_META+WARN_TITLE,/page118_services-service-tips,yes
+page118_siding-siding-repair-services.html,200,Home Siding Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page118_siding-siding-repair-services,yes
+page118_upholstery-upholstery-repair-tips.html,200,Home Upholstery Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page118_upholstery-upholstery-repair-tips,yes
+page119_foundation-foundation-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page119_foundation-foundation-repair-guide.html,no
+page119_maintenance-maintenance-services.html,200,Home Maintenance — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page119_maintenance-maintenance-services,yes
+page12-pests.html,200,How to Handle Pests & Animals | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page12-pests,yes
+page120_dry-cleaning-dry-cleaning-services.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page120_dry-cleaning-dry-cleaning-services,yes
+page120_foundation-foundation-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page120_foundation-foundation-repair-cost.html,no
+page120_handyman-services-handymen.html,200,Home Handyman Services — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page120_handyman-services-handymen,yes
+page120_plumbing-repair-plumbing-repairs-near-me.html,200,Home Plumbing Repair Repair — Knox Demand Guide,1,137,Article,WARN_META+WARN_TITLE,/page120_plumbing-repair-plumbing-repairs-near-me,yes
+page120_railing-railing-repairs.html,200,Home Railing Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page120_railing-railing-repairs,yes
+page120_services-services.html,200,Home Services — Knox Demand Guide,1,102,Article,WARN_META+WARN_TITLE,/page120_services-services,yes
+page120_siding-siding-repairs-near-me.html,200,Home Siding Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page120_siding-siding-repairs-near-me,yes
+page120_upholstery-upholstery-repairs.html,200,Home Upholstery Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page120_upholstery-upholstery-repairs,yes
+page121_foundation-foundation-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page121_foundation-foundation-repair-services.html,no
+page121_maintenance-maintenance-checklist.html,200,Home Maintenance — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page121_maintenance-maintenance-checklist,yes
+page122_deck-deck-repair.html,200,Home Deck Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page122_deck-deck-repair,yes
+page122_dry-cleaning-dry-cleanings-near-me.html,200,Home Dry Cleaning Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page122_dry-cleaning-dry-cleanings-near-me,yes
+page122_foundation-foundation-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page122_foundation-foundation-repairs-near-me.html,no
+page122_handyman-services-handyman-checklist.html,200,Home Handyman Services — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page122_handyman-services-handyman-checklist,yes
+page122_railing-railing-repair-checklist.html,200,Home Railing Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page122_railing-railing-repair-checklist,yes
+page122_services-service-checklist.html,200,Home Services — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page122_services-service-checklist,yes
+page122_upholstery-upholstery-repair-checklist.html,200,Home Upholstery Repair — Knox Demand Guide,1,135,Article,WARN_META+WARN_TITLE,/page122_upholstery-upholstery-repair-checklist,yes
+page123_maintenance-maintenance-home.html,200,Home Maintenance — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page123_maintenance-maintenance-home,yes
+page123_painting-painting-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page123_painting-painting-repair.html,no
+page124_deck-deck-repair-near-me.html,200,Home Deck Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page124_deck-deck-repair-near-me,yes
+page124_handyman-services-handyman-home.html,200,Home Handyman Services — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page124_handyman-services-handyman-home,yes
+page124_hearing-hearing-repair.html,200,Home Hearing Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page124_hearing-hearing-repair,yes
+page124_painting-painting-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page124_painting-painting-repair-near-me.html,no
+page124_railing-railing-home-repair.html,200,Home Railing Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page124_railing-railing-home-repair,yes
+page124_services-service-home.html,200,Home Services — Knox Demand Guide,1,106,Article,WARN_META+WARN_TITLE,/page124_services-service-home,yes
+page124_upholstery-upholstery-home-repair.html,200,Home Upholstery Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page124_upholstery-upholstery-home-repair,yes
+page125_maintenance-maintenance-guide.html,200,Home Maintenance — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page125_maintenance-maintenance-guide,yes
+page125_painting-painting-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page125_painting-painting-repair-tips.html,no
+page126_deck-deck-repair-tips.html,200,Home Deck Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page126_deck-deck-repair-tips,yes
+page126_handyman-services-handyman-guide.html,200,Home Handyman Services — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page126_handyman-services-handyman-guide,yes
+page126_hearing-hearing-repair-near-me.html,200,Home Hearing Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page126_hearing-hearing-repair-near-me,yes
+page126_painting-painting-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page126_painting-painting-repairs.html,no
+page126_railing-railing-repair-guide.html,200,Home Railing Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page126_railing-railing-repair-guide,yes
+page126_services-service-guide.html,200,Home Services — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page126_services-service-guide,yes
+page126_upholstery-upholstery-repair-guide.html,200,Home Upholstery Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page126_upholstery-upholstery-repair-guide,yes
+page127_maintenance-maintenance-cost.html,200,Home Maintenance — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page127_maintenance-maintenance-cost,yes
+page127_painting-painting-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page127_painting-painting-repair-checklist.html,no
+page128_deck-deck-repairs.html,200,Home Deck Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page128_deck-deck-repairs,yes
+page128_handyman-services-handyman-cost.html,200,Home Handyman Services — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page128_handyman-services-handyman-cost,yes
+page128_hearing-hearing-repair-tips.html,200,Home Hearing Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page128_hearing-hearing-repair-tips,yes
+page128_painting-painting-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page128_painting-painting-home-repair.html,no
+page128_railing-railing-repair-cost.html,200,Home Railing Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page128_railing-railing-repair-cost,yes
+page128_services-service-cost.html,200,Home Services — Knox Demand Guide,1,106,Article,WARN_META+WARN_TITLE,/page128_services-service-cost,yes
+page128_upholstery-upholstery-repair-cost.html,200,Home Upholstery Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page128_upholstery-upholstery-repair-cost,yes
+page129_maintenance-maintenance-providers.html,200,Home Maintenance — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page129_maintenance-maintenance-providers,yes
+page129_painting-painting-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page129_painting-painting-repair-guide.html,no
+page13-safety.html,200,How to Check Smoke & CO Detectors | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page13-safety,yes
+page130_deck-deck-repair-checklist.html,200,Home Deck Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page130_deck-deck-repair-checklist,yes
+page130_handyman-services-handyman-services.html,200,Home Handyman Services — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page130_handyman-services-handyman-services,yes
+page130_hearing-hearing-repairs.html,200,Home Hearing Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page130_hearing-hearing-repairs,yes
+page130_painting-painting-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page130_painting-painting-repair-cost.html,no
+page130_railing-railing-repair-services.html,200,Home Railing Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page130_railing-railing-repair-services,yes
+page130_services-service-providers.html,200,Home Services — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page130_services-service-providers,yes
+page130_upholstery-upholstery-repair-services.html,200,Home Upholstery Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page130_upholstery-upholstery-repair-services,yes
+page131_maintenance-maintenance-near-me.html,200,Home Maintenance — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page131_maintenance-maintenance-near-me,yes
+page131_painting-painting-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page131_painting-painting-repair-services.html,no
+page132_deck-deck-home-repair.html,200,Home Deck Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page132_deck-deck-home-repair,yes
+page132_handyman-services-handymen-near-me.html,200,Home Handyman Services — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page132_handyman-services-handymen-near-me,yes
+page132_hearing-hearing-repair-checklist.html,200,Home Hearing Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page132_hearing-hearing-repair-checklist,yes
+page132_painting-painting-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page132_painting-painting-repairs-near-me.html,no
+page132_railing-railing-repairs-near-me.html,200,Home Railing Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page132_railing-railing-repairs-near-me,yes
+page132_services-service-near-me.html,200,Home Services — Knox Demand Guide,1,109,Article,WARN_META+WARN_TITLE,/page132_services-service-near-me,yes
+page132_upholstery-upholstery-repairs-near-me.html,200,Home Upholstery Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page132_upholstery-upholstery-repairs-near-me,yes
+page133_handyman-handyman.html,200,Home Handyman — Knox Demand Guide,1,102,Article,WARN_META+WARN_TITLE,/page133_handyman-handyman,yes
+page134_appliances-appliance-repair.html,200,Home Appliances Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page134_appliances-appliance-repair,yes
+page134_contractors-contractor.html,200,Home Contractors — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page134_contractors-contractor,yes
+page134_deck-deck-repair-guide.html,200,Home Deck Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page134_deck-deck-repair-guide,yes
+page134_hearing-hearing-home-repair.html,200,Home Hearing Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page134_hearing-hearing-home-repair,yes
+page134_home-improvement-home-improvement.html,200,Home Home Improvement — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page134_home-improvement-home-improvement,yes
+page134_septic-septic-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page134_septic-septic-repair.html,no
+page134_storage-storage-repair.html,200,Home Storage Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page134_storage-storage-repair,yes
+page135_handyman-handyman-near-me.html,200,Home Handyman — Knox Demand Guide,1,110,Article,WARN_META+WARN_TITLE,/page135_handyman-handyman-near-me,yes
+page135_septic-septic-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page135_septic-septic-repair-near-me.html,no
+page136_appliances-appliance-repair-near-me.html,200,Home Appliances Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page136_appliances-appliance-repair-near-me,yes
+page136_contractors-contractor-near-me.html,200,Home Contractors — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page136_contractors-contractor-near-me,yes
+page136_deck-deck-repair-cost.html,200,Home Deck Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page136_deck-deck-repair-cost,yes
+page136_hearing-hearing-repair-guide.html,200,Home Hearing Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page136_hearing-hearing-repair-guide,yes
+page136_home-improvement-home-improvement-near-me.html,200,Home Home Improvement — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page136_home-improvement-home-improvement-near-me,yes
+page136_septic-septic-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page136_septic-septic-repair-tips.html,no
+page136_storage-storage-repair-near-me.html,200,Home Storage Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page136_storage-storage-repair-near-me,yes
+page137_handyman-handyman-tips.html,200,Home Handyman — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page137_handyman-handyman-tips,yes
+page137_septic-septic-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page137_septic-septic-repairs.html,no
+page138_appliances-appliance-repair-tips.html,200,Home Appliances Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page138_appliances-appliance-repair-tips,yes
+page138_contractors-contractor-tips.html,200,Home Contractors — Knox Demand Guide,1,112,Article,WARN_META+WARN_TITLE,/page138_contractors-contractor-tips,yes
+page138_deck-deck-repair-services.html,200,Home Deck Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page138_deck-deck-repair-services,yes
+page138_hearing-hearing-repair-cost.html,200,Home Hearing Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page138_hearing-hearing-repair-cost,yes
+page138_home-improvement-home-improvement-tips.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page138_home-improvement-home-improvement-tips,yes
+page138_septic-septic-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page138_septic-septic-repair-checklist.html,no
+page138_storage-storage-repair-tips.html,200,Home Storage Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page138_storage-storage-repair-tips,yes
+page139_handyman-handymen.html,200,Home Handyman — Knox Demand Guide,1,102,Article,WARN_META+WARN_TITLE,/page139_handyman-handymen,yes
+page139_septic-septic-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page139_septic-septic-home-repair.html,no
+page14-paint.html,200,How to Refresh a Room with Paint | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page14-paint,yes
+page140_appliances-appliance-repairs.html,200,Home Appliances Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page140_appliances-appliance-repairs,yes
+page140_contractors-contractors.html,200,Home Contractors — Knox Demand Guide,1,108,Article,WARN_META+WARN_TITLE,/page140_contractors-contractors,yes
+page140_deck-deck-repairs-near-me.html,200,Home Deck Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page140_deck-deck-repairs-near-me,yes
+page140_hearing-hearing-repair-services.html,200,Home Hearing Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page140_hearing-hearing-repair-services,yes
+page140_home-improvement-home-improvements.html,200,Home Home Improvement — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page140_home-improvement-home-improvements,yes
+page140_septic-septic-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page140_septic-septic-repair-guide.html,no
+page140_storage-storage-repairs.html,200,Home Storage Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page140_storage-storage-repairs,yes
+page141_handyman-handyman-checklist.html,200,Home Handyman — Knox Demand Guide,1,112,Article,WARN_META+WARN_TITLE,/page141_handyman-handyman-checklist,yes
+page141_septic-septic-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page141_septic-septic-repair-cost.html,no
+page142_appliances-appliance-repair-checklist.html,200,Home Appliances Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page142_appliances-appliance-repair-checklist,yes
+page142_contractors-contractor-checklist.html,200,Home Contractors — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page142_contractors-contractor-checklist,yes
+page142_hearing-hearing-repairs-near-me.html,200,Home Hearing Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page142_hearing-hearing-repairs-near-me,yes
+page142_home-improvement-home-improvement-checklist.html,200,Home Home Improvement — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page142_home-improvement-home-improvement-checklist,yes
+page142_pest_control-pest_control-repair.html,200,Home Pest_Control Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page142_pest_control-pest_control-repair,yes
+page142_septic-septic-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page142_septic-septic-repair-services.html,no
+page142_storage-storage-repair-checklist.html,200,Home Storage Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page142_storage-storage-repair-checklist,yes
+page143_handyman-handyman-home.html,200,Home Handyman — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page143_handyman-handyman-home,yes
+page143_septic-septic-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page143_septic-septic-repairs-near-me.html,no
+page144_appliances-appliance-home-repair.html,200,Home Appliances Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page144_appliances-appliance-home-repair,yes
+page144_contractors-contractor-home.html,200,Home Contractors — Knox Demand Guide,1,112,Article,WARN_META+WARN_TITLE,/page144_contractors-contractor-home,yes
+page144_footwear-footwear-repair.html,200,Home Footwear Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page144_footwear-footwear-repair,yes
+page144_home-improvement-home-improvement-home.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page144_home-improvement-home-improvement-home,yes
+page144_pest_control-pest_control-repair-near-me.html,200,Home Pest_Control Repair — Knox Demand Guide,1,137,Article,WARN_META+WARN_TITLE,/page144_pest_control-pest_control-repair-near-me,yes
+page144_storage-storage-home-repair.html,200,Home Storage Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page144_storage-storage-home-repair,yes
+page144_water-water-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page144_water-water-repair.html,no
+page145_handyman-handyman-guide.html,200,Home Handyman — Knox Demand Guide,1,108,Article,WARN_META+WARN_TITLE,/page145_handyman-handyman-guide,yes
+page145_water-water-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page145_water-water-repair-near-me.html,no
+page146_appliances-appliance-repair-guide.html,200,Home Appliances Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page146_appliances-appliance-repair-guide,yes
+page146_contractors-contractor-guide.html,200,Home Contractors — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page146_contractors-contractor-guide,yes
+page146_footwear-footwear-repair-near-me.html,200,Home Footwear Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page146_footwear-footwear-repair-near-me,yes
+page146_home-improvement-home-improvement-guide.html,200,Home Home Improvement — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page146_home-improvement-home-improvement-guide,yes
+page146_pest_control-pest_control-repair-tips.html,200,Home Pest_Control Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page146_pest_control-pest_control-repair-tips,yes
+page146_storage-storage-repair-guide.html,200,Home Storage Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page146_storage-storage-repair-guide,yes
+page146_water-water-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page146_water-water-repair-tips.html,no
+page147_handyman-handyman-cost.html,200,Home Handyman — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page147_handyman-handyman-cost,yes
+page147_water-water-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page147_water-water-repairs.html,no
+page148_appliances-appliance-repair-cost.html,200,Home Appliances Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page148_appliances-appliance-repair-cost,yes
+page148_contractors-contractor-cost.html,200,Home Contractors — Knox Demand Guide,1,112,Article,WARN_META+WARN_TITLE,/page148_contractors-contractor-cost,yes
+page148_footwear-footwear-repair-tips.html,200,Home Footwear Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page148_footwear-footwear-repair-tips,yes
+page148_home-improvement-home-improvement-cost.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page148_home-improvement-home-improvement-cost,yes
+page148_pest_control-pest_control-repairs.html,200,Home Pest_Control Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page148_pest_control-pest_control-repairs,yes
+page148_storage-storage-repair-cost.html,200,Home Storage Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page148_storage-storage-repair-cost,yes
+page148_water-water-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page148_water-water-repair-checklist.html,no
+page149_handyman-handyman-services.html,200,Home Handyman — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page149_handyman-handyman-services,yes
+page149_water-water-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page149_water-water-home-repair.html,no
+page15-checklist.html,200,How to Build a Home Maintenance Checklist | Knox Demand,1,0,FAQPage,WARN_META_MISSING,/page15-checklist,yes
+page150_appliances-appliance-repair-services.html,200,Home Appliances Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page150_appliances-appliance-repair-services,yes
+page150_contractors-contractor-services.html,200,Home Contractors — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page150_contractors-contractor-services,yes
+page150_footwear-footwear-repairs.html,200,Home Footwear Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page150_footwear-footwear-repairs,yes
+page150_home-improvement-home-improvement-services.html,200,Home Home Improvement — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page150_home-improvement-home-improvement-services,yes
+page150_pest_control-pest_control-repair-checklist.html,200,Home Pest_Control Repair — Knox Demand Guide,1,139,Article,WARN_META+WARN_TITLE,/page150_pest_control-pest_control-repair-checklist,yes
+page150_storage-storage-repair-services.html,200,Home Storage Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page150_storage-storage-repair-services,yes
+page150_water-water-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page150_water-water-repair-guide.html,no
+page151_handyman-handymen-near-me.html,200,Home Handyman — Knox Demand Guide,1,110,Article,WARN_META+WARN_TITLE,/page151_handyman-handymen-near-me,yes
+page151_water-water-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page151_water-water-repair-cost.html,no
+page152_appliances-appliance-repairs-near-me.html,200,Home Appliances Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page152_appliances-appliance-repairs-near-me,yes
+page152_contractors-contractors-near-me.html,200,Home Contractors — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page152_contractors-contractors-near-me,yes
+page152_footwear-footwear-repair-checklist.html,200,Home Footwear Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page152_footwear-footwear-repair-checklist,yes
+page152_home-improvement-home-improvements-near-me.html,200,Home Home Improvement — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page152_home-improvement-home-improvements-near-me,yes
+page152_pest_control-pest_control-home-repair.html,200,Home Pest_Control Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page152_pest_control-pest_control-home-repair,yes
+page152_storage-storage-repairs-near-me.html,200,Home Storage Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page152_storage-storage-repairs-near-me,yes
+page152_water-water-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page152_water-water-repair-services.html,no
+page153_DIY-diy.html,200,Home Diy — Knox Demand Guide,1,92,Article,WARN_META+WARN_TITLE,/page153_DIY-diy,yes
+page153_water-water-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page153_water-water-repairs-near-me.html,no
+page154_air-air-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page154_air-air-repair.html,no
+page154_clothing-clothing-repair.html,200,Home Clothing Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page154_clothing-clothing-repair,yes
+page154_footwear-footwear-home-repair.html,200,Home Footwear Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page154_footwear-footwear-home-repair,yes
+page154_home-home-repair.html,200,Home Home Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page154_home-home-repair,yes
+page154_home-repair-services-home-repair-services.html,200,Home Home Repair Services — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page154_home-repair-services-home-repair-services,yes
+page154_pest_control-pest_control-repair-guide.html,200,Home Pest_Control Repair — Knox Demand Guide,1,135,Article,WARN_META+WARN_TITLE,/page154_pest_control-pest_control-repair-guide,yes
+page154_repair-service-repair-service.html,200,Home Repair Service — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page154_repair-service-repair-service,yes
+page155_DIY-diy-near-me.html,200,Home Diy — Knox Demand Guide,1,100,Article,WARN_META+WARN_TITLE,/page155_DIY-diy-near-me,yes
+page155_air-air-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page155_air-air-repair-near-me.html,no
+page156_air-air-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page156_air-air-repair-tips.html,no
+page156_clothing-clothing-repair-near-me.html,200,Home Clothing Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page156_clothing-clothing-repair-near-me,yes
+page156_footwear-footwear-repair-guide.html,200,Home Footwear Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page156_footwear-footwear-repair-guide,yes
+page156_home-home-repair-near-me.html,200,Home Home Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page156_home-home-repair-near-me,yes
+page156_home-repair-services-home-repair-services-near-me.html,200,Home Home Repair Services — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page156_home-repair-services-home-repair-services-near-me,yes
+page156_pest_control-pest_control-repair-cost.html,200,Home Pest_Control Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page156_pest_control-pest_control-repair-cost,yes
+page156_repair-service-repair-service-near-me.html,200,Home Repair Service — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page156_repair-service-repair-service-near-me,yes
+page157_DIY-diy-tips.html,200,Home Diy — Knox Demand Guide,1,97,Article,WARN_META+WARN_TITLE,/page157_DIY-diy-tips,yes
+page157_air-air-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page157_air-air-repairs.html,no
+page158_air-air-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page158_air-air-repair-checklist.html,no
+page158_clothing-clothing-repair-tips.html,200,Home Clothing Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page158_clothing-clothing-repair-tips,yes
+page158_footwear-footwear-repair-cost.html,200,Home Footwear Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page158_footwear-footwear-repair-cost,yes
+page158_home-home-repair-tips.html,200,Home Home Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page158_home-home-repair-tips,yes
+page158_home-repair-services-home-repair-services-tips.html,200,Home Home Repair Services — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page158_home-repair-services-home-repair-services-tips,yes
+page158_pest_control-pest_control-repair-services.html,200,Home Pest_Control Repair — Knox Demand Guide,1,138,Article,WARN_META+WARN_TITLE,/page158_pest_control-pest_control-repair-services,yes
+page158_repair-service-repair-service-tips.html,200,Home Repair Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page158_repair-service-repair-service-tips,yes
+page159_DIY-diys.html,200,Home Diy — Knox Demand Guide,1,93,Article,WARN_META+WARN_TITLE,/page159_DIY-diys,yes
+page159_air-air-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page159_air-air-home-repair.html,no
+page16-pipe.html,200,How to Fix a Leaky Pipe Under the Sink — Knox Demand,1,0,FAQPage,WARN_META_MISSING,/page16-pipe,yes
+page160_air-air-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page160_air-air-repair-guide.html,no
+page160_clothing-clothing-repairs.html,200,Home Clothing Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page160_clothing-clothing-repairs,yes
+page160_footwear-footwear-repair-services.html,200,Home Footwear Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page160_footwear-footwear-repair-services,yes
+page160_home-home-repairs.html,200,Home Home Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page160_home-home-repairs,yes
+page160_home-repair-services-home-repair-services-and-repairs.html,200,Home Home Repair Services — Knox Demand Guide,1,138,Article,WARN_META+WARN_TITLE,/page160_home-repair-services-home-repair-services-and-repairs,yes
+page160_pest_control-pest_control-repairs-near-me.html,200,Home Pest_Control Repair — Knox Demand Guide,1,138,Article,WARN_META+WARN_TITLE,/page160_pest_control-pest_control-repairs-near-me,yes
+page160_repair-service-repair-services.html,200,Home Repair Service — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page160_repair-service-repair-services,yes
+page161_DIY-diy-checklist.html,200,Home Diy — Knox Demand Guide,1,102,Article,WARN_META+WARN_TITLE,/page161_DIY-diy-checklist,yes
+page161_air-air-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page161_air-air-repair-cost.html,no
+page162_air-air-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page162_air-air-repair-services.html,no
+page162_clothing-clothing-repair-checklist.html,200,Home Clothing Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page162_clothing-clothing-repair-checklist,yes
+page162_dryer-dryer-repair.html,200,Home Dryer Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page162_dryer-dryer-repair,yes
+page162_footwear-footwear-repairs-near-me.html,200,Home Footwear Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page162_footwear-footwear-repairs-near-me,yes
+page162_home-home-repair-checklist.html,200,Home Home Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page162_home-home-repair-checklist,yes
+page162_home-repair-services-home-repair-services-near-me.html,200,Home Home Repair Services — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page162_home-repair-services-home-repair-services-near-me,yes
+page162_repair-service-repair-service-checklist.html,200,Home Repair Service — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page162_repair-service-repair-service-checklist,yes
+page163_DIY-diy-home.html,200,Home Diy — Knox Demand Guide,1,97,Article,WARN_META+WARN_TITLE,/page163_DIY-diy-home,yes
+page163_air-air-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page163_air-air-repairs-near-me.html,no
+page164_clothing-clothing-home-repair.html,200,Home Clothing Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page164_clothing-clothing-home-repair,yes
+page164_dryer-dryer-repair-near-me.html,200,Home Dryer Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page164_dryer-dryer-repair-near-me,yes
+page164_home-home-home-repair.html,200,Home Home Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page164_home-home-home-repair,yes
+page164_home-repair-services-home-repair-services-companies.html,200,Home Home Repair Services — Knox Demand Guide,1,136,Article,WARN_META+WARN_TITLE,/page164_home-repair-services-home-repair-services-companies,yes
+page164_hvac-hvac-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page164_hvac-hvac-repair.html,no
+page164_repair-service-repair-home-service.html,200,Home Repair Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page164_repair-service-repair-home-service,yes
+page164_watch-watch-repair.html,200,Home Watch Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page164_watch-watch-repair,yes
+page165_DIY-diy-guide.html,200,Home Diy — Knox Demand Guide,1,98,Article,WARN_META+WARN_TITLE,/page165_DIY-diy-guide,yes
+page165_hvac-hvac-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page165_hvac-hvac-repair-near-me.html,no
+page166_clothing-clothing-repair-guide.html,200,Home Clothing Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page166_clothing-clothing-repair-guide,yes
+page166_dryer-dryer-repair-tips.html,200,Home Dryer Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page166_dryer-dryer-repair-tips,yes
+page166_home-home-repair-guide.html,200,Home Home Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page166_home-home-repair-guide,yes
+page166_home-repair-services-home-repair-services-cities.html,200,Home Home Repair Services — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page166_home-repair-services-home-repair-services-cities,yes
+page166_hvac-hvac-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page166_hvac-hvac-repair-tips.html,no
+page166_repair-service-repair-service-guide.html,200,Home Repair Service — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page166_repair-service-repair-service-guide,yes
+page166_watch-watch-repair-near-me.html,200,Home Watch Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page166_watch-watch-repair-near-me,yes
+page167_DIY-diy-cost.html,200,Home Diy — Knox Demand Guide,1,97,Article,WARN_META+WARN_TITLE,/page167_DIY-diy-cost,yes
+page167_hvac-hvac-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page167_hvac-hvac-repairs.html,no
+page168_clothing-clothing-repair-cost.html,200,Home Clothing Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page168_clothing-clothing-repair-cost,yes
+page168_dryer-dryer-repairs.html,200,Home Dryer Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page168_dryer-dryer-repairs,yes
+page168_home-home-repair-cost.html,200,Home Home Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page168_home-home-repair-cost,yes
+page168_home-repair-services-home-repair-services-providers.html,200,Home Home Repair Services — Knox Demand Guide,1,136,Article,WARN_META+WARN_TITLE,/page168_home-repair-services-home-repair-services-providers,yes
+page168_hvac-hvac-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page168_hvac-hvac-repair-checklist.html,no
+page168_repair-service-repair-service-cost.html,200,Home Repair Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page168_repair-service-repair-service-cost,yes
+page168_watch-watch-repair-tips.html,200,Home Watch Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page168_watch-watch-repair-tips,yes
+page169_DIY-diy-services.html,200,Home Diy — Knox Demand Guide,1,101,Article,WARN_META+WARN_TITLE,/page169_DIY-diy-services,yes
+page169_hvac-hvac-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page169_hvac-hvac-home-repair.html,no
+page17-bathroom-sink.html,200,How to Fix a Clogged Bathroom Sink | Knox Demand,1,0,FAQPage,WARN_META_MISSING+WARN_TITLE,/page17-bathroom-sink,yes
+page170_clothing-clothing-repair-services.html,200,Home Clothing Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page170_clothing-clothing-repair-services,yes
+page170_dryer-dryer-repair-checklist.html,200,Home Dryer Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page170_dryer-dryer-repair-checklist,yes
+page170_home-home-repair-services.html,200,Home Home Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page170_home-home-repair-services,yes
+page170_home-repair-services-home-repair-services-nationwide.html,200,Home Home Repair Services — Knox Demand Guide,1,137,Article,WARN_META+WARN_TITLE,/page170_home-repair-services-home-repair-services-nationwide,yes
+page170_hvac-hvac-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page170_hvac-hvac-repair-guide.html,no
+page170_repair-service-repair-service-providers.html,200,Home Repair Service — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page170_repair-service-repair-service-providers,yes
+page170_watch-watch-repairs.html,200,Home Watch Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page170_watch-watch-repairs,yes
+page171_DIY-diys-near-me.html,200,Home Diy — Knox Demand Guide,1,101,Article,WARN_META+WARN_TITLE,/page171_DIY-diys-near-me,yes
+page171_hvac-hvac-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page171_hvac-hvac-repair-cost.html,no
+page172_clothing-clothing-repairs-near-me.html,200,Home Clothing Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page172_clothing-clothing-repairs-near-me,yes
+page172_dryer-dryer-home-repair.html,200,Home Dryer Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page172_dryer-dryer-home-repair,yes
+page172_home-home-repairs-near-me.html,200,Home Home Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page172_home-home-repairs-near-me,yes
+page172_home-repair-services-home-repair-services-by-city.html,200,Home Home Repair Services — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page172_home-repair-services-home-repair-services-by-city,yes
+page172_hvac-hvac-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page172_hvac-hvac-repair-services.html,no
+page172_repair-service-repair-service-near-me.html,200,Home Repair Service — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page172_repair-service-repair-service-near-me,yes
+page172_watch-watch-repair-checklist.html,200,Home Watch Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page172_watch-watch-repair-checklist,yes
+page173_home-improvement-home-improvement.html,200,Home Home Improvement — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page173_home-improvement-home-improvement,yes
+page173_hvac-hvac-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page173_hvac-hvac-repairs-near-me.html,no
+page174_dryer-dryer-repair-guide.html,200,Home Dryer Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page174_dryer-dryer-repair-guide,yes
+page174_fabric-fabric-repair.html,200,Home Fabric Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page174_fabric-fabric-repair,yes
+page174_heating-heating-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page174_heating-heating-repair.html,no
+page174_help-help-repair.html,200,Home Help Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page174_help-help-repair,yes
+page174_home-repair-services-home-repair-services-for-seniors.html,200,Home Home Repair Services — Knox Demand Guide,1,138,Article,WARN_META+WARN_TITLE,/page174_home-repair-services-home-repair-services-for-seniors,yes
+page174_maintenance-maintenance.html,200,Home Maintenance — Knox Demand Guide,1,108,Article,WARN_META+WARN_TITLE,/page174_maintenance-maintenance,yes
+page174_watch-watch-home-repair.html,200,Home Watch Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page174_watch-watch-home-repair,yes
+page175_heating-heating-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page175_heating-heating-repair-near-me.html,no
+page175_home-improvement-home-improvement-near-me.html,200,Home Home Improvement — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page175_home-improvement-home-improvement-near-me,yes
+page176_dryer-dryer-repair-cost.html,200,Home Dryer Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page176_dryer-dryer-repair-cost,yes
+page176_fabric-fabric-repair-near-me.html,200,Home Fabric Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page176_fabric-fabric-repair-near-me,yes
+page176_heating-heating-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page176_heating-heating-repair-tips.html,no
+page176_help-help-repair-near-me.html,200,Home Help Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page176_help-help-repair-near-me,yes
+page176_local-home-repairs-local-home-repair.html,200,Home Local Home Repairs — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page176_local-home-repairs-local-home-repair,yes
+page176_maintenance-maintenance-near-me.html,200,Home Maintenance — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page176_maintenance-maintenance-near-me,yes
+page176_watch-watch-repair-guide.html,200,Home Watch Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page176_watch-watch-repair-guide,yes
+page177_heating-heating-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page177_heating-heating-repairs.html,no
+page177_home-improvement-home-improvement-tips.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page177_home-improvement-home-improvement-tips,yes
+page178_dryer-dryer-repair-services.html,200,Home Dryer Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page178_dryer-dryer-repair-services,yes
+page178_fabric-fabric-repair-tips.html,200,Home Fabric Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page178_fabric-fabric-repair-tips,yes
+page178_heating-heating-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page178_heating-heating-repair-checklist.html,no
+page178_help-help-repair-tips.html,200,Home Help Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page178_help-help-repair-tips,yes
+page178_local-home-repairs-local-home-repair-near-me.html,200,Home Local Home Repairs — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page178_local-home-repairs-local-home-repair-near-me,yes
+page178_maintenance-maintenance-tips.html,200,Home Maintenance — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page178_maintenance-maintenance-tips,yes
+page178_watch-watch-repair-cost.html,200,Home Watch Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page178_watch-watch-repair-cost,yes
+page179_heating-heating-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page179_heating-heating-home-repair.html,no
+page179_home-improvement-home-improvements.html,200,Home Home Improvement — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page179_home-improvement-home-improvements,yes
+page18-winterize.html,200,How to Winterize Your Home | Knox Demand,1,119,FAQPage,WARN_META+WARN_TITLE,/page18-winterize,yes
+page180_dryer-dryer-repairs-near-me.html,200,Home Dryer Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page180_dryer-dryer-repairs-near-me,yes
+page180_fabric-fabric-repairs.html,200,Home Fabric Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page180_fabric-fabric-repairs,yes
+page180_heating-heating-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page180_heating-heating-repair-guide.html,no
+page180_help-help-repairs.html,200,Home Help Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page180_help-help-repairs,yes
+page180_local-home-repairs-local-home-repair-tips.html,200,Home Local Home Repairs — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page180_local-home-repairs-local-home-repair-tips,yes
+page180_maintenance-maintenance-services.html,200,Home Maintenance — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page180_maintenance-maintenance-services,yes
+page180_watch-watch-repair-services.html,200,Home Watch Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page180_watch-watch-repair-services,yes
+page181_heating-heating-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page181_heating-heating-repair-cost.html,no
+page181_home-improvement-home-improvement-checklist.html,200,Home Home Improvement — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page181_home-improvement-home-improvement-checklist,yes
+page182_fabric-fabric-repair-checklist.html,200,Home Fabric Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page182_fabric-fabric-repair-checklist,yes
+page182_heating-heating-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page182_heating-heating-repair-services.html,no
+page182_help-help-repair-checklist.html,200,Home Help Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page182_help-help-repair-checklist,yes
+page182_local-home-repairs-local-home-repairs.html,200,Home Local Home Repairs — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page182_local-home-repairs-local-home-repairs,yes
+page182_maintenance-maintenance-checklist.html,200,Home Maintenance — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page182_maintenance-maintenance-checklist,yes
+page182_refrigerator-refrigerator-repair.html,200,Home Refrigerator Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page182_refrigerator-refrigerator-repair,yes
+page182_watch-watch-repairs-near-me.html,200,Home Watch Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page182_watch-watch-repairs-near-me,yes
+page183_heating-heating-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page183_heating-heating-repairs-near-me.html,no
+page183_home-improvement-home-improvement-home.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page183_home-improvement-home-improvement-home,yes
+page184_fabric-fabric-home-repair.html,200,Home Fabric Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page184_fabric-fabric-home-repair,yes
+page184_help-help-home-repair.html,200,Home Help Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page184_help-help-home-repair,yes
+page184_local-home-repairs-local-home-repair-checklist.html,200,Home Local Home Repairs — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page184_local-home-repairs-local-home-repair-checklist,yes
+page184_maintenance-maintenance-home.html,200,Home Maintenance — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page184_maintenance-maintenance-home,yes
+page184_optical-optical-repair.html,200,Home Optical Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page184_optical-optical-repair,yes
+page184_refrigerator-refrigerator-repair-near-me.html,200,Home Refrigerator Repair — Knox Demand Guide,1,137,Article,WARN_META+WARN_TITLE,/page184_refrigerator-refrigerator-repair-near-me,yes
+page185_home-improvement-home-improvement-guide.html,200,Home Home Improvement — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page185_home-improvement-home-improvement-guide,yes
+page185_windows-window-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page185_windows-window-repair.html,no
+page186_fabric-fabric-repair-guide.html,200,Home Fabric Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page186_fabric-fabric-repair-guide,yes
+page186_help-help-repair-guide.html,200,Home Help Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page186_help-help-repair-guide,yes
+page186_local-home-repairs-local-home-home-repair.html,200,Home Local Home Repairs — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page186_local-home-repairs-local-home-home-repair,yes
+page186_maintenance-maintenance-guide.html,200,Home Maintenance — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page186_maintenance-maintenance-guide,yes
+page186_optical-optical-repair-near-me.html,200,Home Optical Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page186_optical-optical-repair-near-me,yes
+page186_refrigerator-refrigerator-repair-tips.html,200,Home Refrigerator Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page186_refrigerator-refrigerator-repair-tips,yes
+page186_windows-window-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page186_windows-window-repair-near-me.html,no
+page187_home-improvement-home-improvement-cost.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page187_home-improvement-home-improvement-cost,yes
+page187_windows-window-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page187_windows-window-repair-tips.html,no
+page188_fabric-fabric-repair-cost.html,200,Home Fabric Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page188_fabric-fabric-repair-cost,yes
+page188_help-help-repair-cost.html,200,Home Help Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page188_help-help-repair-cost,yes
+page188_local-home-repairs-local-home-repair-guide.html,200,Home Local Home Repairs — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page188_local-home-repairs-local-home-repair-guide,yes
+page188_maintenance-maintenance-cost.html,200,Home Maintenance — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page188_maintenance-maintenance-cost,yes
+page188_optical-optical-repair-tips.html,200,Home Optical Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page188_optical-optical-repair-tips,yes
+page188_refrigerator-refrigerator-repairs.html,200,Home Refrigerator Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page188_refrigerator-refrigerator-repairs,yes
+page188_windows-window-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page188_windows-window-repairs.html,no
+page189_home-improvement-home-improvement-services.html,200,Home Home Improvement — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page189_home-improvement-home-improvement-services,yes
+page189_windows-window-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page189_windows-window-repair-checklist.html,no
+page19-bed-bug-bites.html,200,How to Get Rid of Bed Bugs — Complete Guide 2026,1,156,Article,OK+WARN_TITLE,/page19-bed-bug-bites,yes
+page19-garden-bed.html,200,How to Build a Raised Garden Bed — DIY Guide,1,132,Article,WARN_META+WARN_TITLE,/page19-garden-bed,yes
+page190_fabric-fabric-repair-services.html,200,Home Fabric Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page190_fabric-fabric-repair-services,yes
+page190_help-help-repair-services.html,200,Home Help Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page190_help-help-repair-services,yes
+page190_local-home-repairs-local-home-repair-cost.html,200,Home Local Home Repairs — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page190_local-home-repairs-local-home-repair-cost,yes
+page190_maintenance-maintenance-providers.html,200,Home Maintenance — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page190_maintenance-maintenance-providers,yes
+page190_optical-optical-repairs.html,200,Home Optical Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page190_optical-optical-repairs,yes
+page190_refrigerator-refrigerator-repair-checklist.html,200,Home Refrigerator Repair — Knox Demand Guide,1,139,Article,WARN_META+WARN_TITLE,/page190_refrigerator-refrigerator-repair-checklist,yes
+page190_windows-window-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page190_windows-window-home-repair.html,no
+page191_home-improvement-home-improvements-near-me.html,200,Home Home Improvement — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page191_home-improvement-home-improvements-near-me,yes
+page191_windows-window-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page191_windows-window-repair-guide.html,no
+page192_fabric-fabric-repairs-near-me.html,200,Home Fabric Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page192_fabric-fabric-repairs-near-me,yes
+page192_help-help-repairs-near-me.html,200,Home Help Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page192_help-help-repairs-near-me,yes
+page192_local-home-repairs-local-home-repair-services.html,200,Home Local Home Repairs — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page192_local-home-repairs-local-home-repair-services,yes
+page192_maintenance-maintenance-near-me.html,200,Home Maintenance — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page192_maintenance-maintenance-near-me,yes
+page192_optical-optical-repair-checklist.html,200,Home Optical Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page192_optical-optical-repair-checklist,yes
+page192_refrigerator-refrigerator-home-repair.html,200,Home Refrigerator Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page192_refrigerator-refrigerator-home-repair,yes
+page192_windows-window-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page192_windows-window-repair-cost.html,no
+page193_home-repair-home-repair.html,200,Home Home Repair — Knox Demand Guide,1,108,Article,WARN_META+WARN_TITLE,/page193_home-repair-home-repair,yes
+page193_windows-window-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page193_windows-window-repair-services.html,no
+page194_fix-fix-repair.html,200,Home Fix Repair — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page194_fix-fix-repair,yes
+page194_handyman-handyman.html,200,Home Handyman — Knox Demand Guide,1,102,Article,WARN_META+WARN_TITLE,/page194_handyman-handyman,yes
+page194_local-home-repairs-local-home-repairs-near-me.html,200,Home Local Home Repairs — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page194_local-home-repairs-local-home-repairs-near-me,yes
+page194_optical-optical-home-repair.html,200,Home Optical Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page194_optical-optical-home-repair,yes
+page194_refrigerator-refrigerator-repair-guide.html,200,Home Refrigerator Repair — Knox Demand Guide,1,135,Article,WARN_META+WARN_TITLE,/page194_refrigerator-refrigerator-repair-guide,yes
+page194_windows-window-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page194_windows-window-repairs-near-me.html,no
+page195_doors-door-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page195_doors-door-repair.html,no
+page195_home-repair-home-repair-near-me.html,200,Home Home Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page195_home-repair-home-repair-near-me,yes
+page196_doors-door-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page196_doors-door-repair-near-me.html,no
+page196_fix-fix-repair-near-me.html,200,Home Fix Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page196_fix-fix-repair-near-me,yes
+page196_handyman-handyman-near-me.html,200,Home Handyman — Knox Demand Guide,1,110,Article,WARN_META+WARN_TITLE,/page196_handyman-handyman-near-me,yes
+page196_optical-optical-repair-guide.html,200,Home Optical Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page196_optical-optical-repair-guide,yes
+page196_refrigerator-refrigerator-repair-cost.html,200,Home Refrigerator Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page196_refrigerator-refrigerator-repair-cost,yes
+page197_doors-door-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page197_doors-door-repair-tips.html,no
+page197_home-repair-home-repair-tips.html,200,Home Home Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page197_home-repair-home-repair-tips,yes
+page198_doors-door-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page198_doors-door-repairs.html,no
+page198_fix-fix-repair-tips.html,200,Home Fix Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page198_fix-fix-repair-tips,yes
+page198_handyman-handyman-tips.html,200,Home Handyman — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page198_handyman-handyman-tips,yes
+page198_optical-optical-repair-cost.html,200,Home Optical Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page198_optical-optical-repair-cost,yes
+page198_refrigerator-refrigerator-repair-services.html,200,Home Refrigerator Repair — Knox Demand Guide,1,138,Article,WARN_META+WARN_TITLE,/page198_refrigerator-refrigerator-repair-services,yes
+page199_doors-door-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page199_doors-door-repair-checklist.html,no
+page199_home-repair-home-repairs.html,200,Home Home Repair — Knox Demand Guide,1,109,Article,WARN_META+WARN_TITLE,/page199_home-repair-home-repairs,yes
+page20-toddler-bed.html,200,How to Choose the Right Bed Frame & Toddler Bed — Knox Demand,1,154,Article,OK+WARN_TITLE,/page20-toddler-bed,yes
+page200_doors-door-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page200_doors-door-home-repair.html,no
+page200_fix-fix-repairs.html,200,Home Fix Repair — Knox Demand Guide,1,112,Article,WARN_META+WARN_TITLE,/page200_fix-fix-repairs,yes
+page200_handyman-handymen.html,200,Home Handyman — Knox Demand Guide,1,102,Article,WARN_META+WARN_TITLE,/page200_handyman-handymen,yes
+page200_optical-optical-repair-services.html,200,Home Optical Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page200_optical-optical-repair-services,yes
+page200_refrigerator-refrigerator-repairs-near-me.html,200,Home Refrigerator Repair — Knox Demand Guide,1,138,Article,WARN_META+WARN_TITLE,/page200_refrigerator-refrigerator-repairs-near-me,yes
+page201_doors-door-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page201_doors-door-repair-guide.html,no
+page201_home-repair-home-repair-checklist.html,200,Home Home Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page201_home-repair-home-repair-checklist,yes
+page202_doors-door-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page202_doors-door-repair-cost.html,no
+page202_fix-fix-repair-checklist.html,200,Home Fix Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page202_fix-fix-repair-checklist,yes
+page202_handyman-handyman-checklist.html,200,Home Handyman — Knox Demand Guide,1,112,Article,WARN_META+WARN_TITLE,/page202_handyman-handyman-checklist,yes
+page202_optical-optical-repairs-near-me.html,200,Home Optical Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page202_optical-optical-repairs-near-me,yes
+page202_oven-oven-repair.html,200,Home Oven Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page202_oven-oven-repair,yes
+page203_doors-door-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page203_doors-door-repair-services.html,no
+page203_home-repair-home-home-repair.html,200,Home Home Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page203_home-repair-home-home-repair,yes
+page204_doors-door-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page204_doors-door-repairs-near-me.html,no
+page204_fix-fix-home-repair.html,200,Home Fix Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page204_fix-fix-home-repair,yes
+page204_handyman-handyman-home.html,200,Home Handyman — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page204_handyman-handyman-home,yes
+page204_jewelry-jewelry-repair.html,200,Home Jewelry Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page204_jewelry-jewelry-repair,yes
+page204_oven-oven-repair-near-me.html,200,Home Oven Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page204_oven-oven-repair-near-me,yes
+page205_home-repair-home-repair-guide.html,200,Home Home Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page205_home-repair-home-repair-guide,yes
+page205_siding-siding-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page205_siding-siding-repair.html,no
+page206_fix-fix-repair-guide.html,200,Home Fix Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page206_fix-fix-repair-guide,yes
+page206_handyman-handyman-guide.html,200,Home Handyman — Knox Demand Guide,1,108,Article,WARN_META+WARN_TITLE,/page206_handyman-handyman-guide,yes
+page206_jewelry-jewelry-repair-near-me.html,200,Home Jewelry Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page206_jewelry-jewelry-repair-near-me,yes
+page206_oven-oven-repair-tips.html,200,Home Oven Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page206_oven-oven-repair-tips,yes
+page206_siding-siding-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page206_siding-siding-repair-near-me.html,no
+page207_home-repair-home-repair-cost.html,200,Home Home Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page207_home-repair-home-repair-cost,yes
+page207_siding-siding-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page207_siding-siding-repair-tips.html,no
+page208_fix-fix-repair-cost.html,200,Home Fix Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page208_fix-fix-repair-cost,yes
+page208_handyman-handyman-cost.html,200,Home Handyman — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page208_handyman-handyman-cost,yes
+page208_jewelry-jewelry-repair-tips.html,200,Home Jewelry Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page208_jewelry-jewelry-repair-tips,yes
+page208_oven-oven-repairs.html,200,Home Oven Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page208_oven-oven-repairs,yes
+page208_siding-siding-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page208_siding-siding-repairs.html,no
+page209_home-repair-home-repair-services.html,200,Home Home Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page209_home-repair-home-repair-services,yes
+page209_siding-siding-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page209_siding-siding-repair-checklist.html,no
+page21-mattress.html,200,How to Choose the Right Mattress & Sizes — Knox Demand,1,150,Article,OK,/page21-mattress,yes
+page210_fix-fix-repair-services.html,200,Home Fix Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page210_fix-fix-repair-services,yes
+page210_handyman-handyman-services.html,200,Home Handyman — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page210_handyman-handyman-services,yes
+page210_jewelry-jewelry-repairs.html,200,Home Jewelry Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page210_jewelry-jewelry-repairs,yes
+page210_oven-oven-repair-checklist.html,200,Home Oven Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page210_oven-oven-repair-checklist,yes
+page210_siding-siding-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page210_siding-siding-home-repair.html,no
+page211_home-repair-home-repairs-near-me.html,200,Home Home Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page211_home-repair-home-repairs-near-me,yes
+page211_siding-siding-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page211_siding-siding-repair-guide.html,no
+page212_fix-fix-repairs-near-me.html,200,Home Fix Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page212_fix-fix-repairs-near-me,yes
+page212_handyman-handymen-near-me.html,200,Home Handyman — Knox Demand Guide,1,110,Article,WARN_META+WARN_TITLE,/page212_handyman-handymen-near-me,yes
+page212_jewelry-jewelry-repair-checklist.html,200,Home Jewelry Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page212_jewelry-jewelry-repair-checklist,yes
+page212_oven-oven-home-repair.html,200,Home Oven Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page212_oven-oven-home-repair,yes
+page212_siding-siding-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page212_siding-siding-repair-cost.html,no
+page213_siding-siding-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page213_siding-siding-repair-services.html,no
+page214_DIY-diy.html,200,Home Diy — Knox Demand Guide,1,92,Article,WARN_META+WARN_TITLE,/page214_DIY-diy,yes
+page214_jewelry-jewelry-home-repair.html,200,Home Jewelry Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page214_jewelry-jewelry-home-repair,yes
+page214_oven-oven-repair-guide.html,200,Home Oven Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page214_oven-oven-repair-guide,yes
+page214_siding-siding-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page214_siding-siding-repairs-near-me.html,no
+page215_deck-deck-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page215_deck-deck-repair.html,no
+page216_DIY-diy-near-me.html,200,Home Diy — Knox Demand Guide,1,100,Article,WARN_META+WARN_TITLE,/page216_DIY-diy-near-me,yes
+page216_deck-deck-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page216_deck-deck-repair-near-me.html,no
+page216_jewelry-jewelry-repair-guide.html,200,Home Jewelry Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page216_jewelry-jewelry-repair-guide,yes
+page216_oven-oven-repair-cost.html,200,Home Oven Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page216_oven-oven-repair-cost,yes
+page217_deck-deck-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page217_deck-deck-repair-tips.html,no
+page218_DIY-diy-tips.html,200,Home Diy — Knox Demand Guide,1,97,Article,WARN_META+WARN_TITLE,/page218_DIY-diy-tips,yes
+page218_deck-deck-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page218_deck-deck-repairs.html,no
+page218_jewelry-jewelry-repair-cost.html,200,Home Jewelry Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page218_jewelry-jewelry-repair-cost,yes
+page218_oven-oven-repair-services.html,200,Home Oven Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page218_oven-oven-repair-services,yes
+page219_deck-deck-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page219_deck-deck-repair-checklist.html,no
+page220_DIY-diys.html,200,Home Diy — Knox Demand Guide,1,93,Article,WARN_META+WARN_TITLE,/page220_DIY-diys,yes
+page220_deck-deck-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page220_deck-deck-home-repair.html,no
+page220_jewelry-jewelry-repair-services.html,200,Home Jewelry Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page220_jewelry-jewelry-repair-services,yes
+page220_oven-oven-repairs-near-me.html,200,Home Oven Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page220_oven-oven-repairs-near-me,yes
+page221_deck-deck-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page221_deck-deck-repair-guide.html,no
+page222_DIY-diy-checklist.html,200,Home Diy — Knox Demand Guide,1,102,Article,WARN_META+WARN_TITLE,/page222_DIY-diy-checklist,yes
+page222_deck-deck-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page222_deck-deck-repair-cost.html,no
+page222_jewelry-jewelry-repairs-near-me.html,200,Home Jewelry Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page222_jewelry-jewelry-repairs-near-me,yes
+page222_sink-sink-repair.html,200,Home Sink Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page222_sink-sink-repair,yes
+page223_deck-deck-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page223_deck-deck-repair-services.html,no
+page224_DIY-diy-home.html,200,Home Diy — Knox Demand Guide,1,97,Article,WARN_META+WARN_TITLE,/page224_DIY-diy-home,yes
+page224_deck-deck-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page224_deck-deck-repairs-near-me.html,no
+page224_electronics-electronics-repair.html,200,Home Electronics Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page224_electronics-electronics-repair,yes
+page224_sink-sink-repair-near-me.html,200,Home Sink Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page224_sink-sink-repair-near-me,yes
+page225_pest_control-pest-control.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page225_pest_control-pest-control.html,no
+page226_DIY-diy-guide.html,200,Home Diy — Knox Demand Guide,1,98,Article,WARN_META+WARN_TITLE,/page226_DIY-diy-guide,yes
+page226_electronics-electronics-repair-near-me.html,200,Home Electronics Repair — Knox Demand Guide,1,135,Article,WARN_META+WARN_TITLE,/page226_electronics-electronics-repair-near-me,yes
+page226_pest_control-pest-control-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page226_pest_control-pest-control-near-me.html,no
+page226_sink-sink-repair-tips.html,200,Home Sink Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page226_sink-sink-repair-tips,yes
+page227_pest_control-pest-control-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page227_pest_control-pest-control-tips.html,no
+page228_DIY-diy-cost.html,200,Home Diy — Knox Demand Guide,1,97,Article,WARN_META+WARN_TITLE,/page228_DIY-diy-cost,yes
+page228_electronics-electronics-repair-tips.html,200,Home Electronics Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page228_electronics-electronics-repair-tips,yes
+page228_pest_control-pest-controls.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page228_pest_control-pest-controls.html,no
+page228_sink-sink-repairs.html,200,Home Sink Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page228_sink-sink-repairs,yes
+page229_pest_control-pest-control-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page229_pest_control-pest-control-checklist.html,no
+page230_DIY-diy-services.html,200,Home Diy — Knox Demand Guide,1,101,Article,WARN_META+WARN_TITLE,/page230_DIY-diy-services,yes
+page230_electronics-electronics-repairs.html,200,Home Electronics Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page230_electronics-electronics-repairs,yes
+page230_pest_control-pest-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page230_pest_control-pest-home-repair.html,no
+page230_sink-sink-repair-checklist.html,200,Home Sink Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page230_sink-sink-repair-checklist,yes
+page231_pest_control-pest-control-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page231_pest_control-pest-control-guide.html,no
+page232_DIY-diys-near-me.html,200,Home Diy — Knox Demand Guide,1,101,Article,WARN_META+WARN_TITLE,/page232_DIY-diys-near-me,yes
+page232_electronics-electronics-repair-checklist.html,200,Home Electronics Repair — Knox Demand Guide,1,137,Article,WARN_META+WARN_TITLE,/page232_electronics-electronics-repair-checklist,yes
+page232_pest_control-pest-control-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page232_pest_control-pest-control-cost.html,no
+page232_sink-sink-home-repair.html,200,Home Sink Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page232_sink-sink-home-repair,yes
+page233_pest_control-pest-control-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page233_pest_control-pest-control-services.html,no
+page234_electronics-electronics-home-repair.html,200,Home Electronics Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page234_electronics-electronics-home-repair,yes
+page234_home-improvement-home-improvement.html,200,Home Home Improvement — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page234_home-improvement-home-improvement,yes
+page234_pest_control-pest-controls-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page234_pest_control-pest-controls-near-me.html,no
+page234_sink-sink-repair-guide.html,200,Home Sink Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page234_sink-sink-repair-guide,yes
+page236_dryer-dryer-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page236_dryer-dryer-repair.html,no
+page236_electronics-electronics-repair-guide.html,200,Home Electronics Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page236_electronics-electronics-repair-guide,yes
+page236_home-improvement-home-improvement-near-me.html,200,Home Home Improvement — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page236_home-improvement-home-improvement-near-me,yes
+page236_sink-sink-repair-cost.html,200,Home Sink Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page236_sink-sink-repair-cost,yes
+page237_dryer-dryer-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page237_dryer-dryer-repair-near-me.html,no
+page238_dryer-dryer-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page238_dryer-dryer-repair-tips.html,no
+page238_electronics-electronics-repair-cost.html,200,Home Electronics Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page238_electronics-electronics-repair-cost,yes
+page238_home-improvement-home-improvement-tips.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page238_home-improvement-home-improvement-tips,yes
+page238_sink-sink-repair-services.html,200,Home Sink Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page238_sink-sink-repair-services,yes
+page239_dryer-dryer-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page239_dryer-dryer-repairs.html,no
+page23_basics-home-repair-basics.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page23_basics-home-repair-basics.html,no
+page23_hvac-furnace-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page23_hvac-furnace-repair,yes
+page240_dryer-dryer-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page240_dryer-dryer-repair-checklist.html,no
+page240_electronics-electronics-repair-services.html,200,Home Electronics Repair — Knox Demand Guide,1,136,Article,WARN_META+WARN_TITLE,/page240_electronics-electronics-repair-services,yes
+page240_home-improvement-home-improvements.html,200,Home Home Improvement — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page240_home-improvement-home-improvements,yes
+page240_sink-sink-repairs-near-me.html,200,Home Sink Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page240_sink-sink-repairs-near-me,yes
+page241_dryer-dryer-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page241_dryer-dryer-home-repair.html,no
+page242_dryer-dryer-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page242_dryer-dryer-repair-guide.html,no
+page242_electronics-electronics-repairs-near-me.html,200,Home Electronics Repair — Knox Demand Guide,1,136,Article,WARN_META+WARN_TITLE,/page242_electronics-electronics-repairs-near-me,yes
+page242_home-improvement-home-improvement-checklist.html,200,Home Home Improvement — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page242_home-improvement-home-improvement-checklist,yes
+page242_toilet-toilet-repair.html,200,Home Toilet Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page242_toilet-toilet-repair,yes
+page243_dryer-dryer-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page243_dryer-dryer-repair-cost.html,no
+page244_computer-computer-repair.html,200,Home Computer Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page244_computer-computer-repair,yes
+page244_dryer-dryer-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page244_dryer-dryer-repair-services.html,no
+page244_home-improvement-home-improvement-home.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page244_home-improvement-home-improvement-home,yes
+page244_toilet-toilet-repair-near-me.html,200,Home Toilet Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page244_toilet-toilet-repair-near-me,yes
+page245_dryer-dryer-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page245_dryer-dryer-repairs-near-me.html,no
+page246_computer-computer-repair-near-me.html,200,Home Computer Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page246_computer-computer-repair-near-me,yes
+page246_home-improvement-home-improvement-guide.html,200,Home Home Improvement — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page246_home-improvement-home-improvement-guide,yes
+page246_refrigerator-refrigerator-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page246_refrigerator-refrigerator-repair.html,no
+page246_toilet-toilet-repair-tips.html,200,Home Toilet Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page246_toilet-toilet-repair-tips,yes
+page247_refrigerator-refrigerator-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page247_refrigerator-refrigerator-repair-near-me.html,no
+page248_computer-computer-repair-tips.html,200,Home Computer Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page248_computer-computer-repair-tips,yes
+page248_home-improvement-home-improvement-cost.html,200,Home Home Improvement — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page248_home-improvement-home-improvement-cost,yes
+page248_refrigerator-refrigerator-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page248_refrigerator-refrigerator-repair-tips.html,no
+page248_toilet-toilet-repairs.html,200,Home Toilet Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page248_toilet-toilet-repairs,yes
+page249_refrigerator-refrigerator-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page249_refrigerator-refrigerator-repairs.html,no
+page24_basics-home-repair-for-beginners.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page24_basics-home-repair-for-beginners.html,no
+page250_computer-computer-repairs.html,200,Home Computer Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page250_computer-computer-repairs,yes
+page250_home-improvement-home-improvement-services.html,200,Home Home Improvement — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page250_home-improvement-home-improvement-services,yes
+page250_refrigerator-refrigerator-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page250_refrigerator-refrigerator-repair-checklist.html,no
+page250_toilet-toilet-repair-checklist.html,200,Home Toilet Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page250_toilet-toilet-repair-checklist,yes
+page251_refrigerator-refrigerator-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page251_refrigerator-refrigerator-home-repair.html,no
+page252_computer-computer-repair-checklist.html,200,Home Computer Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page252_computer-computer-repair-checklist,yes
+page252_home-improvement-home-improvements-near-me.html,200,Home Home Improvement — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page252_home-improvement-home-improvements-near-me,yes
+page252_refrigerator-refrigerator-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page252_refrigerator-refrigerator-repair-guide.html,no
+page252_toilet-toilet-home-repair.html,200,Home Toilet Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page252_toilet-toilet-home-repair,yes
+page253_refrigerator-refrigerator-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page253_refrigerator-refrigerator-repair-cost.html,no
+page254_computer-computer-home-repair.html,200,Home Computer Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page254_computer-computer-home-repair,yes
+page254_refrigerator-refrigerator-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page254_refrigerator-refrigerator-repair-services.html,no
+page254_toilet-toilet-repair-guide.html,200,Home Toilet Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page254_toilet-toilet-repair-guide,yes
+page255_refrigerator-refrigerator-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page255_refrigerator-refrigerator-repairs-near-me.html,no
+page256_computer-computer-repair-guide.html,200,Home Computer Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page256_computer-computer-repair-guide,yes
+page256_oven-oven-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page256_oven-oven-repair.html,no
+page256_toilet-toilet-repair-cost.html,200,Home Toilet Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page256_toilet-toilet-repair-cost,yes
+page257_oven-oven-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page257_oven-oven-repair-near-me.html,no
+page258_computer-computer-repair-cost.html,200,Home Computer Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page258_computer-computer-repair-cost,yes
+page258_oven-oven-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page258_oven-oven-repair-tips.html,no
+page258_toilet-toilet-repair-services.html,200,Home Toilet Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page258_toilet-toilet-repair-services,yes
+page259_oven-oven-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page259_oven-oven-repairs.html,no
+page25_basics-easy-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page25_basics-easy-home-repair.html,no
+page25_hvac-boiler-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page25_hvac-boiler-repair,yes
+page260_computer-computer-repair-services.html,200,Home Computer Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page260_computer-computer-repair-services,yes
+page260_oven-oven-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page260_oven-oven-repair-checklist.html,no
+page260_toilet-toilet-repairs-near-me.html,200,Home Toilet Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page260_toilet-toilet-repairs-near-me,yes
+page261_oven-oven-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page261_oven-oven-home-repair.html,no
+page262_carpet-carpet-repair.html,200,Home Carpet Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page262_carpet-carpet-repair,yes
+page262_computer-computer-repairs-near-me.html,200,Home Computer Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page262_computer-computer-repairs-near-me,yes
+page262_oven-oven-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page262_oven-oven-repair-guide.html,no
+page263_oven-oven-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page263_oven-oven-repair-cost.html,no
+page264_carpet-carpet-repair-near-me.html,200,Home Carpet Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page264_carpet-carpet-repair-near-me,yes
+page264_mobile-mobile-repair.html,200,Home Mobile Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page264_mobile-mobile-repair,yes
+page264_oven-oven-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page264_oven-oven-repair-services.html,no
+page265_oven-oven-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page265_oven-oven-repairs-near-me.html,no
+page266_carpet-carpet-repair-tips.html,200,Home Carpet Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page266_carpet-carpet-repair-tips,yes
+page266_mobile-mobile-repair-near-me.html,200,Home Mobile Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page266_mobile-mobile-repair-near-me,yes
+page266_sink-sink-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page266_sink-sink-repair.html,no
+page267_sink-sink-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page267_sink-sink-repair-near-me.html,no
+page268_carpet-carpet-repairs.html,200,Home Carpet Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page268_carpet-carpet-repairs,yes
+page268_mobile-mobile-repair-tips.html,200,Home Mobile Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page268_mobile-mobile-repair-tips,yes
+page268_sink-sink-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page268_sink-sink-repair-tips.html,no
+page269_sink-sink-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page269_sink-sink-repairs.html,no
+page26_basics-basic-home-repair-tools.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page26_basics-basic-home-repair-tools.html,no
+page270_carpet-carpet-repair-checklist.html,200,Home Carpet Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page270_carpet-carpet-repair-checklist,yes
+page270_mobile-mobile-repairs.html,200,Home Mobile Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page270_mobile-mobile-repairs,yes
+page270_sink-sink-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page270_sink-sink-repair-checklist.html,no
+page271_sink-sink-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page271_sink-sink-home-repair.html,no
+page272_carpet-carpet-home-repair.html,200,Home Carpet Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page272_carpet-carpet-home-repair,yes
+page272_mobile-mobile-repair-checklist.html,200,Home Mobile Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page272_mobile-mobile-repair-checklist,yes
+page272_sink-sink-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page272_sink-sink-repair-guide.html,no
+page273_sink-sink-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page273_sink-sink-repair-cost.html,no
+page274_carpet-carpet-repair-guide.html,200,Home Carpet Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page274_carpet-carpet-repair-guide,yes
+page274_mobile-mobile-home-repair.html,200,Home Mobile Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page274_mobile-mobile-home-repair,yes
+page274_sink-sink-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page274_sink-sink-repair-services.html,no
+page275_sink-sink-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page275_sink-sink-repairs-near-me.html,no
+page276_carpet-carpet-repair-cost.html,200,Home Carpet Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page276_carpet-carpet-repair-cost,yes
+page276_mobile-mobile-repair-guide.html,200,Home Mobile Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page276_mobile-mobile-repair-guide,yes
+page276_toilet-toilet-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page276_toilet-toilet-repair.html,no
+page277_toilet-toilet-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page277_toilet-toilet-repair-near-me.html,no
+page278_carpet-carpet-repair-services.html,200,Home Carpet Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page278_carpet-carpet-repair-services,yes
+page278_mobile-mobile-repair-cost.html,200,Home Mobile Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page278_mobile-mobile-repair-cost,yes
+page278_toilet-toilet-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page278_toilet-toilet-repair-tips.html,no
+page279_toilet-toilet-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page279_toilet-toilet-repairs.html,no
+page27_basics-essential-home-repair-tools.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page27_basics-essential-home-repair-tools.html,no
+page27_hvac-ac-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page27_hvac-ac-repair,yes
+page280_carpet-carpet-repairs-near-me.html,200,Home Carpet Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page280_carpet-carpet-repairs-near-me,yes
+page280_mobile-mobile-repair-services.html,200,Home Mobile Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page280_mobile-mobile-repair-services,yes
+page280_toilet-toilet-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page280_toilet-toilet-repair-checklist.html,no
+page281_toilet-toilet-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page281_toilet-toilet-home-repair.html,no
+page282_flooring-flooring-repair.html,200,Home Flooring Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page282_flooring-flooring-repair,yes
+page282_mobile-mobile-repairs-near-me.html,200,Home Mobile Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page282_mobile-mobile-repairs-near-me,yes
+page282_toilet-toilet-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page282_toilet-toilet-repair-guide.html,no
+page283_toilet-toilet-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page283_toilet-toilet-repair-cost.html,no
+page284_flooring-flooring-repair-near-me.html,200,Home Flooring Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page284_flooring-flooring-repair-near-me,yes
+page284_phone-phone-repair.html,200,Home Phone Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page284_phone-phone-repair,yes
+page284_toilet-toilet-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page284_toilet-toilet-repair-services.html,no
+page285_toilet-toilet-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page285_toilet-toilet-repairs-near-me.html,no
+page286_flooring-flooring-repair-tips.html,200,Home Flooring Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page286_flooring-flooring-repair-tips,yes
+page286_phone-phone-repair-near-me.html,200,Home Phone Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page286_phone-phone-repair-near-me,yes
+page287_carpet-carpet-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page287_carpet-carpet-repair.html,no
+page288_carpet-carpet-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page288_carpet-carpet-repair-near-me.html,no
+page288_flooring-flooring-repairs.html,200,Home Flooring Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page288_flooring-flooring-repairs,yes
+page288_phone-phone-repair-tips.html,200,Home Phone Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page288_phone-phone-repair-tips,yes
+page289_carpet-carpet-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page289_carpet-carpet-repair-tips.html,no
+page28_basics-home-repair-kit.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page28_basics-home-repair-kit.html,no
+page290_carpet-carpet-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page290_carpet-carpet-repairs.html,no
+page290_flooring-flooring-repair-checklist.html,200,Home Flooring Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page290_flooring-flooring-repair-checklist,yes
+page290_phone-phone-repairs.html,200,Home Phone Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page290_phone-phone-repairs,yes
+page291_carpet-carpet-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page291_carpet-carpet-repair-checklist.html,no
+page292_carpet-carpet-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page292_carpet-carpet-home-repair.html,no
+page292_flooring-flooring-home-repair.html,200,Home Flooring Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page292_flooring-flooring-home-repair,yes
+page292_phone-phone-repair-checklist.html,200,Home Phone Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page292_phone-phone-repair-checklist,yes
+page293_carpet-carpet-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page293_carpet-carpet-repair-guide.html,no
+page294_carpet-carpet-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page294_carpet-carpet-repair-cost.html,no
+page294_flooring-flooring-repair-guide.html,200,Home Flooring Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page294_flooring-flooring-repair-guide,yes
+page294_phone-phone-home-repair.html,200,Home Phone Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page294_phone-phone-home-repair,yes
+page295_carpet-carpet-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page295_carpet-carpet-repair-services.html,no
+page296_carpet-carpet-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page296_carpet-carpet-repairs-near-me.html,no
+page296_flooring-flooring-repair-cost.html,200,Home Flooring Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page296_flooring-flooring-repair-cost,yes
+page296_phone-phone-repair-guide.html,200,Home Phone Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page296_phone-phone-repair-guide,yes
+page297_flooring-flooring-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page297_flooring-flooring-repair.html,no
+page298_flooring-flooring-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page298_flooring-flooring-repair-near-me.html,no
+page298_flooring-flooring-repair-services.html,200,Home Flooring Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page298_flooring-flooring-repair-services,yes
+page298_phone-phone-repair-cost.html,200,Home Phone Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page298_phone-phone-repair-cost,yes
+page299_flooring-flooring-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page299_flooring-flooring-repair-tips.html,no
+page29_basics-home-repair-safety.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page29_basics-home-repair-safety.html,no
+page29_hvac-hvac-maintenance.html,200,Home Hvac Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page29_hvac-hvac-maintenance,yes
+page300_flooring-flooring-repairs-near-me.html,200,Home Flooring Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page300_flooring-flooring-repairs-near-me,yes
+page300_flooring-flooring-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page300_flooring-flooring-repairs.html,no
+page300_phone-phone-repair-services.html,200,Home Phone Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page300_phone-phone-repair-services,yes
+page301_flooring-flooring-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page301_flooring-flooring-repair-checklist.html,no
+page302_chimney-chimney-repair.html,200,Home Chimney Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page302_chimney-chimney-repair,yes
+page302_flooring-flooring-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page302_flooring-flooring-home-repair.html,no
+page302_phone-phone-repairs-near-me.html,200,Home Phone Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page302_phone-phone-repairs-near-me,yes
+page303_flooring-flooring-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page303_flooring-flooring-repair-guide.html,no
+page304_camera-camera-repair.html,200,Home Camera Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page304_camera-camera-repair,yes
+page304_chimney-chimney-repair-near-me.html,200,Home Chimney Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page304_chimney-chimney-repair-near-me,yes
+page304_flooring-flooring-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page304_flooring-flooring-repair-cost.html,no
+page305_flooring-flooring-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page305_flooring-flooring-repair-services.html,no
+page306_camera-camera-repair-near-me.html,200,Home Camera Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page306_camera-camera-repair-near-me,yes
+page306_chimney-chimney-repair-tips.html,200,Home Chimney Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page306_chimney-chimney-repair-tips,yes
+page306_flooring-flooring-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page306_flooring-flooring-repairs-near-me.html,no
+page307_chimney-chimney-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page307_chimney-chimney-repair.html,no
+page308_camera-camera-repair-tips.html,200,Home Camera Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page308_camera-camera-repair-tips,yes
+page308_chimney-chimney-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page308_chimney-chimney-repair-near-me.html,no
+page308_chimney-chimney-repairs.html,200,Home Chimney Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page308_chimney-chimney-repairs,yes
+page309_chimney-chimney-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page309_chimney-chimney-repair-tips.html,no
+page30_basics-safety-tips-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page30_basics-safety-tips-home-repair.html,no
+page310_camera-camera-repairs.html,200,Home Camera Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page310_camera-camera-repairs,yes
+page310_chimney-chimney-repair-checklist.html,200,Home Chimney Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page310_chimney-chimney-repair-checklist,yes
+page310_chimney-chimney-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page310_chimney-chimney-repairs.html,no
+page311_chimney-chimney-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page311_chimney-chimney-repair-checklist.html,no
+page312_camera-camera-repair-checklist.html,200,Home Camera Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page312_camera-camera-repair-checklist,yes
+page312_chimney-chimney-home-repair.html,200,Home Chimney Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page312_chimney-chimney-home-repair,yes
+page313_chimney-chimney-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page313_chimney-chimney-repair-guide.html,no
+page314_camera-camera-home-repair.html,200,Home Camera Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page314_camera-camera-home-repair,yes
+page314_chimney-chimney-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page314_chimney-chimney-repair-cost.html,no
+page314_chimney-chimney-repair-guide.html,200,Home Chimney Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page314_chimney-chimney-repair-guide,yes
+page315_chimney-chimney-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page315_chimney-chimney-repair-services.html,no
+page316_camera-camera-repair-guide.html,200,Home Camera Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page316_camera-camera-repair-guide,yes
+page316_chimney-chimney-repair-cost.html,200,Home Chimney Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page316_chimney-chimney-repair-cost,yes
+page316_chimney-chimney-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page316_chimney-chimney-repairs-near-me.html,no
+page317_garbage-garbage-disposal.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page317_garbage-garbage-disposal.html,no
+page318_camera-camera-repair-cost.html,200,Home Camera Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page318_camera-camera-repair-cost,yes
+page318_chimney-chimney-repair-services.html,200,Home Chimney Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page318_chimney-chimney-repair-services,yes
+page318_garbage-garbage-disposal-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page318_garbage-garbage-disposal-near-me.html,no
+page319_garbage-garbage-disposal-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page319_garbage-garbage-disposal-tips.html,no
+page31_basics-home-repair-hazards.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page31_basics-home-repair-hazards.html,no
+page31_hvac-heat-pump-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page31_hvac-heat-pump-repair,yes
+page320_camera-camera-repair-services.html,200,Home Camera Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page320_camera-camera-repair-services,yes
+page320_chimney-chimney-repairs-near-me.html,200,Home Chimney Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page320_chimney-chimney-repairs-near-me,yes
+page320_garbage-garbage-disposals.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page320_garbage-garbage-disposals.html,no
+page321_garbage-garbage-disposal-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page321_garbage-garbage-disposal-checklist.html,no
+page322_camera-camera-repairs-near-me.html,200,Home Camera Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page322_camera-camera-repairs-near-me,yes
+page322_garbage-garbage-disposal-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page322_garbage-garbage-disposal-home-repair.html,no
+page322_garbage-garbage-repair.html,200,Home Garbage Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page322_garbage-garbage-repair,yes
+page323_garbage-garbage-disposal-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page323_garbage-garbage-disposal-guide.html,no
+page324_garbage-garbage-disposal-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page324_garbage-garbage-disposal-cost.html,no
+page324_garbage-garbage-repair-near-me.html,200,Home Garbage Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page324_garbage-garbage-repair-near-me,yes
+page325_garbage-garbage-disposal-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page325_garbage-garbage-disposal-services.html,no
+page326_garbage-garbage-disposal-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page326_garbage-garbage-disposal-near-me.html,no
+page326_garbage-garbage-repair-tips.html,200,Home Garbage Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page326_garbage-garbage-repair-tips,yes
+page327_lock-lock-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page327_lock-lock-repair.html,no
+page328_garbage-garbage-repairs.html,200,Home Garbage Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page328_garbage-garbage-repairs,yes
+page328_lock-lock-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page328_lock-lock-repair-near-me.html,no
+page329_lock-lock-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page329_lock-lock-repair-tips.html,no
+page32_basics-monthly-home-maintenance-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page32_basics-monthly-home-maintenance-checklist.html,no
+page330_garbage-garbage-repair-checklist.html,200,Home Garbage Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page330_garbage-garbage-repair-checklist,yes
+page330_lock-locks-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page330_lock-locks-repair.html,no
+page331_lock-lock-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page331_lock-lock-repair-checklist.html,no
+page332_garbage-garbage-home-repair.html,200,Home Garbage Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page332_garbage-garbage-home-repair,yes
+page332_lock-lock-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page332_lock-lock-home-repair.html,no
+page333_lock-lock-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page333_lock-lock-repair-guide.html,no
+page334_garbage-garbage-repair-guide.html,200,Home Garbage Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page334_garbage-garbage-repair-guide,yes
+page334_lock-lock-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page334_lock-lock-repair-cost.html,no
+page335_lock-lock-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page335_lock-lock-repair-services.html,no
+page336_garbage-garbage-repair-cost.html,200,Home Garbage Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page336_garbage-garbage-repair-cost,yes
+page336_lock-locks-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page336_lock-locks-repair-near-me.html,no
+page338_ceiling-ceiling-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page338_ceiling-ceiling-repair.html,no
+page338_garbage-garbage-repair-services.html,200,Home Garbage Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page338_garbage-garbage-repair-services,yes
+page339_ceiling-ceiling-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page339_ceiling-ceiling-repair-near-me.html,no
+page33_hvac-duct-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page33_hvac-duct-repair,yes
+page33_kitchen-kitchen-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page33_kitchen-kitchen-repair.html,no
+page340_ceiling-ceiling-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page340_ceiling-ceiling-repair-tips.html,no
+page341_ceiling-ceiling-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page341_ceiling-ceiling-repairs.html,no
+page342_ceiling-ceiling-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page342_ceiling-ceiling-repair-checklist.html,no
+page343_ceiling-ceiling-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page343_ceiling-ceiling-home-repair.html,no
+page344_ceiling-ceiling-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page344_ceiling-ceiling-repair-guide.html,no
+page345_ceiling-ceiling-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page345_ceiling-ceiling-repair-cost.html,no
+page346_ceiling-ceiling-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page346_ceiling-ceiling-repair-services.html,no
+page347_ceiling-ceiling-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page347_ceiling-ceiling-repairs-near-me.html,no
+page348_wall-wall-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page348_wall-wall-repair.html,no
+page349_wall-wall-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page349_wall-wall-repair-near-me.html,no
+page34_fireplace-fireplace-repair.html,200,Home Fireplace Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page34_fireplace-fireplace-repair,yes
+page34_kitchen-kitchen-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page34_kitchen-kitchen-repair-tips.html,no
+page350_wall-wall-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page350_wall-wall-repair-tips.html,no
+page351_wall-wall-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page351_wall-wall-repairs.html,no
+page352_wall-wall-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page352_wall-wall-repair-checklist.html,no
+page353_wall-wall-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page353_wall-wall-home-repair.html,no
+page354_wall-wall-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page354_wall-wall-repair-guide.html,no
+page355_wall-wall-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page355_wall-wall-repair-cost.html,no
+page356_wall-wall-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page356_wall-wall-repair-services.html,no
+page357_wall-wall-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page357_wall-wall-repairs-near-me.html,no
+page358_window-window-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page358_window-window-repair.html,no
+page359_window-window-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page359_window-window-repair-near-me.html,no
+page35_hvac-thermostat-installation.html,200,Home Hvac Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page35_hvac-thermostat-installation,yes
+page35_kitchen-kitchen-repair-ideas.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page35_kitchen-kitchen-repair-ideas.html,no
+page360_window-window-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page360_window-window-repair-tips.html,no
+page361_window-window-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page361_window-window-repairs.html,no
+page362_window-window-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page362_window-window-repair-checklist.html,no
+page363_window-window-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page363_window-window-home-repair.html,no
+page364_window-window-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page364_window-window-repair-guide.html,no
+page365_window-window-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page365_window-window-repair-cost.html,no
+page366_window-window-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page366_window-window-repair-services.html,no
+page367_window-window-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page367_window-window-repairs-near-me.html,no
+page368_door-door-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page368_door-door-repair.html,no
+page369_door-door-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page369_door-door-repair-near-me.html,no
+page36_fireplace-fireplace-repair-near-me.html,200,Home Fireplace Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page36_fireplace-fireplace-repair-near-me,yes
+page36_hvac-furnace-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page36_hvac-furnace-repair,yes
+page36_kitchen-kitchen-repair-ideas.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page36_kitchen-kitchen-repair-ideas.html,no
+page370_door-door-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page370_door-door-repair-tips.html,no
+page371_door-door-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page371_door-door-repairs.html,no
+page372_door-door-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page372_door-door-repair-checklist.html,no
+page373_door-door-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page373_door-door-home-repair.html,no
+page374_door-door-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page374_door-door-repair-guide.html,no
+page375_door-door-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page375_door-door-repair-cost.html,no
+page376_door-door-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page376_door-door-repair-services.html,no
+page377_door-door-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page377_door-door-repairs-near-me.html,no
+page378_roof-roof-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page378_roof-roof-repair.html,no
+page379_roof-roof-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page379_roof-roof-repair-near-me.html,no
+page37_hvac-air-filter-replacement.html,200,Home Hvac Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page37_hvac-air-filter-replacement,yes
+page37_kitchen-kitchen-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page37_kitchen-kitchen-repair-near-me.html,no
+page380_roof-roof-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page380_roof-roof-repair-tips.html,no
+page381_roof-roof-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page381_roof-roof-repairs.html,no
+page382_roof-roof-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page382_roof-roof-repair-checklist.html,no
+page383_roof-roof-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page383_roof-roof-home-repair.html,no
+page384_roof-roof-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page384_roof-roof-repair-guide.html,no
+page385_roof-roof-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page385_roof-roof-repair-cost.html,no
+page386_roof-roof-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page386_roof-roof-repair-services.html,no
+page387_roof-roof-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page387_roof-roof-repairs-near-me.html,no
+page389_attic-attic-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page389_attic-attic-repair.html,no
+page38_fireplace-fireplace-repair-tips.html,200,Home Fireplace Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page38_fireplace-fireplace-repair-tips,yes
+page38_hvac-boiler-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page38_hvac-boiler-repair,yes
+page38_kitchen-kitchen-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page38_kitchen-kitchen-repairs.html,no
+page390_attic-attic-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page390_attic-attic-repair-near-me.html,no
+page391_attic-attic-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page391_attic-attic-repair-tips.html,no
+page392_attic-attic-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page392_attic-attic-repairs.html,no
+page393_attic-attic-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page393_attic-attic-repair-checklist.html,no
+page394_attic-attic-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page394_attic-attic-home-repair.html,no
+page395_attic-attic-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page395_attic-attic-repair-guide.html,no
+page396_attic-attic-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page396_attic-attic-repair-cost.html,no
+page397_attic-attic-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page397_attic-attic-repair-services.html,no
+page398_attic-attic-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page398_attic-attic-repairs-near-me.html,no
+page399_basement-basement-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page399_basement-basement-repair.html,no
+page39_hvac-vent-cleaning.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page39_hvac-vent-cleaning,yes
+page39_kitchen-kitchen-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page39_kitchen-kitchen-repair-checklist.html,no
+page400_basement-basement-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page400_basement-basement-repair-near-me.html,no
+page401_basement-basement-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page401_basement-basement-repair-tips.html,no
+page402_basement-basement-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page402_basement-basement-repairs.html,no
+page403_basement-basement-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page403_basement-basement-repair-checklist.html,no
+page404_basement-basement-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page404_basement-basement-home-repair.html,no
+page405_basement-basement-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page405_basement-basement-repair-guide.html,no
+page406_basement-basement-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page406_basement-basement-repair-cost.html,no
+page407_basement-basement-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page407_basement-basement-repair-services.html,no
+page408_basement-basement-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page408_basement-basement-repairs-near-me.html,no
+page409_furnace-furnace-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page409_furnace-furnace-repair.html,no
+page40_fireplace-fireplace-repairs.html,200,Home Fireplace Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page40_fireplace-fireplace-repairs,yes
+page40_hvac-ac-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page40_hvac-ac-repair,yes
+page40_kitchen-kitchen-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page40_kitchen-kitchen-home-repair.html,no
+page410_furnace-furnace-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page410_furnace-furnace-repair-near-me.html,no
+page411_furnace-furnace-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page411_furnace-furnace-repair-tips.html,no
+page412_furnace-furnace-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page412_furnace-furnace-repairs.html,no
+page413_furnace-furnace-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page413_furnace-furnace-repair-checklist.html,no
+page414_furnace-furnace-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page414_furnace-furnace-home-repair.html,no
+page415_furnace-furnace-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page415_furnace-furnace-repair-guide.html,no
+page416_furnace-furnace-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page416_furnace-furnace-repair-cost.html,no
+page417_furnace-furnace-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page417_furnace-furnace-repair-services.html,no
+page418_furnace-furnace-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page418_furnace-furnace-repairs-near-me.html,no
+page419_boiler-boiler-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page419_boiler-boiler-repair.html,no
+page41_hvac-furnace-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page41_hvac-furnace-repair,yes
+page41_hvac-heat-recovery-ventilator.html,200,Home Hvac Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page41_hvac-heat-recovery-ventilator,yes
+page41_kitchen-kitchen-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page41_kitchen-kitchen-repair-guide.html,no
+page420_boiler-boiler-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page420_boiler-boiler-repair-near-me.html,no
+page421_boiler-boiler-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page421_boiler-boiler-repair-tips.html,no
+page422_boiler-boiler-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page422_boiler-boiler-repairs.html,no
+page423_boiler-boiler-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page423_boiler-boiler-repair-checklist.html,no
+page424_boiler-boiler-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page424_boiler-boiler-home-repair.html,no
+page425_boiler-boiler-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page425_boiler-boiler-repair-guide.html,no
+page426_boiler-boiler-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page426_boiler-boiler-repair-cost.html,no
+page427_boiler-boiler-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page427_boiler-boiler-repair-services.html,no
+page428_boiler-boiler-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page428_boiler-boiler-repairs-near-me.html,no
+page429_AC-ac-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page429_AC-ac-repair.html,no
+page42_fireplace-fireplace-repair-checklist.html,200,Home Fireplace Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page42_fireplace-fireplace-repair-checklist,yes
+page42_hvac-hvac-maintenance.html,200,Home Hvac Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page42_hvac-hvac-maintenance,yes
+page42_kitchen-kitchen-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page42_kitchen-kitchen-repair-cost.html,no
+page430_AC-ac-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page430_AC-ac-repair-near-me.html,no
+page431_AC-ac-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page431_AC-ac-repair-tips.html,no
+page432_AC-ac-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page432_AC-ac-repairs.html,no
+page433_AC-ac-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page433_AC-ac-repair-checklist.html,no
+page434_AC-ac-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page434_AC-ac-home-repair.html,no
+page435_AC-ac-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page435_AC-ac-repair-guide.html,no
+page436_AC-ac-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page436_AC-ac-repair-cost.html,no
+page437_AC-ac-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page437_AC-ac-repair-services.html,no
+page438_AC-ac-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page438_AC-ac-repairs-near-me.html,no
+page439_HVAC-hvac-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page439_HVAC-hvac-repair.html,no
+page43_bathroom-bathroom-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page43_bathroom-bathroom-repair.html,no
+page43_hvac-boiler-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page43_hvac-boiler-repair,yes
+page440_HVAC-hvac-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page440_HVAC-hvac-repair-near-me.html,no
+page441_HVAC-hvac-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page441_HVAC-hvac-repair-tips.html,no
+page442_HVAC-hvac-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page442_HVAC-hvac-repairs.html,no
+page443_HVAC-hvac-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page443_HVAC-hvac-repair-checklist.html,no
+page444_HVAC-hvac-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page444_HVAC-hvac-home-repair.html,no
+page445_HVAC-hvac-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page445_HVAC-hvac-repair-guide.html,no
+page446_HVAC-hvac-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page446_HVAC-hvac-repair-cost.html,no
+page447_HVAC-hvac-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page447_HVAC-hvac-repair-services.html,no
+page448_HVAC-hvac-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page448_HVAC-hvac-repairs-near-me.html,no
+page44_bathroom-bathroom-repair-ideas.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page44_bathroom-bathroom-repair-ideas.html,no
+page44_fireplace-fireplace-home-repair.html,200,Home Fireplace Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page44_fireplace-fireplace-home-repair,yes
+page44_hvac-heat-pump-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page44_hvac-heat-pump-repair,yes
+page451_waterheater-water-heater-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page451_waterheater-water-heater-repair.html,no
+page452_waterheater-water-heater-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page452_waterheater-water-heater-repair-near-me.html,no
+page453_waterheater-water-heater-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page453_waterheater-water-heater-repair-tips.html,no
+page454_waterheater-water-heater-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page454_waterheater-water-heater-repairs.html,no
+page455_waterheater-water-heater-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page455_waterheater-water-heater-repair-checklist.html,no
+page456_waterheater-water-heater-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page456_waterheater-water-heater-home-repair.html,no
+page457_waterheater-water-heater-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page457_waterheater-water-heater-repair-guide.html,no
+page458_waterheater-water-heater-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page458_waterheater-water-heater-repair-cost.html,no
+page459_waterheater-water-heater-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page459_waterheater-water-heater-repair-services.html,no
+page45_bathroom-bathroom-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page45_bathroom-bathroom-repair-tips.html,no
+page45_hvac-ac-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page45_hvac-ac-repair,yes
+page460_waterheater-water-heater-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page460_waterheater-water-heater-repairs-near-me.html,no
+page461_garage-garage-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page461_garage-garage-repair.html,no
+page462_garage-garage-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page462_garage-garage-repair-near-me.html,no
+page463_garage-garage-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page463_garage-garage-repair-tips.html,no
+page464_garage-garage-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page464_garage-garage-repairs.html,no
+page465_garage-garage-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page465_garage-garage-repair-checklist.html,no
+page466_garage-garage-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page466_garage-garage-home-repair.html,no
+page467_garage-garage-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page467_garage-garage-repair-guide.html,no
+page468_garage-garage-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page468_garage-garage-repair-cost.html,no
+page469_garage-garage-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page469_garage-garage-repair-services.html,no
+page46_bathroom-bathroom-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page46_bathroom-bathroom-repairs-near-me.html,no
+page46_fireplace-fireplace-repair-guide.html,200,Home Fireplace Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page46_fireplace-fireplace-repair-guide,yes
+page46_hvac-duct-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page46_hvac-duct-repair,yes
+page470_garage-garage-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page470_garage-garage-repairs-near-me.html,no
+page471_security-security-system.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page471_security-security-system.html,no
+page472_security-security-system-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page472_security-security-system-near-me.html,no
+page473_security-security-system-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page473_security-security-system-tips.html,no
+page474_security-security-systems.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page474_security-security-systems.html,no
+page475_security-security-system-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page475_security-security-system-checklist.html,no
+page476_security-security-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page476_security-security-home-repair.html,no
+page477_security-security-system-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page477_security-security-system-guide.html,no
+page478_security-security-system-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page478_security-security-system-cost.html,no
+page479_security-security-system-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page479_security-security-system-services.html,no
+page47_bathroom-bathroom-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page47_bathroom-bathroom-repair-checklist.html,no
+page47_hvac-hvac-maintenance.html,200,Home Hvac Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page47_hvac-hvac-maintenance,yes
+page480_security-security-systems-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page480_security-security-systems-near-me.html,no
+page481_energy-energy-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page481_energy-energy-repair.html,no
+page482_energy-energy-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page482_energy-energy-repair-near-me.html,no
+page483_energy-energy-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page483_energy-energy-repair-tips.html,no
+page484_energy-energy-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page484_energy-energy-repairs.html,no
+page485_energy-energy-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page485_energy-energy-repair-checklist.html,no
+page486_energy-energy-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page486_energy-energy-home-repair.html,no
+page487_energy-energy-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page487_energy-energy-repair-guide.html,no
+page488_energy-energy-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page488_energy-energy-repair-cost.html,no
+page489_energy-energy-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page489_energy-energy-repair-services.html,no
+page48_bathroom-bathroom-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page48_bathroom-bathroom-home-repair.html,no
+page48_fireplace-fireplace-repair-cost.html,200,Home Fireplace Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page48_fireplace-fireplace-repair-cost,yes
+page48_hvac-thermostat-installation.html,200,Home Hvac Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page48_hvac-thermostat-installation,yes
+page490_energy-energy-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page490_energy-energy-repairs-near-me.html,no
+page491_insulation-insulation-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page491_insulation-insulation-repair.html,no
+page492_insulation-insulation-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page492_insulation-insulation-repair-near-me.html,no
+page493_insulation-insulation-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page493_insulation-insulation-repair-tips.html,no
+page494_insulation-insulation-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page494_insulation-insulation-repairs.html,no
+page495_insulation-insulation-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page495_insulation-insulation-repair-checklist.html,no
+page496_insulation-insulation-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page496_insulation-insulation-home-repair.html,no
+page497_insulation-insulation-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page497_insulation-insulation-repair-guide.html,no
+page498_insulation-insulation-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page498_insulation-insulation-repair-cost.html,no
+page499_insulation-insulation-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page499_insulation-insulation-repair-services.html,no
+page49_bathroom-bathroom-sink-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page49_bathroom-bathroom-sink-repair.html,no
+page49_hvac-heat-pump-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page49_hvac-heat-pump-repair,yes
+page500-story-home-journey.html.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page500-story-home-journey.html.html,no
+page500_insulation-insulation-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page500_insulation-insulation-repairs-near-me.html,no
+page501-story-home-fixes-planting.html.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page501-story-home-fixes-planting.html.html,no
+page50_bathroom-bathroom-toilet-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page50_bathroom-bathroom-toilet-repair.html,no
+page50_fireplace-fireplace-repair-services.html,200,Home Fireplace Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page50_fireplace-fireplace-repair-services,yes
+page50_hvac-air-filter-replacement.html,200,Home Hvac Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page50_hvac-air-filter-replacement,yes
+page51_bathroom-bathroom-shower-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page51_bathroom-bathroom-shower-repair.html,no
+page51_hvac-duct-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page51_hvac-duct-repair,yes
+page52_bathroom-bathroom-home-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page52_bathroom-bathroom-home-repair-guide.html,no
+page52_fireplace-fireplace-repairs-near-me.html,200,Home Fireplace Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page52_fireplace-fireplace-repairs-near-me,yes
+page52_hvac-vent-cleaning.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page52_hvac-vent-cleaning,yes
+page53_hvac-thermostat-installation.html,200,Home Hvac Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page53_hvac-thermostat-installation,yes
+page53_plumbing-plumbing-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page53_plumbing-plumbing-repair.html,no
+page53_service-plumbing-service.html,200,Home Service — Knox Demand Guide,1,109,Article,WARN_META+WARN_TITLE,/page53_service-plumbing-service,yes
+page54_hvac-heat-recovery-ventilator.html,200,Home Hvac Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page54_hvac-heat-recovery-ventilator,yes
+page54_plumbing-plumbing-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page54_plumbing-plumbing-repair-near-me.html,no
+page54_pool-pool-repair.html,200,Home Pool Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page54_pool-pool-repair,yes
+page55_hvac-air-filter-replacement.html,200,Home Hvac Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page55_hvac-air-filter-replacement,yes
+page55_plumbing-plumbing-repair-ideas.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page55_plumbing-plumbing-repair-ideas.html,no
+page55_service-plumbing-service-near-me.html,200,Home Service — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page55_service-plumbing-service-near-me,yes
+page56_hvac-water-heater-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page56_hvac-water-heater-repair,yes
+page56_plumbing-plumbing-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page56_plumbing-plumbing-repair-tips.html,no
+page56_pool-pool-repair-near-me.html,200,Home Pool Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page56_pool-pool-repair-near-me,yes
+page57_hvac-vent-cleaning.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page57_hvac-vent-cleaning,yes
+page57_plumbing-plumbing-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page57_plumbing-plumbing-repairs.html,no
+page57_service-plumbing-service-tips.html,200,Home Service — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page57_service-plumbing-service-tips,yes
+page58_hvac-garage-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page58_hvac-garage-repair,yes
+page58_plumbing-plumbing-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page58_plumbing-plumbing-repair-checklist.html,no
+page58_pool-pool-repair-tips.html,200,Home Pool Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page58_pool-pool-repair-tips,yes
+page59_hvac-heat-recovery-ventilator.html,200,Home Hvac Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page59_hvac-heat-recovery-ventilator,yes
+page59_plumbing-plumbing-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page59_plumbing-plumbing-home-repair.html,no
+page59_service-plumbing-services.html,200,Home Service — Knox Demand Guide,1,110,Article,WARN_META+WARN_TITLE,/page59_service-plumbing-services,yes
+page60_hvac-security-system.html,200,Home Hvac Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page60_hvac-security-system,yes
+page60_plumbing-plumbing-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page60_plumbing-plumbing-repair-guide.html,no
+page60_pool-pool-repairs.html,200,Home Pool Repair — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page60_pool-pool-repairs,yes
+page61_hvac-water-heater-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page61_hvac-water-heater-repair,yes
+page61_plumbing-plumbing-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page61_plumbing-plumbing-repair-cost.html,no
+page61_service-plumbing-service-checklist.html,200,Home Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page61_service-plumbing-service-checklist,yes
+page62_hvac-energy-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page62_hvac-energy-repair,yes
+page62_lighting-lighting-repair.html,200,Home Lighting Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page62_lighting-lighting-repair,yes
+page62_plumbing-plumbing-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page62_plumbing-plumbing-repair-services.html,no
+page62_pool-pool-repair-checklist.html,200,Home Pool Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page62_pool-pool-repair-checklist,yes
+page62_windows-windows-repair.html,200,Home Windows Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page62_windows-windows-repair,yes
+page63_electrical-electrical-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page63_electrical-electrical-repair.html,no
+page63_hvac-garage-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page63_hvac-garage-repair,yes
+page63_service-plumbing-home-service.html,200,Home Service — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page63_service-plumbing-home-service,yes
+page64_clothing-clothing-repair.html,200,Home Clothing Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page64_clothing-clothing-repair,yes
+page64_electrical-electrical-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page64_electrical-electrical-repair-near-me.html,no
+page64_hvac-insulation-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page64_hvac-insulation-repair,yes
+page64_lighting-lighting-repair-near-me.html,200,Home Lighting Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page64_lighting-lighting-repair-near-me,yes
+page64_pool-pool-home-repair.html,200,Home Pool Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page64_pool-pool-home-repair,yes
+page64_windows-windows-repair-near-me.html,200,Home Windows Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page64_windows-windows-repair-near-me,yes
+page65_electrical-electrical-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page65_electrical-electrical-repair-tips.html,no
+page65_hvac-security-system.html,200,Home Hvac Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page65_hvac-security-system,yes
+page65_service-plumbing-service-guide.html,200,Home Service — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page65_service-plumbing-service-guide,yes
+page66_clothing-clothing-repair-near-me.html,200,Home Clothing Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page66_clothing-clothing-repair-near-me,yes
+page66_electrical-electrical-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page66_electrical-electrical-repairs.html,no
+page66_lighting-lighting-repair-tips.html,200,Home Lighting Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page66_lighting-lighting-repair-tips,yes
+page66_pool-pool-repair-guide.html,200,Home Pool Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page66_pool-pool-repair-guide,yes
+page66_windows-windows-repair-tips.html,200,Home Windows Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page66_windows-windows-repair-tips,yes
+page67_electrical-electrical-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page67_electrical-electrical-repair-checklist.html,no
+page67_hvac-energy-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page67_hvac-energy-repair,yes
+page67_service-plumbing-service-cost.html,200,Home Service — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page67_service-plumbing-service-cost,yes
+page68_clothing-clothing-repair-tips.html,200,Home Clothing Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page68_clothing-clothing-repair-tips,yes
+page68_electrical-electrical-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page68_electrical-electrical-home-repair.html,no
+page68_lighting-lighting-repairs.html,200,Home Lighting Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page68_lighting-lighting-repairs,yes
+page68_pool-pool-repair-cost.html,200,Home Pool Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page68_pool-pool-repair-cost,yes
+page68_windows-windows-repairs.html,200,Home Windows Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page68_windows-windows-repairs,yes
+page69_electrical-electrical-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page69_electrical-electrical-repair-guide.html,no
+page69_hvac-insulation-repair.html,200,Home Hvac Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page69_hvac-insulation-repair,yes
+page69_service-plumbing-service-providers.html,200,Home Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page69_service-plumbing-service-providers,yes
+page70_clothing-clothing-repairs.html,200,Home Clothing Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page70_clothing-clothing-repairs,yes
+page70_electrical-electrical-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page70_electrical-electrical-repair-cost.html,no
+page70_lighting-lighting-repair-checklist.html,200,Home Lighting Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page70_lighting-lighting-repair-checklist,yes
+page70_pool-pool-repair-services.html,200,Home Pool Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page70_pool-pool-repair-services,yes
+page70_windows-windows-repair-checklist.html,200,Home Windows Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page70_windows-windows-repair-checklist,yes
+page71_electrical-electrical-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page71_electrical-electrical-repair-services.html,no
+page71_service-plumbing-service-near-me.html,200,Home Service — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page71_service-plumbing-service-near-me,yes
+page72_clothing-clothing-repair-checklist.html,200,Home Clothing Repair — Knox Demand Guide,1,131,Article,WARN_META+WARN_TITLE,/page72_clothing-clothing-repair-checklist,yes
+page72_electrical-electrical-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page72_electrical-electrical-repairs-near-me.html,no
+page72_lighting-lighting-home-repair.html,200,Home Lighting Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page72_lighting-lighting-home-repair,yes
+page72_pool-pool-repairs-near-me.html,200,Home Pool Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page72_pool-pool-repairs-near-me,yes
+page72_windows-windows-home-repair.html,200,Home Windows Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page72_windows-windows-home-repair,yes
+page73_contractor-contractor.html,200,Home Contractor — Knox Demand Guide,1,106,Article,WARN_META+WARN_TITLE,/page73_contractor-contractor,yes
+page73_roofing-roof-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page73_roofing-roof-repair.html,no
+page74_clothing-clothing-home-repair.html,200,Home Clothing Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page74_clothing-clothing-home-repair,yes
+page74_lighting-lighting-repair-guide.html,200,Home Lighting Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page74_lighting-lighting-repair-guide,yes
+page74_roofing-roof-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page74_roofing-roof-repair-near-me.html,no
+page74_walking-walking-repair.html,200,Home Walking Repair — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page74_walking-walking-repair,yes
+page74_windows-windows-repair-guide.html,200,Home Windows Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page74_windows-windows-repair-guide,yes
+page75_contractor-contractor-near-me.html,200,Home Contractor — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page75_contractor-contractor-near-me,yes
+page75_roofing-roof-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page75_roofing-roof-repair-tips.html,no
+page76_clothing-clothing-repair-guide.html,200,Home Clothing Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page76_clothing-clothing-repair-guide,yes
+page76_lighting-lighting-repair-cost.html,200,Home Lighting Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page76_lighting-lighting-repair-cost,yes
+page76_roofing-roof-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page76_roofing-roof-repairs.html,no
+page76_walking-walking-repair-near-me.html,200,Home Walking Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page76_walking-walking-repair-near-me,yes
+page76_windows-windows-repair-cost.html,200,Home Windows Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page76_windows-windows-repair-cost,yes
+page77_contractor-contractor-tips.html,200,Home Contractor — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page77_contractor-contractor-tips,yes
+page77_roofing-roof-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page77_roofing-roof-repair-checklist.html,no
+page78_clothing-clothing-repair-cost.html,200,Home Clothing Repair — Knox Demand Guide,1,126,Article,WARN_META+WARN_TITLE,/page78_clothing-clothing-repair-cost,yes
+page78_lighting-lighting-repair-services.html,200,Home Lighting Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page78_lighting-lighting-repair-services,yes
+page78_roofing-roof-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page78_roofing-roof-home-repair.html,no
+page78_walking-walking-repair-tips.html,200,Home Walking Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page78_walking-walking-repair-tips,yes
+page78_windows-windows-repair-services.html,200,Home Windows Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page78_windows-windows-repair-services,yes
+page79_contractor-contractors.html,200,Home Contractor — Knox Demand Guide,1,107,Article,WARN_META+WARN_TITLE,/page79_contractor-contractors,yes
+page79_roofing-roof-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page79_roofing-roof-repair-guide.html,no
+page80_clothing-clothing-repair-services.html,200,Home Clothing Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page80_clothing-clothing-repair-services,yes
+page80_lighting-lighting-repairs-near-me.html,200,Home Lighting Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page80_lighting-lighting-repairs-near-me,yes
+page80_roofing-roof-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page80_roofing-roof-repair-cost.html,no
+page80_walking-walking-repairs.html,200,Home Walking Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page80_walking-walking-repairs,yes
+page80_windows-windows-repairs-near-me.html,200,Home Windows Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page80_windows-windows-repairs-near-me,yes
+page81_contractor-contractor-checklist.html,200,Home Contractor — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page81_contractor-contractor-checklist,yes
+page81_roofing-roof-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page81_roofing-roof-repair-services.html,no
+page82_appliances-appliance-repair.html,200,Home Appliances Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page82_appliances-appliance-repair,yes
+page82_clothing-clothing-repairs-near-me.html,200,Home Clothing Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page82_clothing-clothing-repairs-near-me,yes
+page82_doors-doors-repair.html,200,Home Doors Repair — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page82_doors-doors-repair,yes
+page82_roofing-roof-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page82_roofing-roof-repairs-near-me.html,no
+page82_walking-walking-repair-checklist.html,200,Home Walking Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page82_walking-walking-repair-checklist,yes
+page83_contractor-contractor-home.html,200,Home Contractor — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page83_contractor-contractor-home,yes
+page83_gutter-gutter-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page83_gutter-gutter-repair.html,no
+page84_appliances-appliance-repair-near-me.html,200,Home Appliances Repair — Knox Demand Guide,1,132,Article,WARN_META+WARN_TITLE,/page84_appliances-appliance-repair-near-me,yes
+page84_doors-doors-repair-near-me.html,200,Home Doors Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page84_doors-doors-repair-near-me,yes
+page84_fabric-fabric-repair.html,200,Home Fabric Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page84_fabric-fabric-repair,yes
+page84_gutter-gutter-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page84_gutter-gutter-repair-near-me.html,no
+page84_walking-walking-home-repair.html,200,Home Walking Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page84_walking-walking-home-repair,yes
+page85_contractor-contractor-guide.html,200,Home Contractor — Knox Demand Guide,1,112,Article,WARN_META+WARN_TITLE,/page85_contractor-contractor-guide,yes
+page85_gutter-gutter-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page85_gutter-gutter-repair-tips.html,no
+page86_appliances-appliance-repair-tips.html,200,Home Appliances Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page86_appliances-appliance-repair-tips,yes
+page86_doors-doors-repair-tips.html,200,Home Doors Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page86_doors-doors-repair-tips,yes
+page86_fabric-fabric-repair-near-me.html,200,Home Fabric Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page86_fabric-fabric-repair-near-me,yes
+page86_gutter-gutter-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page86_gutter-gutter-repairs.html,no
+page86_walking-walking-repair-guide.html,200,Home Walking Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page86_walking-walking-repair-guide,yes
+page87_contractor-contractor-cost.html,200,Home Contractor — Knox Demand Guide,1,111,Article,WARN_META+WARN_TITLE,/page87_contractor-contractor-cost,yes
+page87_gutter-gutter-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page87_gutter-gutter-repair-checklist.html,no
+page88_appliances-appliance-repairs.html,200,Home Appliances Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page88_appliances-appliance-repairs,yes
+page88_doors-doors-repairs.html,200,Home Doors Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page88_doors-doors-repairs,yes
+page88_fabric-fabric-repair-tips.html,200,Home Fabric Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page88_fabric-fabric-repair-tips,yes
+page88_gutter-gutter-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page88_gutter-gutter-home-repair.html,no
+page88_walking-walking-repair-cost.html,200,Home Walking Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page88_walking-walking-repair-cost,yes
+page89_contractor-contractor-services.html,200,Home Contractor — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page89_contractor-contractor-services,yes
+page89_gutter-gutter-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page89_gutter-gutter-repair-guide.html,no
+page90_appliances-appliance-repair-checklist.html,200,Home Appliances Repair — Knox Demand Guide,1,134,Article,WARN_META+WARN_TITLE,/page90_appliances-appliance-repair-checklist,yes
+page90_doors-doors-repair-checklist.html,200,Home Doors Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page90_doors-doors-repair-checklist,yes
+page90_fabric-fabric-repairs.html,200,Home Fabric Repair — Knox Demand Guide,1,118,Article,WARN_META+WARN_TITLE,/page90_fabric-fabric-repairs,yes
+page90_gutter-gutter-repair-cost.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page90_gutter-gutter-repair-cost.html,no
+page90_walking-walking-repair-services.html,200,Home Walking Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page90_walking-walking-repair-services,yes
+page91_contractor-contractors-near-me.html,200,Home Contractor — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page91_contractor-contractors-near-me,yes
+page91_gutter-gutter-repair-services.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page91_gutter-gutter-repair-services.html,no
+page92_appliances-appliance-home-repair.html,200,Home Appliances Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page92_appliances-appliance-home-repair,yes
+page92_doors-doors-home-repair.html,200,Home Doors Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page92_doors-doors-home-repair,yes
+page92_fabric-fabric-repair-checklist.html,200,Home Fabric Repair — Knox Demand Guide,1,127,Article,WARN_META+WARN_TITLE,/page92_fabric-fabric-repair-checklist,yes
+page92_gutter-gutter-repairs-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page92_gutter-gutter-repairs-near-me.html,no
+page92_walking-walking-repairs-near-me.html,200,Home Walking Repair — Knox Demand Guide,1,128,Article,WARN_META+WARN_TITLE,/page92_walking-walking-repairs-near-me,yes
+page93_exterior-exterior-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page93_exterior-exterior-repair.html,no
+page93_repair-service-repair-service.html,200,Home Repair Service — Knox Demand Guide,1,114,Article,WARN_META+WARN_TITLE,/page93_repair-service-repair-service,yes
+page94_appliances-appliance-repair-guide.html,200,Home Appliances Repair — Knox Demand Guide,1,130,Article,WARN_META+WARN_TITLE,/page94_appliances-appliance-repair-guide,yes
+page94_doors-doors-repair-guide.html,200,Home Doors Repair — Knox Demand Guide,1,121,Article,WARN_META+WARN_TITLE,/page94_doors-doors-repair-guide,yes
+page94_exterior-exterior-repair-near-me.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page94_exterior-exterior-repair-near-me.html,no
+page94_fabric-fabric-home-repair.html,200,Home Fabric Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page94_fabric-fabric-home-repair,yes
+page94_home-repair-home-repair.html,200,Home Home Repair — Knox Demand Guide,1,108,Article,WARN_META+WARN_TITLE,/page94_home-repair-home-repair,yes
+page94_stairs-stairs-repair.html,200,Home Stairs Repair — Knox Demand Guide,1,117,Article,WARN_META+WARN_TITLE,/page94_stairs-stairs-repair,yes
+page95_exterior-exterior-repair-tips.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page95_exterior-exterior-repair-tips.html,no
+page95_repair-service-repair-service-near-me.html,200,Home Repair Service — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page95_repair-service-repair-service-near-me,yes
+page96_appliances-appliance-repair-cost.html,200,Home Appliances Repair — Knox Demand Guide,1,129,Article,WARN_META+WARN_TITLE,/page96_appliances-appliance-repair-cost,yes
+page96_doors-doors-repair-cost.html,200,Home Doors Repair — Knox Demand Guide,1,120,Article,WARN_META+WARN_TITLE,/page96_doors-doors-repair-cost,yes
+page96_exterior-exterior-repairs.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page96_exterior-exterior-repairs.html,no
+page96_fabric-fabric-repair-guide.html,200,Home Fabric Repair — Knox Demand Guide,1,123,Article,WARN_META+WARN_TITLE,/page96_fabric-fabric-repair-guide,yes
+page96_home-repair-home-repair-near-me.html,200,Home Home Repair — Knox Demand Guide,1,116,Article,WARN_META+WARN_TITLE,/page96_home-repair-home-repair-near-me,yes
+page96_stairs-stairs-repair-near-me.html,200,Home Stairs Repair — Knox Demand Guide,1,125,Article,WARN_META+WARN_TITLE,/page96_stairs-stairs-repair-near-me,yes
+page97_exterior-exterior-repair-checklist.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page97_exterior-exterior-repair-checklist.html,no
+page97_repair-service-repair-service-tips.html,200,Home Repair Service — Knox Demand Guide,1,119,Article,WARN_META+WARN_TITLE,/page97_repair-service-repair-service-tips,yes
+page98_appliances-appliance-repair-services.html,200,Home Appliances Repair — Knox Demand Guide,1,133,Article,WARN_META+WARN_TITLE,/page98_appliances-appliance-repair-services,yes
+page98_doors-doors-repair-services.html,200,Home Doors Repair — Knox Demand Guide,1,124,Article,WARN_META+WARN_TITLE,/page98_doors-doors-repair-services,yes
+page98_exterior-exterior-home-repair.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page98_exterior-exterior-home-repair.html,no
+page98_fabric-fabric-repair-cost.html,200,Home Fabric Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page98_fabric-fabric-repair-cost,yes
+page98_home-repair-home-repair-tips.html,200,Home Home Repair — Knox Demand Guide,1,113,Article,WARN_META+WARN_TITLE,/page98_home-repair-home-repair-tips,yes
+page98_stairs-stairs-repair-tips.html,200,Home Stairs Repair — Knox Demand Guide,1,122,Article,WARN_META+WARN_TITLE,/page98_stairs-stairs-repair-tips,yes
+page99_exterior-exterior-repair-guide.html,200,[homepage fallback - soft 404],1,n/a (homepage),n/a (homepage),SOFT_404,/page99_exterior-exterior-repair-guide.html,no
+page99_repair-service-repair-services.html,200,Home Repair Service — Knox Demand Guide,1,115,Article,WARN_META+WARN_TITLE,/page99_repair-service-repair-services,yes

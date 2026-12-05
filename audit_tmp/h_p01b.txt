@@ -1,0 +1,30 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Sat, 05 Dec 2026 15:57:09 GMT
+Content-Length: 0
+Connection: keep-alive
+Location: /page01-afford
+Access-Control-Allow-Origin: *
+referrer-policy: strict-origin-when-cross-origin
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=SbS4bfHLurt4dR8AyBzYSAGQMfVJPkY8uowl%2BJ0K63QCVPaav8rK0b4nOuYf8gS7R8HOl4nO9SbWALK86zy48RD35ANLhNnLyu6OEioqyqgVrxSE4TECWon2koy1Q3Jk7H75NQ%2FAAA4XjI4EDBUaLPpT6N%2FLJNwZ2aDHSO4%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a6543eb738455efc-BNA
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Date: Sat, 05 Dec 2026 15:57:09 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Link: <https://fonts.googleapis.com>; rel="preconnect"
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+x-robots-tag: noindex
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=vvNf0yZnyQgaPTT0bQ5QSsu3BAPwYKKisGiid3c8J5C3xdHZUFpEzsHmnrT84Lvw1TjH5No%2FPVGDNcjBvtjfKzbGv4ouAKgJkOFz733s3pBB3%2F7P%2B6DUx6I3CgStQTv2kNtydzitRtrxRaxI36jHmStmOwHzSgKqHdzn0g4%3D"}]}
+Server: cloudflare
+CF-RAY: a6543eb768715efc-BNA
+alt-svc: h3=":443"; ma=86400
+
