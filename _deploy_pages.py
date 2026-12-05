@@ -14,7 +14,7 @@ ACCOUNT_ID = "cde6c135fc967047a8c9e7232d70632c"
 PROJECT = "knox-demand"
 # API key is read from the environment; never hardcode secrets in the repo.
 API_KEY = os.environ.get("CF_API_KEY", "")
-EMAIL = os.environ.get("CF_EMAIL", "nathan.saunders@soft-where.com")
+EMAIL = os.environ.get("CF_EMAIL", "nathan.saunders2005@gmail.com")
 SRC_DIR = "content"
 
 def api_get(url):
