@@ -2,3 +2,4 @@ node_modules/
 workerd.exe
 *.log
 .DS_Store
+_legacy/

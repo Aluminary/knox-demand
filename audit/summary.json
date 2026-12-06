@@ -1,0 +1,16 @@
+{
+  "pages": 700,
+  "duplicate_groups": 137,
+  "pages_to_merge": 219,
+  "pages_after_merge": 481,
+  "flags": {
+    "thin": 394,
+    "merge": 219,
+    "orphan": 676,
+    "no_image": 1
+  },
+  "orphans": 676,
+  "thin_under_300": 394,
+  "no_image": 1,
+  "live_urls": 700
+}
