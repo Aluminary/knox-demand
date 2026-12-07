@@ -440,24 +440,9 @@
    "description": "Most furnace complaints are airflow, a dirty filter, a thermostat issue, or a failed igniter/flame sensor. Gas and heat-exchanger work is not DIY — More detail "
   },
   {
-   "slug": "page37_hvac-air-filter-replacement.html",
-   "title": "How to Change an Air Filter — Complete Guide | Knox Demand",
-   "description": "Changing an air filter is simple: turn the system off, note the size, slide in the new filter with the airflow arrow correct, and set a schedule based on"
-  },
-  {
-   "slug": "page39_hvac-vent-cleaning.html",
-   "title": "How to Clean Vents and Ducts — Complete Guide | Knox Demand",
-   "description": "Most vent problems are dust in the registers or a clogged filter. Clean accessible registers/vents first; duct cleaning is not a fix for every airflow"
-  },
-  {
    "slug": "page40_hvac-ac-repair.html",
    "title": "How to Repair an Air Conditioner | Home Repair Guide",
    "description": "Most AC problems are airflow, a dirty filter, a bad thermostat, or a refrigerant/component fault. Check the simple causes first, but do not handle More detail i"
-  },
-  {
-   "slug": "page41_hvac-heat-recovery-ventilator.html",
-   "title": "How to Maintain an HRV (Heat Recovery | Knox Demand",
-   "description": "An HRV brings in fresh air while recovering heat from outgoing air. Keep it working by changing filters on schedule, cleaning the core and drain, and More detai"
   },
   {
    "slug": "page54_pool-pool-repair.html",
@@ -1266,17 +1251,17 @@
   },
   {
    "id": 349,
-   "title": "Hvac Air Filter Replacement — Knox Demand Home Guide",
+   "title": "HVAC Air Filter Replacement: When, How, and What It Costs",
    "slug": "page50_hvac-air-filter-replacement.html",
-   "description": "Hvac Air Filter Replacement explained for homeowners: how it works, common problems, how to fix them, typical costs, and when to call a pro. Practical.",
+   "description": "Change an HVAC filter on the right schedule, match the size and MERV rating, and know what a pro visit costs. Includes a step-by-step swap and common mistakes.",
    "keywords": [],
    "body_keywords": []
   },
   {
    "id": 350,
-   "title": "Hvac Vent Cleaning — Knox Demand Home Guide",
+   "title": "HVAC Vent Cleaning: When It Helps, What It Costs, and Limits",
    "slug": "page52_hvac-vent-cleaning.html",
-   "description": "Hvac Vent Cleaning explained for homeowners: how it works, common problems, how to fix them, typical costs, and when to call a pro. Practical guidance.",
+   "description": "Clean registers and accessible ducts yourself, and learn when pro duct cleaning is worth the money. Covers what it fixes, what it does not, and real costs.",
    "keywords": [],
    "body_keywords": []
   },
@@ -1290,9 +1275,9 @@
   },
   {
    "id": 352,
-   "title": "Hvac Heat Recovery Ventilator — Knox Demand Home Guide",
+   "title": "Heat Recovery Ventilator: Maintenance, Repairs, and Costs",
    "slug": "page54_hvac-heat-recovery-ventilator.html",
-   "description": "Hvac Heat Recovery Ventilator explained for homeowners: how it works, common problems, how to fix them, typical costs, and when to call a pro. Practical.",
+   "description": "Keep an HRV or ERV running with filter changes, core cleaning, and drain checks. Includes symptom fixes, frost control, and what repairs and replacements cost.",
    "keywords": [],
    "body_keywords": []
   },
