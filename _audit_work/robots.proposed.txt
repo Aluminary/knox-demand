@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://5cd66aa1.knox-demand.pages.dev/sitemap.xml
