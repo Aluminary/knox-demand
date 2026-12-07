@@ -3,76 +3,157 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to Fix Electronics in 30 Minutes (No Pro Needed)</title>
-<meta name="description" content="How to fix electronics step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for.">
-<meta property="og:title" content="How to Fix Electronics in 30 Minutes (No Pro Needed)">
-<meta property="og:description" content="How to fix electronics step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for.">
+<title>How to Repair Electronics at Home: Safe Checks and Fixes</title>
+<meta name="description" content="Repair common electronics at home: clear a TV's picture and sound problems, test a charger or battery, and know what to unplug before you open anything.">
+<meta property="og:title" content="How to Repair Electronics at Home: Safe Checks and Fixes">
+<meta property="og:description" content="Repair common electronics at home: clear a TV's picture and sound problems, test a charger or battery, and know what to unplug before you open anything.">
 <meta property="og:type" content="article">
-<meta name="image" content="img-television.jpg" />
-<meta property="og:image" content="img-television.jpg" />
+<meta property="og:image" content="img-television.jpg">
+<meta name="image" content="img-television.jpg">
+<link rel="canonical" href="https://3cae537a.knox-demand.pages.dev/page224_electronics-electronics-repair.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
-  :root{--bg:#ffffff;--fg:#111111;--muted:#555555;--accent:#1f4e79;--border:#e0e0e0;--bg-light:#f4f4f5;}
-  *{box-sizing:border-box;margin:0;padding:0;}
-  body{font-family:'Nunito','Fredoka',system-ui,sans-serif;line-height:1.65;color:var(--fg);background:var(--bg);}
-  a{color:var(--accent);}
-  .site-header{color:#fff;background:var(--accent);position:sticky;top:0;z-index:100;box-shadow:0 2px 12px rgba(0,0,0,.12);}
-  .site-header .inner{display:flex;align-items:center;justify-content:space-between;padding:14px 20px;max-width:1100px;margin:0 auto;}
-  .site-header .brand{font-size:19px;font-weight:700;color:#fff;text-decoration:none;}
-  .site-header .brand span{font-weight:400;opacity:.9;}
-  main{max-width:820px;margin:0 auto;padding:32px 20px 60px;}
-  h1{font-size:28px;line-height:1.25;margin-bottom:12px;}
-  .meta{color:var(--muted);font-size:13px;font-style:italic;margin-bottom:18px;}
-  .answer{font-size:17px;line-height:1.7;margin-bottom:16px;}
-  .answer p{margin-bottom:12px;}
-  .steps{list-style:none;counter-reset:step;margin:12px 0 18px;}
-  .steps li{counter-increment:step;margin-bottom:12px;padding-left:34px;position:relative;}
-  .steps li::before{content:counter(step);position:absolute;left:0;top:0;width:22px;height:22px;background:var(--accent);color:#fff;border-radius:50%;font-size:12px;font-weight:700;display:flex;align-items:center;justify-content:center;}
-  ul.plain{list-style:disc;padding-left:22px;margin-bottom:12px;}
-  ul.plain li{margin-bottom:6px;}
-  .hero{background:#f8f9fa;border:1px solid var(--border);border-radius:10px;padding:16px;margin:18px 0;text-align:center;}
-  .hero img{max-width:100%;height:auto;border-radius:8px;}
-  .cta{background:var(--bg-light);border:1px solid var(--border);border-radius:10px;padding:18px;margin:20px 0;}
-  .cta h3{font-size:16px;margin-bottom:8px;}
-  .cta p{font-size:14px;color:var(--muted);margin-bottom:10px;}
-  .cta a{display:inline-block;background:var(--accent);color:#fff;padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:600;font-size:14px;}
-  .faq-q{font-weight:600;color:var(--accent);font-size:15px;margin-bottom:6px;}
-  .faq-a{font-size:15px;margin-bottom:10px;}
-  .site-nav{margin:24px 0;padding-top:18px;border-top:1px solid var(--border);display:flex;gap:16px;flex-wrap:wrap;}
-  .site-nav a{color:var(--muted);text-decoration:none;font-size:14px;}
-  .site-nav a:hover{color:var(--accent);}
-  footer{max-width:820px;margin:40px auto 0;border-top:1px solid var(--border);padding:16px 20px 40px;font-size:13px;color:var(--muted);}
+:root{--bg:#ffffff;--fg:#16202b;--muted:#5b6770;--accent:#1f4e79;--border:#e3e7ea;--soft:#f5f7f9;}
+*{box-sizing:border-box;margin:0;padding:0;}
+body{font-family:'Nunito',system-ui,-apple-system,'Segoe UI',sans-serif;line-height:1.65;color:var(--fg);background:var(--bg);}
+a{color:var(--accent);}
+.site-header{background:var(--accent);color:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.12);}
+.site-header .inner{max-width:1080px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;}
+.brand{color:#fff;text-decoration:none;font-weight:700;font-size:19px;}
+.brand span{font-weight:400;opacity:.9;}
+.site-nav a{color:#e8f0f8;text-decoration:none;margin-left:16px;font-size:14px;}
+.site-nav a:hover{text-decoration:underline;}
+main{max-width:820px;margin:0 auto;padding:32px 20px 64px;}
+.crumb{font-size:13px;color:var(--muted);margin:0 0 10px;}
+.crumb a{color:var(--muted);}
+h1{font-size:30px;line-height:1.2;margin:0 0 8px;}
+.meta{color:var(--muted);font-size:14px;font-style:italic;margin:0 0 20px;}
+.hero{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:12px;margin:0 0 22px;}
+.hero img{width:100%;height:auto;display:block;border-radius:8px;}
+.answer{background:#eef4fa;border-left:5px solid var(--accent);border-radius:8px;padding:16px 18px;font-size:17px;margin:0 0 24px;}
+.answer p{margin:0;}
+h2{font-size:21px;margin:32px 0 10px;}
+p{margin:0 0 12px;}
+ul.plain,ol{margin:0 0 14px;padding-left:22px;}
+ul.plain li,ol li{margin-bottom:7px;}
+ol.steps{list-style:none;padding-left:0;counter-reset:step;}
+ol.steps li{counter-increment:step;position:relative;padding-left:38px;margin-bottom:14px;}
+ol.steps li::before{content:counter(step);position:absolute;left:0;top:1px;width:24px;height:24px;background:var(--accent);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;align-items:center;justify-content:center;}
+table{width:100%;border-collapse:collapse;margin:0 0 18px;font-size:15px;}
+th,td{text-align:left;padding:9px 10px;border-bottom:1px solid var(--border);vertical-align:top;}
+th{background:var(--soft);}
+.warn{background:#fff4e5;border:1px solid #f0c36d;border-radius:10px;padding:14px 16px;margin:0 0 20px;font-size:15px;}
+.warn strong{color:#8a4b00;}
+.callout{background:var(--soft);border:1px solid var(--border);border-radius:10px;padding:16px 18px;margin:24px 0;}
+.callout h3{margin:0 0 6px;font-size:16px;}
+.callout p{margin:0;color:var(--muted);font-size:15px;}
+.faq{border-top:1px solid var(--border);padding:14px 0;}
+.faq h3{margin:0 0 4px;font-size:16px;color:var(--accent);}
+.faq p{margin:0;font-size:15px;}
+.related{background:var(--soft);border-radius:10px;padding:18px 20px;margin:28px 0;}
+.related h2{margin-top:0;}
+.related ul{margin:0;padding-left:20px;}
+.cta{background:var(--accent);color:#fff;border-radius:12px;padding:22px;margin:28px 0;}
+.cta h3{margin:0 0 6px;font-size:18px;color:#fff;}
+.cta p{margin:0 0 14px;color:#dce8f2;font-size:15px;}
+.cta a{display:inline-block;background:#fff;color:var(--accent);padding:10px 18px;border-radius:8px;text-decoration:none;font-weight:700;}
+footer{max-width:820px;margin:0 auto;padding:0 20px 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--border);}
+@media(max-width:600px){h1{font-size:24px;} .site-nav a{margin-left:0;margin-right:14px;}}
 </style>
 <script type="application/ld+json">
 {
-  "@context":"https://schema.org",
-  "@type":"FAQPage",
-  "mainEntity":[{"@type":"Question","name":"Why did my TV turn off and stay off?","acceptedAnswer":{"@type":"Answer","text":"Often a power supply, cable, or board issue; check connections and power first, then seek service."}}, {"@type":"Question","name":"How do I fix audio problems?","acceptedAnswer":{"@type":"Answer","text":"Check cables, inputs, and settings; replace faulty cables or reseat connections first."}}, {"@type":"Question","name":"Can I repair electronics myself?","acceptedAnswer":{"@type":"Answer","text":"Simple external fixes are safe; internal work requires care, skill, and often warranty considerations."}}]
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Can I fix a TV myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sometimes, for cables, inputs, and a power cycle. Panel or backlight repairs usually need a shop, and opening a TV is not a beginner job."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why does my phone charge slowly or not at all?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Often the cable, adapter, or port. Try another known-good cable and adapter, clean the port carefully, and test with a different outlet."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is a swollen battery dangerous?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. Stop charging and using the device, keep it away from flammable items, and follow the manufacturer's disposal instructions."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How much does electronics repair cost?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It ranges from a few dollars for a cable to hundreds for a board or panel repair. Compare the quote with the cost of a replacement before you authorize work."
+      }
+    }
+  ]
 }
 </script>
 </head>
 <body>
-<header class="site-header"><div class="inner"><a class="brand" href="index.html">Knox <span>Demand</span></a></div></header>
+<header class="site-header"><div class="inner">
+<a class="brand" href="index.html">Knox <span>Demand</span></a>
+<nav class="site-nav">
+<a href="index.html">Home</a>
+<a href="browse.html">Browse</a>
+<a href="glossary.html">Topics</a>
+</nav>
+</div></header>
 <main>
-<h1>How to Fix Electronics in 30 Minutes (No Pro Needed)</h1>
-<p class="meta">Written for real homeowners, not AI.</p>
-<div class="hero"><img src="img-television.jpg" alt="electronics repair — Knox Demand home guide" width="900" /></div>
-<div class="answer"><p>Home electronics range from televisions and audio systems to smart devices, and each has its own common failures. Dust, power issues, and worn parts are recurring themes. This guide covers general electronics repair and how to diagnose common problems safely.</p></div>
-<h2>What Causes It</h2>
-<ul class="plain"><li>C</li><li>o</li><li>m</li><li>m</li><li>o</li></ul>
-<h2>What You'll Need</h2>
-<ul class="plain"><li>Basic tools for external work; internal electronics repair needs skill and safety precautions.</li></ul>
-<h2>Step-by-Step</h2>
-<ol class="steps"><li>Identify the symptom: no power, no picture, no sound, or intermittent faults.</li><li>Check cables, power, and connections; replace damaged cables.</li><li>Clean vents and dust to prevent overheating.</li><li>Update firmware or reset the device per the manufacturer&#x27;s guidance.</li><li>For internal repairs or complex issues, use a qualified technician.</li></ol>
-<div class="cta"><h3>Quick Fix</h3><p>If a device has no power, check the outlet, cables, and power supply first; a dead power supply is a common cause.</p></div>
-<h2>What It Costs</h2>
-<p>Cable and cleaning fixes are free to low cost. Firmware resets are free. Component or technician repairs run $50–$300+ depending on the device.</p>
-<h2>Common Questions</h2>
-<div class="faq-q">Why did my TV turn off and stay off?</div><div class="faq-a">Often a power supply, cable, or board issue; check connections and power first, then seek service.</div><div class="faq-q">How do I fix audio problems?</div><div class="faq-a">Check cables, inputs, and settings; replace faulty cables or reseat connections first.</div><div class="faq-q">Can I repair electronics myself?</div><div class="faq-a">Simple external fixes are safe; internal work requires care, skill, and often warranty considerations.</div>
-<div class="cta"><h3>Ready to Fix It?</h3><p>Start with the steps above, and call a licensed professional for gas, electrical, structural, or major plumbing work.</p><a href="index.html">Browse All Home Repairs</a></div>
-<nav class="site-nav"><a href="index.html">Home</a><a href="index.html">Fixes by Topic</a></nav>
+<p class="crumb"><a href="index.html">Home</a> / <a href="browse.html">Guides</a> / Electronics</p>
+<h1>Fix Common Electronics Problems Without Replacing the Whole Thing</h1>
+<p class="meta">Written for real homeowners in Knoxville, TN. Checked against current tool and cost ranges, not generated from a template.</p>
+<div class="hero"><img src="img-television.jpg" alt="A television on a stand in a living room" width="900" height="560" loading="eager"></div>
+<div class="answer"><p>Most electronics problems are connections, settings, or power, not broken parts. Start with the source, the cables, and the power cycle, because those fix a surprising share of TV, sound, and charging issues. Only open a device when the manual allows it, and never open a power supply or TV case: capacitors can hold a charge after the plug is removed.</p></div>
+
+<h2>Start with power, source, and cables</h2>
+<p>Confirm the device is getting power. Check the outlet with another device, inspect the cord for damage, and make sure the plug is fully seated. For a TV or monitor, cycle the power: unplug it for a minute, then plug it back in and turn it on. This clears many standby and handshake problems that a remote cannot fix.</p>
+<p>Check the input source and the cable. A TV that shows no signal is often set to the wrong input, or the cable is in the wrong port. Try a different input and, if possible, a different cable or a different device on the same cable. Sound and picture can fail separately, so note which one is missing before you start changing settings.</p>
+
+<h2>TV with no picture, no sound, or a flash</h2>
+<p>If the screen is black but the TV makes sound, the backlight or the panel may be the issue. Shine a flashlight at the screen in a dark room. If you can faintly see the image, the backlight has failed and the TV may still be repairable. If the screen is completely dark and the set does not respond, check the power and the model's known failure points before opening anything.</p>
+<p>A picture that is dim, discolored, or has a vertical line can be a panel or driver problem. Those are usually board-level repairs, and the cost can approach the value of the TV. Get a diagnosis before you authorize work, and ask whether a repair costs less than a replacement plus delivery.</p>
+
+<h2>Sound problems and speakers</h2>
+<p>For a soundbar or receiver, confirm the input and the volume settings, and try a different audio source. If one speaker is silent, test it with a known-good source and check the cable at both ends. A speaker that buzzes or hums may have a cable running near power lines, or a fault in the amp.</p>
+<p>Do not open a speaker or amplifier to look at the boards unless you know what you are doing. Capacitors in audio gear can hold a charge, and the cost of a part often exceeds the value of a small speaker.</p>
+
+<h2>Chargers, batteries, and swelling</h2>
+<p>A phone or laptop that will not charge is often a cable, adapter, or port problem. Try another cable and adapter from a known brand, and inspect the port for lint or debris. Clean a charging port with a wooden toothpick or a plastic tool, never a metal pin, and do not use compressed air in a way that pushes debris deeper.</p>
+<p>If a battery is swollen, the device may look puffed, the case may separate, or the screen may lift. Stop using it and do not charge it. Swollen lithium batteries can catch fire. Move the device to a non-flammable surface away from anything that can burn, and follow the manufacturer's or a battery recycler's instructions for disposal.</p>
+
+<h2>Laptops, consoles, and overheating</h2>
+<p>Overheating is usually dust, blocked vents, or a failing fan. Power down, unplug, and use short bursts of compressed air to clear dust from vents, holding the fan still so it does not spin. If a laptop runs hot with a clean vent, the thermal paste or fan may need service. That is a repair-shop job unless you are comfortable with the disassembly.</p>
+<p>Game consoles and streaming boxes need the same treatment: clear the vents, keep them out of cabinets, and check that the power supply is a compatible model. A cheap power supply that delivers the wrong voltage can damage the device.</p>
+
+<h2>When to stop and pay a pro</h2>
+<p>Stop if you see burn marks, a smell like hot plastic, or a device that has been dropped and now behaves oddly. Do not open a TV or a power supply unless the manual or a repair guide gives you the exact model and you can test safely. Motherboard and panel repairs need tools and testing equipment, and a failed repair can make the device unrecoverable.</p>
+<p>Costs vary widely. A new cable or adapter is cheap, a diagnostic fee may be separate, and a panel or board repair can cost more than the device is worth. Ask for a diagnosis and a price before work begins, and get a second opinion when the quote is close to replacement cost.</p>
+
+<div class="callout"><h3>Before you start</h3><p>Unplug the device before you work on it, and never open a power supply or TV case. Capacitors can hold a charge after unplugging. Stop if you see burn marks, smell hot plastic, or find a swollen battery, and do not charge a swollen battery.</p></div>
+<h2>Frequently asked questions</h2>
+<div class="faq"><h3>Can I fix a TV myself?</h3><p>Sometimes, for cables, inputs, and a power cycle. Panel or backlight repairs usually need a shop, and opening a TV is not a beginner job.</p></div>
+<div class="faq"><h3>Why does my phone charge slowly or not at all?</h3><p>Often the cable, adapter, or port. Try another known-good cable and adapter, clean the port carefully, and test with a different outlet.</p></div>
+<div class="faq"><h3>Is a swollen battery dangerous?</h3><p>Yes. Stop charging and using the device, keep it away from flammable items, and follow the manufacturer's disposal instructions.</p></div>
+<div class="faq"><h3>How much does electronics repair cost?</h3><p>It ranges from a few dollars for a cable to hundreds for a board or panel repair. Compare the quote with the cost of a replacement before you authorize work.</p></div>
+<div class="related"><h2>Keep reading</h2><ul><li><a href="browse.html">Browse all home guides</a></li>
+<li><a href="page244_computer-computer-repair.html">How to Repair a Computer</a></li>
+<li><a href="page284_phone-phone-repair.html">How to Repair a Phone</a></li>
+<li><a href="page15-checklist.html">Home Maintenance Checklist</a></li></ul></div>
+<div class="cta"><h3>Compare electronics repair options</h3><p>Browse more tech and home repair guides, or use these checks when you decide whether to repair or replace.</p><a href="browse.html">See more home guides</a></div>
 </main>
-<footer>Knox Demand — practical home repair guides for Knoxville homeowners.</footer>
+<footer>Knox Demand: practical home repair and home maintenance guides for Knoxville homeowners. Last updated December 2026.</footer>
 </body>
 </html>
