@@ -513,3 +513,7 @@
 /page80_windows-windows-repairs-near-me.html /page62_windows-windows-repair.html 301
 
 # merge-duplicates: same job, different URL -> canonical
+
+# merge-identical-h1
+/page63_service-plumbing-home-service.html /page69_service-plumbing-service-providers.html 301
+/page53_service-plumbing-service.html /page69_service-plumbing-service-providers.html 301
