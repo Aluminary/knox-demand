@@ -572,7 +572,8 @@
   },
   {
    "slug": "page194_refrigerator-refrigerator-repair-guide.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
+   "title": "How to Repair a Refrigerator | Knox Demand",
+   "description": "Not cooling, frost, noise, or leaks? Work through the checks that matter: thermostat, coils, fan, door seal, and when a sealed-system repair is not DIY."
   },
   {
    "slug": "page196_optical-optical-repair-guide.html",
@@ -1247,6 +1248,22 @@
    "title": "Contact | Knox Demand",
    "slug": "contact.html",
    "description": "Contact Knox Demand with questions, corrections, or repair estimates for Knoxville homeowners.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 38,
+   "title": "How to Paint a Room | Knox Demand",
+   "slug": "page14-paint.html",
+   "description": "Prep, patches, primer, cut-in, and rolling a room without lap marks — plus how much paint to buy and the mistakes that show later.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 39,
+   "title": "How to Repair Flooring | Knox Demand",
+   "slug": "page282_flooring-flooring-repair.html",
+   "description": "Fix squeaks, loose boards, small plank replacements, and worn areas by material — plus when a subfloor or pro is the real fix.",
    "keywords": [],
    "body_keywords": []
   }
