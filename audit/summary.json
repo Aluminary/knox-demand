@@ -5,12 +5,12 @@
   "pages_after_merge": 481,
   "flags": {
     "no_image": 2,
-    "thin": 393,
+    "thin": 392,
     "merge": 219,
     "orphan": 219
   },
   "orphans": 219,
-  "thin_under_300": 393,
+  "thin_under_300": 392,
   "no_image": 2,
   "live_urls": 700
 }

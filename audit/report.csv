@@ -1,16 +1,16 @@
 url,file,title,h1,words,imgs,inbound,flags
 /about.html,about.html,About Knox Demand | Homeowner Guides &amp; Maintenance,About Knox Demand | Homeowner Guides &amp; Maintenance,400,1,7,
-/browse.html,browse.html,Browse All Guides | Knox Demand,Browse All Guides,16305,0,33,no_image
-/glossary.html,glossary.html,Glossary | Knox Demand,Glossary: Home Repair Terms,190,1,24,thin
-/,index.html,"Knox Demand | Home Repair, Plumbing, HVAC &amp; More for Old Houses","Every home question, answered.",762,1,2746,
+/browse.html,browse.html,Browse All Guides | Knox Demand,Browse All Guides,16305,0,37,no_image
+/glossary.html,glossary.html,Glossary | Knox Demand,Glossary: Home Repair Terms,190,1,25,thin
+/,index.html,"Knox Demand | Home Repair, Plumbing, HVAC &amp; More for Old Houses","Every home question, answered.",762,1,2749,
 /page01-afford.html,page01-afford.html,How Much House Can I Afford in Knoxville? (2026 Guide),How Much House Can I Afford?,771,1,7,
 /page02-preapproval.html,page02-preapproval.html,How to Get Mortgage Pre-Approval in Knoxville | Knox Demand,How to Get Mortgage Pre-Approval in Knoxville,710,1,2,
 /page03-leaky-faucet.html,page03-leaky-faucet.html,How to Fix a Leaky Faucet in 30 Minutes (No Plumber Needed),Fix a Leaky Faucet in 30 Minutes,365,1,5,
 /page04-hvac-filter.html,page04-hvac-filter.html,How to Change Your HVAC Air Filter (Step-by-Step),How to Change Your HVAC Air Filter,839,1,5,
 /page05-unclog-sink.html,page05-unclog-sink.html,How to Fix Plumbing Repair in 30 Minutes (No Pro Needed),How to Fix Plumbing Repair in 30 Minutes (No Pro Needed),298,1,1,thin;merge
-/page06-electrical.html,page06-electrical.html,How to Fix a Dead Outlet or Tripping Breaker | Knox Demand,How to Fix a Dead Outlet or a Tripping Breaker,711,1,4,
+/page06-electrical.html,page06-electrical.html,How to Fix a Dead Outlet or Tripping Breaker | Knox Demand,How to Fix a Dead Outlet or a Tripping Breaker,711,1,5,
 /page07-toilet.html,page07-toilet.html,How to Fix Toilet in 30 Minutes (No Pro Needed),How to Fix Toilet in 30 Minutes (No Pro Needed),331,1,0,orphan;merge
-/page08-electrical.html,page08-electrical.html,How to Fix a Tripped Circuit Breaker | Knox Demand,How to Fix a Tripped Circuit Breaker,213,1,2,thin
+/page08-electrical.html,page08-electrical.html,How to Fix a Tripped Circuit Breaker | Knox Demand,How to Fix a Tripped Circuit Breaker,659,1,2,
 /page09-hvac-system.html,page09-hvac-system.html,How Your HVAC System Actually Works (Plain English),How Your HVAC System Works,879,1,2,
 /page10-roof-gut.html,page10-roof-gut.html,How to Repair a Roof Leak and Clean Gutters | Knox Demand,How to Repair a Roof Leak and Clean the Gutters,576,1,4,
 /page100_appliances-appliance-repairs-near-me.html,page100_appliances-appliance-repairs-near-me.html,Local Appliances Appliance Repairs Repair Services Near...,Local Appliance Repair Services Near You (How to Choose),283,1,1,thin
@@ -698,4 +698,4 @@ url,file,title,h1,words,imgs,inbound,flags
 /page98_stairs-stairs-repair-tips.html,page98_stairs-stairs-repair-tips.html,Stairs Tips: 10 Things Homeowners Get Wrong,Stairs Tips: 10 Things Homeowners Get Wrong,291,1,1,thin
 /page99_repair-service-repair-services.html,page99_repair-service-repair-services.html,Repair Service Services: What to Expect and How to Choose,Repair Service Services: What to Expect and How to Choose,272,1,0,thin;orphan;merge
 /privacy.html,privacy.html,Privacy Policy | Knox Demand,Privacy Policy,479,0,5,no_image
-/search.html,search.html,Search — Knox Demand,Knox Demand,90,1,13,thin
+/search.html,search.html,Search — Knox Demand,Knox Demand,90,1,12,thin
