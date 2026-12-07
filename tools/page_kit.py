@@ -87,6 +87,7 @@ def render(p):
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="qa.css" rel="stylesheet"/>
 <title>{p['title']}</title>
 <meta name="description" content="{p['desc']}">
 <meta property="og:title" content="{p['title']}">
