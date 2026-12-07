@@ -1,0 +1,3517 @@
+[
+ {
+  "slug": "about.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "browse.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "contact.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "glossary.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "index.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "page01-afford.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-42;desc-0"
+ },
+ {
+  "slug": "page02-preapproval.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-44;desc-0"
+ },
+ {
+  "slug": "page03-leaky-faucet.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-47;desc-0"
+ },
+ {
+  "slug": "page04-hvac-filter.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-48;desc-134"
+ },
+ {
+  "slug": "page05-unclog-sink.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-42;desc-0"
+ },
+ {
+  "slug": "page06-electrical.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-42;desc-0"
+ },
+ {
+  "slug": "page07-toilet.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-41;desc-0"
+ },
+ {
+  "slug": "page08-electrical.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "page09-hvac-system.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-46;desc-0"
+ },
+ {
+  "slug": "page10-roof-gut.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-48;desc-0"
+ },
+ {
+  "slug": "page100_appliances-appliance-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-133"
+ },
+ {
+  "slug": "page100_doors-doors-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page100_fabric-fabric-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page100_home-repair-home-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-109"
+ },
+ {
+  "slug": "page100_stairs-stairs-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page101_repair-service-repair-service-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page102_fabric-fabric-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page102_home-repair-home-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page102_plumbing-repair-plumbing-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-128"
+ },
+ {
+  "slug": "page102_siding-siding-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page102_stairs-stairs-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page103_repair-service-repair-home-service.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page104_dry-cleaning-dry-cleaning.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-122"
+ },
+ {
+  "slug": "page104_home-repair-home-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page104_plumbing-repair-plumbing-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-136"
+ },
+ {
+  "slug": "page104_siding-siding-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page104_stairs-stairs-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page105_repair-service-repair-service-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page106_dry-cleaning-dry-cleaning-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-130"
+ },
+ {
+  "slug": "page106_home-repair-home-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page106_plumbing-repair-plumbing-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-133"
+ },
+ {
+  "slug": "page106_siding-siding-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page106_stairs-stairs-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page107_repair-service-repair-service-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page108_dry-cleaning-dry-cleaning-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-127"
+ },
+ {
+  "slug": "page108_home-repair-home-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page108_plumbing-repair-plumbing-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-129"
+ },
+ {
+  "slug": "page108_siding-siding-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page108_stairs-stairs-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page109_repair-service-repair-service-providers.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page11-lawn.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-46;desc-0"
+ },
+ {
+  "slug": "page110_dry-cleaning-dry-cleanings.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-123"
+ },
+ {
+  "slug": "page110_home-repair-home-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page110_plumbing-repair-plumbing-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-138"
+ },
+ {
+  "slug": "page110_siding-siding-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page110_stairs-stairs-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page111_repair-service-repair-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-122"
+ },
+ {
+  "slug": "page112_dry-cleaning-dry-cleaning-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-132"
+ },
+ {
+  "slug": "page112_home-repair-home-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page112_plumbing-repair-plumbing-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-133"
+ },
+ {
+  "slug": "page112_siding-siding-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page112_stairs-stairs-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page113_maintenance-maintenance.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-108"
+ },
+ {
+  "slug": "page114_dry-cleaning-dry-cleaning-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-134"
+ },
+ {
+  "slug": "page114_handyman-services-handyman.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-111"
+ },
+ {
+  "slug": "page114_plumbing-repair-plumbing-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-134"
+ },
+ {
+  "slug": "page114_railing-railing-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page114_services-service.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-101"
+ },
+ {
+  "slug": "page114_siding-siding-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page114_upholstery-upholstery-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-125"
+ },
+ {
+  "slug": "page115_maintenance-maintenance-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page116_dry-cleaning-dry-cleaning-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-128"
+ },
+ {
+  "slug": "page116_handyman-services-handyman-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-119"
+ },
+ {
+  "slug": "page116_plumbing-repair-plumbing-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-133"
+ },
+ {
+  "slug": "page116_railing-railing-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page116_services-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-109"
+ },
+ {
+  "slug": "page116_siding-siding-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page116_upholstery-upholstery-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-133"
+ },
+ {
+  "slug": "page117_maintenance-maintenance-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page118_dry-cleaning-dry-cleaning-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-127"
+ },
+ {
+  "slug": "page118_handyman-services-handyman-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-116"
+ },
+ {
+  "slug": "page118_plumbing-repair-plumbing-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-137"
+ },
+ {
+  "slug": "page118_railing-railing-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page118_services-service-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-106"
+ },
+ {
+  "slug": "page118_siding-siding-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page118_upholstery-upholstery-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-130"
+ },
+ {
+  "slug": "page119_maintenance-maintenance-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page12-pests.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-43;desc-0"
+ },
+ {
+  "slug": "page120_dry-cleaning-dry-cleaning-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-131"
+ },
+ {
+  "slug": "page120_handyman-services-handymen.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-111"
+ },
+ {
+  "slug": "page120_plumbing-repair-plumbing-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-47;desc-137"
+ },
+ {
+  "slug": "page120_railing-railing-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page120_services-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-102"
+ },
+ {
+  "slug": "page120_siding-siding-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page120_upholstery-upholstery-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-126"
+ },
+ {
+  "slug": "page121_maintenance-maintenance-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page122_deck-deck-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page122_dry-cleaning-dry-cleanings-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-131"
+ },
+ {
+  "slug": "page122_handyman-services-handyman-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-121"
+ },
+ {
+  "slug": "page122_railing-railing-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page122_services-service-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-111"
+ },
+ {
+  "slug": "page122_upholstery-upholstery-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-135"
+ },
+ {
+  "slug": "page123_maintenance-maintenance-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page124_deck-deck-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page124_handyman-services-handyman-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-116"
+ },
+ {
+  "slug": "page124_hearing-hearing-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page124_railing-railing-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page124_services-service-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-106"
+ },
+ {
+  "slug": "page124_upholstery-upholstery-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-130"
+ },
+ {
+  "slug": "page125_maintenance-maintenance-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page126_deck-deck-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page126_handyman-services-handyman-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-117"
+ },
+ {
+  "slug": "page126_hearing-hearing-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page126_railing-railing-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page126_services-service-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-107"
+ },
+ {
+  "slug": "page126_upholstery-upholstery-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-131"
+ },
+ {
+  "slug": "page127_maintenance-maintenance-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page128_deck-deck-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page128_handyman-services-handyman-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-116"
+ },
+ {
+  "slug": "page128_hearing-hearing-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page128_railing-railing-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page128_services-service-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-106"
+ },
+ {
+  "slug": "page128_upholstery-upholstery-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-130"
+ },
+ {
+  "slug": "page129_maintenance-maintenance-providers.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page13-safety.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-47;desc-0"
+ },
+ {
+  "slug": "page130_deck-deck-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-123"
+ },
+ {
+  "slug": "page130_handyman-services-handyman-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-120"
+ },
+ {
+  "slug": "page130_hearing-hearing-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page130_railing-railing-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page130_services-service-providers.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-111"
+ },
+ {
+  "slug": "page130_upholstery-upholstery-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-134"
+ },
+ {
+  "slug": "page131_maintenance-maintenance-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page132_deck-deck-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page132_handyman-services-handymen-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-119"
+ },
+ {
+  "slug": "page132_hearing-hearing-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page132_railing-railing-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page132_services-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-109"
+ },
+ {
+  "slug": "page132_upholstery-upholstery-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-134"
+ },
+ {
+  "slug": "page133_handyman-handyman.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-102"
+ },
+ {
+  "slug": "page134_appliances-appliance-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-124"
+ },
+ {
+  "slug": "page134_contractors-contractor.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-107"
+ },
+ {
+  "slug": "page134_deck-deck-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page134_hearing-hearing-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page134_home-improvement-home-improvement.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-118"
+ },
+ {
+  "slug": "page134_storage-storage-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page135_handyman-handyman-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-110"
+ },
+ {
+  "slug": "page136_appliances-appliance-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-132"
+ },
+ {
+  "slug": "page136_contractors-contractor-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page136_deck-deck-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page136_hearing-hearing-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page136_home-improvement-home-improvement-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-126"
+ },
+ {
+  "slug": "page136_storage-storage-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page137_handyman-handyman-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-107"
+ },
+ {
+  "slug": "page138_appliances-appliance-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-129"
+ },
+ {
+  "slug": "page138_contractors-contractor-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-112"
+ },
+ {
+  "slug": "page138_deck-deck-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page138_hearing-hearing-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page138_home-improvement-home-improvement-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page138_storage-storage-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page139_handyman-handymen.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-102"
+ },
+ {
+  "slug": "page14-paint.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-46;desc-0"
+ },
+ {
+  "slug": "page140_appliances-appliance-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-125"
+ },
+ {
+  "slug": "page140_contractors-contractors.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-108"
+ },
+ {
+  "slug": "page140_deck-deck-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page140_hearing-hearing-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page140_home-improvement-home-improvements.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-119"
+ },
+ {
+  "slug": "page140_storage-storage-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page141_handyman-handyman-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-112"
+ },
+ {
+  "slug": "page142_appliances-appliance-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-134"
+ },
+ {
+  "slug": "page142_contractors-contractor-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page142_hearing-hearing-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page142_home-improvement-home-improvement-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-128"
+ },
+ {
+  "slug": "page142_pest_control-pest_control-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-129"
+ },
+ {
+  "slug": "page142_storage-storage-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page143_handyman-handyman-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-107"
+ },
+ {
+  "slug": "page144_appliances-appliance-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-129"
+ },
+ {
+  "slug": "page144_contractors-contractor-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-112"
+ },
+ {
+  "slug": "page144_footwear-footwear-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-121"
+ },
+ {
+  "slug": "page144_home-improvement-home-improvement-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page144_pest_control-pest_control-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-137"
+ },
+ {
+  "slug": "page144_storage-storage-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page145_handyman-handyman-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-108"
+ },
+ {
+  "slug": "page146_appliances-appliance-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-130"
+ },
+ {
+  "slug": "page146_contractors-contractor-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page146_footwear-footwear-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-129"
+ },
+ {
+  "slug": "page146_home-improvement-home-improvement-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-124"
+ },
+ {
+  "slug": "page146_pest_control-pest_control-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-134"
+ },
+ {
+  "slug": "page146_storage-storage-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page147_handyman-handyman-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-107"
+ },
+ {
+  "slug": "page148_appliances-appliance-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-129"
+ },
+ {
+  "slug": "page148_contractors-contractor-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-112"
+ },
+ {
+  "slug": "page148_footwear-footwear-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page148_home-improvement-home-improvement-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page148_pest_control-pest_control-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-130"
+ },
+ {
+  "slug": "page148_storage-storage-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page149_handyman-handyman-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-111"
+ },
+ {
+  "slug": "page15-checklist.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;desc-0"
+ },
+ {
+  "slug": "page150_appliances-appliance-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-133"
+ },
+ {
+  "slug": "page150_contractors-contractor-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page150_footwear-footwear-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-122"
+ },
+ {
+  "slug": "page150_home-improvement-home-improvement-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-127"
+ },
+ {
+  "slug": "page150_pest_control-pest_control-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-139"
+ },
+ {
+  "slug": "page150_storage-storage-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page151_handyman-handymen-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-110"
+ },
+ {
+  "slug": "page152_appliances-appliance-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-133"
+ },
+ {
+  "slug": "page152_contractors-contractors-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page152_footwear-footwear-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-131"
+ },
+ {
+  "slug": "page152_home-improvement-home-improvements-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-127"
+ },
+ {
+  "slug": "page152_pest_control-pest_control-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-134"
+ },
+ {
+  "slug": "page152_storage-storage-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page153_DIY-diy.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-92"
+ },
+ {
+  "slug": "page154_clothing-clothing-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-121"
+ },
+ {
+  "slug": "page154_footwear-footwear-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page154_home-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page154_home-repair-services-home-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-126"
+ },
+ {
+  "slug": "page154_pest_control-pest_control-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-135"
+ },
+ {
+  "slug": "page154_repair-service-repair-service.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-114"
+ },
+ {
+  "slug": "page155_DIY-diy-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-100"
+ },
+ {
+  "slug": "page156_clothing-clothing-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-129"
+ },
+ {
+  "slug": "page156_footwear-footwear-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-127"
+ },
+ {
+  "slug": "page156_home-home-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page156_home-repair-services-home-repair-services-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-134"
+ },
+ {
+  "slug": "page156_pest_control-pest_control-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-134"
+ },
+ {
+  "slug": "page156_repair-service-repair-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-122"
+ },
+ {
+  "slug": "page157_DIY-diy-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-97"
+ },
+ {
+  "slug": "page158_clothing-clothing-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page158_footwear-footwear-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page158_home-home-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page158_home-repair-services-home-repair-services-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-131"
+ },
+ {
+  "slug": "page158_pest_control-pest_control-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-138"
+ },
+ {
+  "slug": "page158_repair-service-repair-service-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page159_DIY-diys.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-93"
+ },
+ {
+  "slug": "page16-pipe.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;desc-0"
+ },
+ {
+  "slug": "page160_clothing-clothing-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-122"
+ },
+ {
+  "slug": "page160_footwear-footwear-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page160_home-home-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page160_home-repair-services-home-repair-services-and-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-138"
+ },
+ {
+  "slug": "page160_pest_control-pest_control-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-138"
+ },
+ {
+  "slug": "page160_repair-service-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-115"
+ },
+ {
+  "slug": "page161_DIY-diy-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-102"
+ },
+ {
+  "slug": "page162_clothing-clothing-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-131"
+ },
+ {
+  "slug": "page162_dryer-dryer-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-115"
+ },
+ {
+  "slug": "page162_footwear-footwear-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page162_home-home-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-123"
+ },
+ {
+  "slug": "page162_home-repair-services-home-repair-services-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-134"
+ },
+ {
+  "slug": "page162_repair-service-repair-service-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page163_DIY-diy-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-97"
+ },
+ {
+  "slug": "page164_clothing-clothing-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page164_dryer-dryer-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-123"
+ },
+ {
+  "slug": "page164_home-home-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page164_home-repair-services-home-repair-services-companies.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-136"
+ },
+ {
+  "slug": "page164_repair-service-repair-home-service.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page164_watch-watch-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-115"
+ },
+ {
+  "slug": "page165_DIY-diy-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-98"
+ },
+ {
+  "slug": "page166_clothing-clothing-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-127"
+ },
+ {
+  "slug": "page166_dryer-dryer-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page166_home-home-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page166_home-repair-services-home-repair-services-cities.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-133"
+ },
+ {
+  "slug": "page166_repair-service-repair-service-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page166_watch-watch-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-123"
+ },
+ {
+  "slug": "page167_DIY-diy-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-97"
+ },
+ {
+  "slug": "page168_clothing-clothing-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page168_dryer-dryer-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-116"
+ },
+ {
+  "slug": "page168_home-home-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page168_home-repair-services-home-repair-services-providers.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-136"
+ },
+ {
+  "slug": "page168_repair-service-repair-service-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page168_watch-watch-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page169_DIY-diy-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-101"
+ },
+ {
+  "slug": "page17-bathroom-sink.html",
+  "status": "FAIL",
+  "issues": "no-meta-desc;no-canonical;no-image;title-48;desc-0"
+ },
+ {
+  "slug": "page170_clothing-clothing-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page170_dryer-dryer-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-125"
+ },
+ {
+  "slug": "page170_home-home-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page170_home-repair-services-home-repair-services-nationwide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-137"
+ },
+ {
+  "slug": "page170_repair-service-repair-service-providers.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page170_watch-watch-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-116"
+ },
+ {
+  "slug": "page171_DIY-diys-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-101"
+ },
+ {
+  "slug": "page172_clothing-clothing-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page172_dryer-dryer-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page172_home-home-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page172_home-repair-services-home-repair-services-by-city.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-134"
+ },
+ {
+  "slug": "page172_repair-service-repair-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-122"
+ },
+ {
+  "slug": "page172_watch-watch-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-125"
+ },
+ {
+  "slug": "page173_home-improvement-home-improvement.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-118"
+ },
+ {
+  "slug": "page174_dryer-dryer-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-121"
+ },
+ {
+  "slug": "page174_fabric-fabric-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page174_help-help-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page174_home-repair-services-home-repair-services-for-seniors.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-45;desc-138"
+ },
+ {
+  "slug": "page174_maintenance-maintenance.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-108"
+ },
+ {
+  "slug": "page174_watch-watch-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page175_home-improvement-home-improvement-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-126"
+ },
+ {
+  "slug": "page176_dryer-dryer-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page176_fabric-fabric-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page176_help-help-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page176_local-home-repairs-local-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-121"
+ },
+ {
+  "slug": "page176_maintenance-maintenance-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page176_watch-watch-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-121"
+ },
+ {
+  "slug": "page177_home-improvement-home-improvement-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page178_dryer-dryer-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page178_fabric-fabric-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page178_help-help-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page178_local-home-repairs-local-home-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-129"
+ },
+ {
+  "slug": "page178_maintenance-maintenance-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page178_watch-watch-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page179_home-improvement-home-improvements.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-119"
+ },
+ {
+  "slug": "page18-winterize.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-119"
+ },
+ {
+  "slug": "page180_dryer-dryer-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page180_fabric-fabric-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page180_help-help-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page180_local-home-repairs-local-home-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-126"
+ },
+ {
+  "slug": "page180_maintenance-maintenance-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page180_watch-watch-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page181_home-improvement-home-improvement-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-128"
+ },
+ {
+  "slug": "page182_fabric-fabric-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page182_help-help-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-123"
+ },
+ {
+  "slug": "page182_local-home-repairs-local-home-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-122"
+ },
+ {
+  "slug": "page182_maintenance-maintenance-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page182_refrigerator-refrigerator-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-129"
+ },
+ {
+  "slug": "page182_watch-watch-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page183_home-improvement-home-improvement-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page184_fabric-fabric-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page184_help-help-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page184_local-home-repairs-local-home-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-131"
+ },
+ {
+  "slug": "page184_maintenance-maintenance-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page184_optical-optical-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page184_refrigerator-refrigerator-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-137"
+ },
+ {
+  "slug": "page185_home-improvement-home-improvement-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-124"
+ },
+ {
+  "slug": "page186_fabric-fabric-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page186_help-help-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page186_local-home-repairs-local-home-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-126"
+ },
+ {
+  "slug": "page186_maintenance-maintenance-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page186_optical-optical-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page186_refrigerator-refrigerator-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-134"
+ },
+ {
+  "slug": "page187_home-improvement-home-improvement-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page188_fabric-fabric-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page188_help-help-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page188_local-home-repairs-local-home-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-127"
+ },
+ {
+  "slug": "page188_maintenance-maintenance-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page188_optical-optical-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page188_refrigerator-refrigerator-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-130"
+ },
+ {
+  "slug": "page189_home-improvement-home-improvement-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-127"
+ },
+ {
+  "slug": "page19-bed-bug-bites.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-48"
+ },
+ {
+  "slug": "page19-garden-bed.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-132"
+ },
+ {
+  "slug": "page190_fabric-fabric-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page190_help-help-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page190_local-home-repairs-local-home-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-126"
+ },
+ {
+  "slug": "page190_maintenance-maintenance-providers.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page190_optical-optical-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page190_refrigerator-refrigerator-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-139"
+ },
+ {
+  "slug": "page191_home-improvement-home-improvements-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-127"
+ },
+ {
+  "slug": "page192_fabric-fabric-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page192_help-help-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page192_local-home-repairs-local-home-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-130"
+ },
+ {
+  "slug": "page192_maintenance-maintenance-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page192_optical-optical-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page192_refrigerator-refrigerator-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-134"
+ },
+ {
+  "slug": "page193_home-repair-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-108"
+ },
+ {
+  "slug": "page194_fix-fix-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-111"
+ },
+ {
+  "slug": "page194_handyman-handyman.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-102"
+ },
+ {
+  "slug": "page194_local-home-repairs-local-home-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-130"
+ },
+ {
+  "slug": "page194_optical-optical-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page194_refrigerator-refrigerator-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-135"
+ },
+ {
+  "slug": "page195_home-repair-home-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page196_fix-fix-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-119"
+ },
+ {
+  "slug": "page196_handyman-handyman-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-110"
+ },
+ {
+  "slug": "page196_optical-optical-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page196_refrigerator-refrigerator-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-134"
+ },
+ {
+  "slug": "page197_home-repair-home-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page198_fix-fix-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-116"
+ },
+ {
+  "slug": "page198_handyman-handyman-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-107"
+ },
+ {
+  "slug": "page198_optical-optical-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page198_refrigerator-refrigerator-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-138"
+ },
+ {
+  "slug": "page199_home-repair-home-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-109"
+ },
+ {
+  "slug": "page20-toddler-bed.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-61"
+ },
+ {
+  "slug": "page200_fix-fix-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-112"
+ },
+ {
+  "slug": "page200_handyman-handymen.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-102"
+ },
+ {
+  "slug": "page200_optical-optical-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page200_refrigerator-refrigerator-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-44;desc-138"
+ },
+ {
+  "slug": "page201_home-repair-home-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page202_fix-fix-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-121"
+ },
+ {
+  "slug": "page202_handyman-handyman-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-112"
+ },
+ {
+  "slug": "page202_optical-optical-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page202_oven-oven-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page203_home-repair-home-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page204_fix-fix-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-116"
+ },
+ {
+  "slug": "page204_handyman-handyman-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-107"
+ },
+ {
+  "slug": "page204_jewelry-jewelry-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page204_oven-oven-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page205_home-repair-home-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page206_fix-fix-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-117"
+ },
+ {
+  "slug": "page206_handyman-handyman-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-108"
+ },
+ {
+  "slug": "page206_jewelry-jewelry-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page206_oven-oven-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page207_home-repair-home-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page208_fix-fix-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-116"
+ },
+ {
+  "slug": "page208_handyman-handyman-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-107"
+ },
+ {
+  "slug": "page208_jewelry-jewelry-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page208_oven-oven-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page209_home-repair-home-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page21-mattress.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image"
+ },
+ {
+  "slug": "page210_fix-fix-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-120"
+ },
+ {
+  "slug": "page210_handyman-handyman-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-111"
+ },
+ {
+  "slug": "page210_jewelry-jewelry-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page210_oven-oven-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-123"
+ },
+ {
+  "slug": "page211_home-repair-home-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page212_fix-fix-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-120"
+ },
+ {
+  "slug": "page212_handyman-handymen-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-33;desc-110"
+ },
+ {
+  "slug": "page212_jewelry-jewelry-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page212_oven-oven-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page214_DIY-diy.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-92"
+ },
+ {
+  "slug": "page214_jewelry-jewelry-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page214_oven-oven-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page216_DIY-diy-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-100"
+ },
+ {
+  "slug": "page216_jewelry-jewelry-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page216_oven-oven-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page218_DIY-diy-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-97"
+ },
+ {
+  "slug": "page218_jewelry-jewelry-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page218_oven-oven-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page220_DIY-diys.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-93"
+ },
+ {
+  "slug": "page220_jewelry-jewelry-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page220_oven-oven-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page222_DIY-diy-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-102"
+ },
+ {
+  "slug": "page222_jewelry-jewelry-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page222_sink-sink-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page224_DIY-diy-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-97"
+ },
+ {
+  "slug": "page224_electronics-electronics-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-127"
+ },
+ {
+  "slug": "page224_sink-sink-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page226_DIY-diy-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-98"
+ },
+ {
+  "slug": "page226_electronics-electronics-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-135"
+ },
+ {
+  "slug": "page226_sink-sink-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page228_DIY-diy-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-97"
+ },
+ {
+  "slug": "page228_electronics-electronics-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-132"
+ },
+ {
+  "slug": "page228_sink-sink-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page230_DIY-diy-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-101"
+ },
+ {
+  "slug": "page230_electronics-electronics-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-128"
+ },
+ {
+  "slug": "page230_sink-sink-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-123"
+ },
+ {
+  "slug": "page232_DIY-diys-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-28;desc-101"
+ },
+ {
+  "slug": "page232_electronics-electronics-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-137"
+ },
+ {
+  "slug": "page232_sink-sink-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page234_electronics-electronics-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-132"
+ },
+ {
+  "slug": "page234_home-improvement-home-improvement.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-118"
+ },
+ {
+  "slug": "page234_sink-sink-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page236_electronics-electronics-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-133"
+ },
+ {
+  "slug": "page236_home-improvement-home-improvement-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-126"
+ },
+ {
+  "slug": "page236_sink-sink-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page238_electronics-electronics-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-132"
+ },
+ {
+  "slug": "page238_home-improvement-home-improvement-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page238_sink-sink-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page23_hvac-furnace-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page240_electronics-electronics-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-136"
+ },
+ {
+  "slug": "page240_home-improvement-home-improvements.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-119"
+ },
+ {
+  "slug": "page240_sink-sink-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page242_electronics-electronics-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-43;desc-136"
+ },
+ {
+  "slug": "page242_home-improvement-home-improvement-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-128"
+ },
+ {
+  "slug": "page242_toilet-toilet-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page244_computer-computer-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-121"
+ },
+ {
+  "slug": "page244_home-improvement-home-improvement-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page244_toilet-toilet-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page246_computer-computer-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-129"
+ },
+ {
+  "slug": "page246_home-improvement-home-improvement-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-124"
+ },
+ {
+  "slug": "page246_toilet-toilet-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page248_computer-computer-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page248_home-improvement-home-improvement-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page248_toilet-toilet-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page250_computer-computer-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-122"
+ },
+ {
+  "slug": "page250_home-improvement-home-improvement-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-127"
+ },
+ {
+  "slug": "page250_toilet-toilet-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page252_computer-computer-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-131"
+ },
+ {
+  "slug": "page252_home-improvement-home-improvements-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-127"
+ },
+ {
+  "slug": "page252_toilet-toilet-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page254_computer-computer-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page254_toilet-toilet-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page256_computer-computer-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-127"
+ },
+ {
+  "slug": "page256_toilet-toilet-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page258_computer-computer-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page258_toilet-toilet-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page25_hvac-boiler-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page260_computer-computer-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page260_toilet-toilet-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page262_carpet-carpet-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page262_computer-computer-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page264_carpet-carpet-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page264_mobile-mobile-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page266_carpet-carpet-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page266_mobile-mobile-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page268_carpet-carpet-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page268_mobile-mobile-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page270_carpet-carpet-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page270_mobile-mobile-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page272_carpet-carpet-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page272_mobile-mobile-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page274_carpet-carpet-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page274_mobile-mobile-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page276_carpet-carpet-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page276_mobile-mobile-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page278_carpet-carpet-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page278_mobile-mobile-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page27_hvac-ac-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-111"
+ },
+ {
+  "slug": "page27_hvac-boiler-repair.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "page280_carpet-carpet-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page280_mobile-mobile-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page282_flooring-flooring-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-121"
+ },
+ {
+  "slug": "page282_mobile-mobile-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page284_flooring-flooring-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-129"
+ },
+ {
+  "slug": "page284_phone-phone-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-115"
+ },
+ {
+  "slug": "page286_flooring-flooring-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page286_phone-phone-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-123"
+ },
+ {
+  "slug": "page288_flooring-flooring-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-122"
+ },
+ {
+  "slug": "page288_phone-phone-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page290_flooring-flooring-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-131"
+ },
+ {
+  "slug": "page290_phone-phone-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-116"
+ },
+ {
+  "slug": "page292_flooring-flooring-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page292_phone-phone-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-125"
+ },
+ {
+  "slug": "page294_flooring-flooring-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-127"
+ },
+ {
+  "slug": "page294_phone-phone-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page296_flooring-flooring-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page296_phone-phone-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-121"
+ },
+ {
+  "slug": "page298_flooring-flooring-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page298_phone-phone-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page29_hvac-hvac-maintenance.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page300_flooring-flooring-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page300_phone-phone-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page302_chimney-chimney-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page302_phone-phone-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page304_camera-camera-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page304_chimney-chimney-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page306_camera-camera-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page306_chimney-chimney-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page308_camera-camera-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page308_chimney-chimney-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page310_camera-camera-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page310_chimney-chimney-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page312_camera-camera-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page312_chimney-chimney-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page314_camera-camera-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page314_chimney-chimney-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page316_camera-camera-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page316_chimney-chimney-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page318_camera-camera-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page318_chimney-chimney-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page31_hvac-heat-pump-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page320_camera-camera-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page320_chimney-chimney-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page322_camera-camera-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-126"
+ },
+ {
+  "slug": "page322_garbage-garbage-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page324_garbage-garbage-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page326_garbage-garbage-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page328_garbage-garbage-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page330_garbage-garbage-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page332_garbage-garbage-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page334_garbage-garbage-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page336_garbage-garbage-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page338_garbage-garbage-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page33_hvac-duct-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page34_fireplace-fireplace-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-123"
+ },
+ {
+  "slug": "page35_hvac-thermostat-installation.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-125"
+ },
+ {
+  "slug": "page36_fireplace-fireplace-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-131"
+ },
+ {
+  "slug": "page36_hvac-furnace-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page37_hvac-air-filter-replacement.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-124"
+ },
+ {
+  "slug": "page38_fireplace-fireplace-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-128"
+ },
+ {
+  "slug": "page38_hvac-boiler-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page39_hvac-vent-cleaning.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page40_fireplace-fireplace-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-124"
+ },
+ {
+  "slug": "page40_hvac-ac-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-111"
+ },
+ {
+  "slug": "page41_hvac-furnace-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page41_hvac-heat-recovery-ventilator.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-126"
+ },
+ {
+  "slug": "page42_fireplace-fireplace-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-133"
+ },
+ {
+  "slug": "page42_hvac-hvac-maintenance.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page43_hvac-boiler-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page44_fireplace-fireplace-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-128"
+ },
+ {
+  "slug": "page44_hvac-heat-pump-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page45_hvac-ac-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-111"
+ },
+ {
+  "slug": "page46_fireplace-fireplace-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-129"
+ },
+ {
+  "slug": "page46_hvac-duct-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page47_hvac-hvac-maintenance.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page48_fireplace-fireplace-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-128"
+ },
+ {
+  "slug": "page48_hvac-thermostat-installation.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-125"
+ },
+ {
+  "slug": "page49_hvac-heat-pump-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page500-story-home-journey.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "page501-story-home-fixes-planting.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "page50_fireplace-fireplace-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-132"
+ },
+ {
+  "slug": "page50_hvac-air-filter-replacement.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-124"
+ },
+ {
+  "slug": "page51_hvac-duct-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page52_fireplace-fireplace-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-41;desc-132"
+ },
+ {
+  "slug": "page52_hvac-vent-cleaning.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page53_hvac-thermostat-installation.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-125"
+ },
+ {
+  "slug": "page53_service-plumbing-service.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-109"
+ },
+ {
+  "slug": "page54_hvac-heat-recovery-ventilator.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-126"
+ },
+ {
+  "slug": "page54_pool-pool-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page55_hvac-air-filter-replacement.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-124"
+ },
+ {
+  "slug": "page55_service-plumbing-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-117"
+ },
+ {
+  "slug": "page56_hvac-water-heater-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page56_pool-pool-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page57_hvac-vent-cleaning.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page57_service-plumbing-service-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-114"
+ },
+ {
+  "slug": "page58_hvac-garage-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page58_pool-pool-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page59_hvac-heat-recovery-ventilator.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-126"
+ },
+ {
+  "slug": "page59_service-plumbing-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-110"
+ },
+ {
+  "slug": "page60_hvac-security-system.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page60_pool-pool-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-114"
+ },
+ {
+  "slug": "page61_hvac-water-heater-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-121"
+ },
+ {
+  "slug": "page61_service-plumbing-service-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-119"
+ },
+ {
+  "slug": "page62_hvac-energy-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page62_lighting-lighting-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-121"
+ },
+ {
+  "slug": "page62_pool-pool-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-123"
+ },
+ {
+  "slug": "page62_windows-windows-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page63_hvac-garage-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page63_service-plumbing-home-service.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-114"
+ },
+ {
+  "slug": "page64_clothing-clothing-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-121"
+ },
+ {
+  "slug": "page64_hvac-insulation-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page64_lighting-lighting-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-129"
+ },
+ {
+  "slug": "page64_pool-pool-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page64_windows-windows-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page65_hvac-security-system.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-117"
+ },
+ {
+  "slug": "page65_service-plumbing-service-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-115"
+ },
+ {
+  "slug": "page66_clothing-clothing-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-129"
+ },
+ {
+  "slug": "page66_lighting-lighting-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page66_pool-pool-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page66_windows-windows-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page67_hvac-energy-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-115"
+ },
+ {
+  "slug": "page67_service-plumbing-service-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-114"
+ },
+ {
+  "slug": "page68_clothing-clothing-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page68_lighting-lighting-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-122"
+ },
+ {
+  "slug": "page68_pool-pool-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-118"
+ },
+ {
+  "slug": "page68_windows-windows-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page69_hvac-insulation-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-119"
+ },
+ {
+  "slug": "page69_service-plumbing-service-providers.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-119"
+ },
+ {
+  "slug": "page70_clothing-clothing-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-122"
+ },
+ {
+  "slug": "page70_lighting-lighting-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-131"
+ },
+ {
+  "slug": "page70_pool-pool-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page70_windows-windows-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page71_service-plumbing-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-32;desc-117"
+ },
+ {
+  "slug": "page72_clothing-clothing-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-131"
+ },
+ {
+  "slug": "page72_lighting-lighting-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page72_pool-pool-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-122"
+ },
+ {
+  "slug": "page72_windows-windows-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page73_contractor-contractor.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-106"
+ },
+ {
+  "slug": "page74_clothing-clothing-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page74_lighting-lighting-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-127"
+ },
+ {
+  "slug": "page74_walking-walking-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page74_windows-windows-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page75_contractor-contractor-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-114"
+ },
+ {
+  "slug": "page76_clothing-clothing-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-127"
+ },
+ {
+  "slug": "page76_lighting-lighting-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page76_walking-walking-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-127"
+ },
+ {
+  "slug": "page76_windows-windows-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page77_contractor-contractor-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-111"
+ },
+ {
+  "slug": "page78_clothing-clothing-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-126"
+ },
+ {
+  "slug": "page78_lighting-lighting-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page78_walking-walking-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page78_windows-windows-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page79_contractor-contractors.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-107"
+ },
+ {
+  "slug": "page80_clothing-clothing-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page80_lighting-lighting-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page80_walking-walking-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-120"
+ },
+ {
+  "slug": "page80_windows-windows-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page81_contractor-contractor-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-116"
+ },
+ {
+  "slug": "page82_appliances-appliance-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-124"
+ },
+ {
+  "slug": "page82_clothing-clothing-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-40;desc-130"
+ },
+ {
+  "slug": "page82_doors-doors-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-115"
+ },
+ {
+  "slug": "page82_walking-walking-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-129"
+ },
+ {
+  "slug": "page83_contractor-contractor-home.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-111"
+ },
+ {
+  "slug": "page84_appliances-appliance-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-132"
+ },
+ {
+  "slug": "page84_doors-doors-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-123"
+ },
+ {
+  "slug": "page84_fabric-fabric-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page84_walking-walking-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page85_contractor-contractor-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-112"
+ },
+ {
+  "slug": "page86_appliances-appliance-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-129"
+ },
+ {
+  "slug": "page86_doors-doors-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page86_fabric-fabric-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page86_walking-walking-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-125"
+ },
+ {
+  "slug": "page87_contractor-contractor-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-111"
+ },
+ {
+  "slug": "page88_appliances-appliance-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-125"
+ },
+ {
+  "slug": "page88_doors-doors-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-116"
+ },
+ {
+  "slug": "page88_fabric-fabric-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page88_walking-walking-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-124"
+ },
+ {
+  "slug": "page89_contractor-contractor-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-115"
+ },
+ {
+  "slug": "page90_appliances-appliance-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-134"
+ },
+ {
+  "slug": "page90_doors-doors-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-125"
+ },
+ {
+  "slug": "page90_fabric-fabric-repairs.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-118"
+ },
+ {
+  "slug": "page90_walking-walking-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page91_contractor-contractors-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-35;desc-115"
+ },
+ {
+  "slug": "page92_appliances-appliance-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-129"
+ },
+ {
+  "slug": "page92_doors-doors-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page92_fabric-fabric-repair-checklist.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-127"
+ },
+ {
+  "slug": "page92_walking-walking-repairs-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-128"
+ },
+ {
+  "slug": "page93_repair-service-repair-service.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-114"
+ },
+ {
+  "slug": "page94_appliances-appliance-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-130"
+ },
+ {
+  "slug": "page94_doors-doors-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-121"
+ },
+ {
+  "slug": "page94_fabric-fabric-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page94_home-repair-home-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-108"
+ },
+ {
+  "slug": "page94_stairs-stairs-repair.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-117"
+ },
+ {
+  "slug": "page95_repair-service-repair-service-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-122"
+ },
+ {
+  "slug": "page96_appliances-appliance-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-129"
+ },
+ {
+  "slug": "page96_doors-doors-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-120"
+ },
+ {
+  "slug": "page96_fabric-fabric-repair-guide.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-123"
+ },
+ {
+  "slug": "page96_home-repair-home-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-116"
+ },
+ {
+  "slug": "page96_stairs-stairs-repair-near-me.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-125"
+ },
+ {
+  "slug": "page97_repair-service-repair-service-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-119"
+ },
+ {
+  "slug": "page98_appliances-appliance-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-42;desc-133"
+ },
+ {
+  "slug": "page98_doors-doors-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-37;desc-124"
+ },
+ {
+  "slug": "page98_fabric-fabric-repair-cost.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page98_home-repair-home-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-36;desc-113"
+ },
+ {
+  "slug": "page98_stairs-stairs-repair-tips.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-38;desc-122"
+ },
+ {
+  "slug": "page99_repair-service-repair-services.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;title-39;desc-115"
+ },
+ {
+  "slug": "privacy.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ },
+ {
+  "slug": "search.html",
+  "status": "FAIL",
+  "issues": "no-canonical;no-image;h1-0;title-20;desc-84"
+ },
+ {
+  "slug": "terms.html",
+  "status": "FAIL",
+  "issues": "soft404:homepage;no-canonical;no-image;title-48;desc-145"
+ }
+]
