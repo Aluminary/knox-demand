@@ -3,20 +3,22 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Search — Knox Demand</title>
-<meta name="description" content="Search the Knox Demand across all homeowner questions, guides, and maintenance tips." />
+<title>Search | Knox Demand</title>
+<meta name="description" content="Search 696 Knox Demand home repair guides and site pages by symptom, room, system, or term — from leaky faucets and furnace noises to mortgage pre-approval." />
 <meta property="og:title" content="Search | Knox Demand">
+<meta property="og:description" content="Search 696 home repair guides and site pages for Knoxville homeowners by symptom, room, system, or term.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://3cae537a.knox-demand.pages.dev/search.html">
-<meta property="og:image" content="https://3cae537a.knox-demand.pages.dev/logo.png">
+<meta property="og:image" content="https://3cae537a.knox-demand.pages.dev/img-home.png">
 <meta name="robots" content="index, follow" />
-<link rel="stylesheet" href="style.css" />
+<meta name="author" content="Knox Demand">
+<link rel="stylesheet" href="site.css" />
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "SearchPage",
   "name": "Knox Demand Search",
-  "description": "Search the Knox Demand across all homeowner questions, guides, and maintenance tips.",
+  "description": "Search 696 Knox Demand home repair guides and site pages by symptom, room, system, or term.",
   "url": "https://3cae537a.knox-demand.pages.dev/search.html",
   "potentialAction": {
     "@type": "SearchAction",
@@ -27,154 +29,363 @@
 </script>
 </head>
 <body>
+
 <header class="site-header">
   <div class="header-inner">
-    <div class="logo">
-      <div class="logo-icon">&#128205;</div>
-      <div>
-        <h1>Knox Demand</h1>
-        <span>Homeowner Guides &amp; Maintenance</span>
-      </div>
+    <a href="index.html" class="brand">
+      <span class="brand-mark">🏠</span>
+      <span class="brand-text">
+        <strong>Knox Demand</strong>
+        <span>Homeowner guides</span>
+      </span>
     </a>
-    <nav>
-      <a href="/index.html">Home</a>
-      <a href="#results">Search Results</a>
+    <nav class="nav-main" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="search.html" aria-current="page">Search</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="business.html">For Business</a>
     </nav>
+    <div class="header-cta">
+      <a href="business.html" class="btn-business">Work with me</a>
+    </div>
   </div>
 </header>
 
-<main id="main"><img src="img-home.png" alt="Search home repair guides" style="max-width:100%;border-radius:12px;margin:20px 0;" /><h1>Search Home Topics</h1>
-      <p>Find answers to every homeowner question &mdash; leaky faucets, mortgage pre-approval, HVAC maintenance, and more.</p>
-      <div class="hero-actions">
-        <a href="/index.html" class="btn btn-primary">&#8592; Back to Home</a>
-        <button onclick="search()" class="btn btn-secondary">Search</button>
-      </div>
+<main>
+  <section class="search-hero">
+    <div class="container">
+      <p class="eyebrow" style="color:#ffb08a">Search the library</p>
+      <h1>Find the guide that matches what you are seeing.</h1>
+      <p>Search by symptom, room, system, or term. Try “leaky faucet,” “furnace short cycling,” “water stain on ceiling,” or “mortgage pre-approval.”</p>
+
+      <form class="search-box-new" id="search-form" role="search">
+        <input id="q" type="search" placeholder="Search 696 guides — e.g. leaky faucet, breaker, roof leak..." autocomplete="off" aria-label="Search guides" />
+        <button type="submit">Search</button>
+      </form>
+      <p class="search-hints">Press <strong>/</strong> anywhere to focus search. Try a symptom, a room, or a brand.</p>
     </div>
   </section>
 
-  <div class="container">
-    <div class="search-box">
-      <input id="q" type="text" placeholder="Search home topics &mdash; e.g. leaky faucet, mortgage, lawn care..." autocomplete="off" />
-      <button onclick="search()">Search</button>
+  <section class="popular-searches" aria-label="Popular searches">
+    <h2>Popular starting points</h2>
+    <div class="popular-chips" id="popular-chips">
+      <a href="#" data-query="leaky faucet">leaky faucet</a>
+      <a href="#" data-query="furnace short cycling">furnace short cycling</a>
+      <a href="#" data-query="water heater">water heater</a>
+      <a href="#" data-query="roof leak">roof leak</a>
+      <a href="#" data-query="broken outlet">broken outlet</a>
+      <a href="#" data-query="mortgage pre-approval">mortgage pre-approval</a>
+      <a href="#" data-query="toilet running">toilet running</a>
+      <a href="#" data-query="gutter">gutter</a>
     </div>
+  </section>
 
-    <div id="count" class="count"></div>
-    <div id="results"></div>
-  </div>
+  <section class="results-wrap" aria-live="polite">
+    <div class="results-summary" id="results-summary"></div>
+    <div class="results" id="results"></div>
+    <div class="empty-state" id="empty-state" style="display:none">
+      <h3>No guides matched that search.</h3>
+      <p>Try a broader word, a symptom instead of a product name, or a different room. You can also browse the full library or look up the term in the glossary.</p>
+      <div class="suggestions" id="suggestions">
+        <button type="button" data-query="leak">leak</button>
+        <button type="button" data-query="repair">repair</button>
+        <button type="button" data-query="HVAC">HVAC</button>
+        <button type="button" data-query="plumbing">plumbing</button>
+        <button type="button" data-query="electrical">electrical</button>
+        <button type="button" data-query="roof">roof</button>
+      </div>
+      <p style="margin-top:22px"><a href="browse.html" style="font-weight:900">Browse all 696 guides →</a> &nbsp; <a href="glossary.html" style="font-weight:900">Open the glossary →</a></p>
+    </div>
+  </section>
 </main>
 
 <footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-brand">
-      <div class="logo">
-        <div class="logo-icon">&#128205;</div>
-        <div>
-          <h3>Knox Demand</h3>
-          <span>Homeowner Guides &amp; Maintenance</span>
-        </div>
-      </div>
+  <div class="footer-grid">
+    <div class="footer-brand-content">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">🏠</span>
+        <span class="brand-text">
+          <strong>Knox Demand</strong>
+          <span>Homeowner guides</span>
+        </span>
+      </a>
+      <p>Practical home repair and maintenance guides for Knoxville homeowners. Free to read, written for real houses and real budgets.</p>
     </div>
-    <div class="footer-links">
-      <h4>Categories</h4>
+    <div class="footer-col">
+      <h4>Guides</h4>
       <ul>
-        <li><a href="/page01-afford.html">Buying &amp; Selling</a></li>
-        <li><a href="/page03-leaky-faucet.html">Home Repair</a></li>
-        <li><a href="/page04-hvac-filter.html">Climate &amp; Energy</a></li>
-        <li><a href="/page05-unclog-sink.html">Kitchen &amp; Bath</a></li>
-        <li><a href="/page15-checklist.html">Maintenance</a></li>
+        <li><a href="browse.html">Browse all guides</a></li>
+        <li><a href="search.html">Search guides</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="page01-afford.html">Buying &amp; selling</a></li>
+        <li><a href="page09-hvac-system.html">HVAC &amp; climate</a></li>
       </ul>
     </div>
-    <div class="footer-links">
-      <h4>Quick Links</h4>
+    <div class="footer-col">
+      <h4>Knox Demand</h4>
       <ul>
-        <li><a href="/search.html">Search Guides</a></li>
-        <li><a /contact.html>Contact Us</a></li>
-        <li><a /about.html>About Us</a></li>
-        <li><a /privacy.html>Privacy Policy</a></li>
-        <li><a /terms.html>Terms of Service</a></li>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of service</a></li>
+        <li><a href="business.html">For Business</a></li>
       </ul>
     </div>
-    <div class="footer-newsletter">
-      <h4>Stay Updated</h4>
-      <p>Get home repair tips and guides in your inbox.</p>
-      <form class="newsletter-form" onsubmit="alert('Thanks for subscribing!'); return false;">
-        <input type="email" placeholder="Your email" />
+    <div class="footer-col footer-newsletter">
+      <h4>Stay updated</h4>
+      <p>Get a short note when a new guide is posted.</p>
+      <form class="newsletter-form" onsubmit="alert('Thanks — this demo form does not collect emails yet.'); return false;">
+        <input type="email" placeholder="Your email" aria-label="Your email" />
         <button type="submit">Subscribe</button>
       </form>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>&copy; 2026 Knox Demand. All rights reserved.</p>
+    <span>© 2026 Knox Demand. All rights reserved.</span>
+    <span>Made in Knoxville, TN · <a href="business.html" style="color:#9fb0bd">For Business</a></span>
   </div>
 </footer>
 
 <script>
-function highlight(text, q) {
-  if (!q) return text || "";
-  const escapeRegex = (str) => str.replace(/[.*+?^${}()|[\\]\\\\]/g, "\\\\$&");
-  const escaped = escapeRegex(q);
-  const re = new RegExp("(" + escaped + ")", "gi");
-  const parts = text.split(new RegExp("(" + escaped + ")", "gi"));
-  return parts.map(p => p.toLowerCase() === q.toLowerCase() ? "<strong>" + p + "</strong>" : p).join("");
-}
+(function(){
+  var input = document.getElementById('q');
+  var form = document.getElementById('search-form');
+  var resultsEl = document.getElementById('results');
+  var summaryEl = document.getElementById('results-summary');
+  var emptyEl = document.getElementById('empty-state');
+  var suggestionsEl = document.getElementById('suggestions');
+  var INDEX = null;
+  var lastQuery = '';
+  var lastResults = [];
+  var PAGE_LIMIT = 100;
 
-function runSearch(q) {
-  const results = document.getElementById("results");
-  const count = document.getElementById("count");
-
-  if (!q) {
-    results.innerHTML = '<div class="empty">Type a keyword above to search the Knox Demand.</div>';
-    count.textContent = "";
-    return;
+  function escapeHtml(value) {
+    return String(value == null ? '' : value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
   }
 
-  if (!window.__searchIndex) {
-    results.innerHTML = '<div class="empty">Loading search index...</div>';
-    count.textContent = "";
-    fetch("search-index.json")
-      .then(res => res.json())
-      .then(data => {
-        window.__searchIndex = data;
-        runSearch(q);
-      })
-      .catch(err => {
-        results.innerHTML = '<div class="empty">Search index unavailable. Please try again later.</div>';
-      });
-    return;
+  function escapeRegex(value) {
+    return value.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   }
 
-  const matches = window.__searchIndex.pages
-    .map(p => {
-      const score = (p.keywords || []).filter(k => k.includes(q)).length;
-      const bodyScore = (p.body_keywords || []).filter(k => k.includes(q)).length;
-      const titleScore = p.title.toLowerCase().includes(q) ? 5 : 0;
-      const descScore = p.description.toLowerCase().includes(q) ? 2 : 0;
-      return { ...p, score: (titleScore * 10) + (descScore * 5) + (score * 2) + bodyScore };
+  function getTokens(query) {
+    return (query.toLowerCase().match(/[a-z0-9][a-z0-9'’-]*/g) || [])
+      .map(function(token){ return token.replace(/^[^a-z0-9]+|[^a-z0-9]+$/g, ''); })
+      .filter(function(token){ return token.length > 0; });
+  }
+
+  function highlight(text, tokens) {
+    var safe = escapeHtml(text);
+    if (!tokens.length) return safe;
+    var unique = tokens.filter(function(token, index, arr){
+      return arr.indexOf(token) === index && token.length > 1;
+    }).sort(function(a, b){ return b.length - a.length; });
+    if (!unique.length) return safe;
+    var pattern = new RegExp('(' + unique.map(escapeRegex).join('|') + ')', 'gi');
+    return safe.replace(pattern, '<mark>$1</mark>');
+  }
+
+  function pageText(page) {
+    return [
+      page.title || '',
+      page.description || '',
+      page.keywords || '',
+      (page.body_keywords || []).join(' ')
+    ].join(' ').toLowerCase();
+  }
+
+  function scorePage(page, tokens) {
+    var title = (page.title || '').toLowerCase();
+    var description = (page.description || '').toLowerCase();
+    var keywords = (page.keywords || '').toLowerCase();
+    var body = {};
+    (page.body_keywords || []).forEach(function(word){ body[word.toLowerCase()] = true; });
+
+    var haystack = title + ' ' + description + ' ' + keywords;
+    var score = 0;
+    var matched = 0;
+
+    for (var i = 0; i < tokens.length; i++) {
+      var token = tokens[i];
+      var inTitle = title.indexOf(token) !== -1;
+      var inDescription = description.indexOf(token) !== -1;
+      var inKeywords = keywords.indexOf(token) !== -1;
+      var inBody = !!body[token];
+
+      if (inTitle || inDescription || inKeywords || inBody) {
+        matched++;
+        if (inTitle) score += 120;
+        if (inDescription) score += 45;
+        if (inKeywords) score += 18;
+        if (inBody) score += 6;
+      }
+    }
+
+    if (matched === 0) return 0;
+
+    if (tokens.length > 1) {
+      var phrase = tokens.join(' ');
+      if (title.indexOf(phrase) !== -1) score += 260;
+      else if (description.indexOf(phrase) !== -1) score += 130;
+      else if (keywords.indexOf(phrase) !== -1) score += 80;
+    }
+
+    return score;
+  }
+
+  function resultCard(page, tokens) {
+    return '<article class="result-card">' +
+      '<h3 class="result-title"><a href="' + escapeHtml(page.slug) + '">' + highlight(page.title, tokens) + '</a></h3>' +
+      '<p class="result-desc">' + highlight(page.description || '', tokens) + '</p>' +
+      '<div class="result-meta">' +
+        '<span class="result-cat">' + escapeHtml(page.category || 'Guide') + '</span>' +
+        '<span class="result-url">' + escapeHtml(page.slug) + '</span>' +
+      '</div>' +
+    '</article>';
+  }
+
+  function runSearch(rawQuery) {
+    var query = (rawQuery || '').trim();
+    lastQuery = query;
+
+    if (!INDEX) return;
+
+    if (!query) {
+      lastResults = [];
+      resultsEl.innerHTML = '';
+      summaryEl.textContent = 'Search ' + INDEX.count + ' pages (696 guides plus site pages). Type a symptom, room, system, or term to begin.';
+      emptyEl.style.display = 'none';
+      return;
+    }
+
+    var tokens = getTokens(query);
+    if (!tokens.length) {
+      lastResults = [];
+      resultsEl.innerHTML = '';
+      summaryEl.textContent = 'Type a symptom or term to search the guides.';
+      emptyEl.style.display = 'none';
+      return;
+    }
+
+    var guideResults = [];
+    var siteResults = [];
+    INDEX.pages.forEach(function(page){
+      if (page.slug === 'search.html') return;
+      var score = scorePage(page, tokens);
+      if (score <= 0) return;
+      var item = { page: page, score: score };
+      if (page.type === 'guide') guideResults.push(item);
+      else siteResults.push(item);
+    });
+
+    function compareItems(a, b){
+      if (b.score !== a.score) return b.score - a.score;
+      return a.page.title.length - b.page.title.length;
+    }
+    guideResults.sort(compareItems);
+    siteResults.sort(compareItems);
+
+    lastResults = guideResults.concat(siteResults).slice(0, PAGE_LIMIT).map(function(item){
+      return item.page;
+    });
+
+    resultsEl.innerHTML = lastResults.map(function(page){
+      return resultCard(page, tokens);
+    }).join('');
+
+    var matches = INDEX.pages.filter(function(page){
+      if (page.slug === 'search.html') return false;
+      return scorePage(page, tokens) > 0;
+    }).length;
+
+    if (lastResults.length) {
+      summaryEl.textContent = 'Showing ' + lastResults.length + ' of ' + matches + ' matching page' + (matches === 1 ? '' : 's') + ' for “' + query + '”.';
+      emptyEl.style.display = 'none';
+    } else {
+      summaryEl.textContent = 'No guides matched “' + query + '”.';
+      emptyEl.style.display = '';
+      if (suggestionsEl) {
+        suggestionsEl.innerHTML = '';
+        ['leak', 'repair', 'HVAC', 'plumbing', 'electrical', 'roof'].forEach(function(term){
+          var button = document.createElement('button');
+          button.type = 'button';
+          button.textContent = term;
+          button.setAttribute('data-query', term);
+          suggestionsEl.appendChild(button);
+        });
+      }
+    }
+
+    try {
+      history.replaceState(null, '', '?q=' + encodeURIComponent(query));
+    } catch (error) { /* ignore */ }
+  }
+
+  function debounce(fn, wait) {
+    var timer;
+    return function(){
+      var args = arguments;
+      var context = this;
+      clearTimeout(timer);
+      timer = setTimeout(function(){ fn.apply(context, args); }, wait);
+    };
+  }
+
+  form.addEventListener('submit', function(event){
+    event.preventDefault();
+    runSearch(input.value);
+  });
+
+  input.addEventListener('input', debounce(function(){
+    if (input.value.trim().length >= 2) runSearch(input.value);
+  }, 180));
+
+  document.addEventListener('keydown', function(event){
+    if (event.key === '/' && document.activeElement !== input && !event.ctrlKey && !event.metaKey && !event.altKey) {
+      event.preventDefault();
+      input.focus();
+      input.select();
+    }
+  });
+
+  document.addEventListener('click', function(event){
+    var target = event.target;
+    if (!(target instanceof Element)) return;
+    var chip = target.closest('[data-query]');
+    if (!chip) return;
+    var query = chip.getAttribute('data-query');
+    input.value = query;
+    runSearch(query);
+  });
+
+  fetch('search-index.json')
+    .then(function(response){
+      if (!response.ok) throw new Error('Search index unavailable');
+      return response.json();
     })
-    .filter(x => x.score > 0)
-    .sort((a, b) => b.score - a.score)
-    .slice(0, 12);
-
-  const html = matches.map(r => {
-    const title = highlight(r.title, q);
-    const desc = highlight(r.description, q);
-    return '<div class="result-item"><a href="' + r.slug + '">' + title + '</a><div class="desc">' + desc + '</div><div class="url">' + r.slug + '</div></div>';
-  }).join("");
-  results.innerHTML = html;
-  count.textContent = "Found " + matches.length + " page" + (matches.length !== 1 ? "s" : "") + ' for "' + q + '"';
-}
-
-function search() {
-  const q = document.getElementById('q').value.trim().toLowerCase();
-  runSearch(q);
-}
-
-window.addEventListener('DOMContentLoaded', function() {
-  const q = document.getElementById('q').value.trim();
-  if (q) {
-    runSearch(q);
-  }
-});
+    .then(function(data){
+      INDEX = data;
+      var params = new URLSearchParams(window.location.search);
+      var query = (params.get('q') || '').trim();
+      if (query) {
+        input.value = query;
+        runSearch(query);
+      } else {
+        summaryEl.textContent = 'Search ' + INDEX.count + ' pages (696 guides plus site pages). Type a symptom, room, system, or term to begin.';
+      }
+    })
+    .catch(function(){
+      summaryEl.textContent = 'The search index could not be loaded. Try browsing the full library instead.';
+      emptyEl.style.display = '';
+      emptyEl.querySelector('h3').textContent = 'Search is unavailable right now.';
+      emptyEl.querySelector('p').textContent = 'Please try again in a moment, or browse all guides. If this keeps happening, contact us and we will fix it.';
+    });
+})();
 </script>
 </body>
 </html>

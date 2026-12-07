@@ -7,8 +7,9 @@
    "title": "About Knox Demand | Homeowner Guides &amp; Maintenance",
    "slug": "about.html",
    "description": "Meet the neighbors behind Knox Demand. We fix our own old houses so you do not have to learn the hard way. 696 free guides for Knoxville homeowners.",
-   "category": "Home Repair",
-   "keywords": "knox demand homeowner guides maintenance meet neighbors behind fix old houses learn hard way 696 free knoxville homeowners fixed learned short specific honest limits also work local businesses question home repair",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "knox demand homeowner guides maintenance meet neighbors behind fix old houses learn hard way 696 free knoxville homeowners fixed learned short specific honest limits also work local businesses question home site page",
    "body_keywords": [
     "guides",
     "business",
@@ -46,9 +47,10 @@
    "id": 1,
    "title": "Browse All Guides | Knox Demand",
    "slug": "browse.html",
-   "description": "Browse every Knox Demand guide for Knoxville homeowners — 704 home repair guides covering plumbing, HVAC, electrical, roofing, safety, and more.",
-   "category": "HVAC & Climate",
-   "keywords": "browse guides knox demand every guide knoxville homeowners 704 home repair covering plumbing hvac electrical roofing safety rest site climate",
+   "description": "Browse every Knox Demand guide for Knoxville homeowners — 696 home repair guides covering plumbing, HVAC, electrical, roofing, safety, and more.",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "browse guides knox demand every guide knoxville homeowners 696 home repair covering plumbing hvac electrical roofing safety rest site page",
    "body_keywords": [
     "guide",
     "complete",
@@ -84,51 +86,43 @@
   },
   {
    "id": 2,
-   "title": "Knox Demand | Demand Generation for Knoxville Businesses",
+   "title": "Knox Demand | Customer &amp; Demand Generation Agency in Knoxville, TN",
    "slug": "business.html",
    "description": "Knox Demand helps Knoxville businesses get found, get answered, get booked, and come back with SEO, 24/7 reception, CRM, reviews, referrals, and hiring systems.",
-   "category": "For Business",
-   "keywords": "business demand generation knox demand seo local business leads reception chatbot crm reviews referrals hiring knoxville tennessee strategy call package",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "knox demand customer generation agency knoxville tn helps businesses get found answered booked come back seo 24 reception crm reviews referrals hiring systems knoxville's partner turning searches customers two sides business one system five jobs three steps built whole metro pick time 30 minutes pressure real straight answers site page",
    "body_keywords": [
-    "generation",
-    "free",
-    "review",
-    "call",
-    "seo",
-    "systems",
-    "guides",
-    "customers",
-    "system",
-    "live",
-    "booked",
-    "receptionist",
-    "crm",
-    "strategy",
-    "week",
-    "homeowner",
-    "area",
-    "book",
-    "leads",
-    "built",
+    "getting",
+    "get",
+    "work",
+    "demand",
     "build",
-    "hiring",
-    "content",
-    "google",
-    "referral",
-    "service",
-    "reviews",
-    "follow-up",
-    "people",
-    "come",
-    "customer",
-    "home",
-    "repair",
     "found",
-    "referrals",
+    "jobs",
+    "booked",
+    "customers",
+    "back",
+    "free",
+    "call",
     "nathan",
     "saunders",
-    "chatbot",
-    "lead"
+    "business",
+    "one",
+    "side",
+    "generation",
+    "businesses",
+    "systems",
+    "leads",
+    "answered",
+    "keep",
+    "coming",
+    "includes",
+    "seo",
+    "receptionist",
+    "live",
+    "chat",
+    "crm"
    ]
   },
   {
@@ -136,8 +130,9 @@
    "title": "Contact | Knox Demand",
    "slug": "contact.html",
    "description": "Contact Knox Demand with questions, corrections, or repair estimates for Knoxville homeowners. Also see the business page for demand generation work.",
-   "category": "Home Repair",
-   "keywords": "contact knox demand questions corrections repair estimates knoxville homeowners also see business page generation work send note need marketing home",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "contact knox demand questions corrections repair estimates knoxville homeowners also see business page generation work send note need marketing site",
    "body_keywords": [
     "contact",
     "guides",
@@ -176,8 +171,9 @@
    "title": "Glossary | Knox Demand",
    "slug": "glossary.html",
    "description": "A plain-English glossary of home repair terms for Knoxville homeowners. Look up caulk, P-trap, GFCI, MERV, frost-free, and more, with links to the related guides.",
-   "category": "Electrical",
-   "keywords": "glossary knox demand plain-english home repair terms knoxville homeowners look caulk p-trap gfci merv frost-free links related guides still stuck wording electrical",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "glossary knox demand plain-english home repair terms knoxville homeowners look caulk p-trap gfci merv frost-free links related guides still stuck wording site page",
    "body_keywords": [
     "guide",
     "read",
@@ -216,8 +212,9 @@
    "title": "Knox Demand | Home Repair Guides for Knoxville Homes",
    "slug": "index.html",
    "description": "Practical home repair guides for Knoxville homeowners. 696 guides covering plumbing, HVAC, electrical, roofing, and more — with steps, costs, and DIY vs. pro advice.",
-   "category": "HVAC & Climate",
-   "keywords": "knox demand home repair guides knoxville homes practical homeowners 696 covering plumbing hvac electrical roofing steps costs diy vs pro advice every question answered find part house acting free real work business questions ask full old houses know problems running neighbors fixed quick answers start climate",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "knox demand home repair guides knoxville homes practical homeowners 696 covering plumbing hvac electrical roofing steps costs diy vs pro advice every question answered find part house acting free real work business questions ask full old houses know problems running neighbors fixed quick answers start site page",
    "body_keywords": [
     "guides",
     "knoxville",
@@ -245,10 +242,10 @@
     "homeowners",
     "costs",
     "can",
-    "696",
     "plumbing",
     "electrical",
-    "faucets"
+    "faucets",
+    "updated"
    ]
   },
   {
@@ -257,6 +254,7 @@
    "slug": "page01-afford.html",
    "description": "The biggest mistake we see is buyers falling for the biggest house the bank says they can get. Banks will happily lend you more than you should carry, and",
    "category": "Buying & Selling",
+   "type": "guide",
    "keywords": "much house can afford complete guide knox demand biggest mistake see buyers falling bank says get banks will happily lend carry related guides trusted resources buying selling",
    "body_keywords": [
     "monthly",
@@ -297,6 +295,7 @@
    "slug": "page02-preapproval.html",
    "description": "A pre-approval is a lender's written estimate of how much it may lend you, based on a review of your income, assets, debts, and credit. It is not a promise",
    "category": "Buying & Selling",
+   "type": "guide",
    "keywords": "get mortgage pre-approval knoxville knox demand lender first know letter getting will need step costs long takes mistakes can sink frequently asked questions keep reading buying selling",
    "body_keywords": [
     "pre-approval",
@@ -337,6 +336,7 @@
    "slug": "page03-leaky-faucet.html",
    "description": "Find the leak first: spout, base, or under the sink. Then match the faucet type and replace the cartridge/washer/O-ring — or replace the faucet if the body",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "fix leaky faucet complete guide knox demand find leak first spout base sink match type replace cartridge washer o-ring body start leaks identify will need step costs instead matching right part preventing future plumbing",
    "body_keywords": [
     "faucet",
@@ -377,6 +377,7 @@
    "slug": "page04-hvac-filter.html",
    "description": "If you buy nothing else from this site, buy this: changing your HVAC air filter is the single cheapest thing you can do to keep your system running without",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "change hvac air filter home repair guide buy nothing else site changing single cheapest thing can keep system running without related guides trusted resources climate",
    "body_keywords": [
     "filter",
@@ -417,6 +418,7 @@
    "slug": "page05-unclog-sink.html",
    "description": "Most sink clogs are grease, hair, or soap scum close to the drain. Start with the stopper and a plunger, then clean the trap, and use a drain snake only as",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "unclog sink complete guide knox demand clogs grease hair soap scum close drain start stopper plunger clean trap use snake first kind clog common causes will need step costs mistakes make worse frequently asked questions keep reading plumbing",
    "body_keywords": [
     "drain",
@@ -457,6 +459,7 @@
    "slug": "page06-electrical.html",
    "description": "Most dead outlets are a tripped breaker, a GFCI that lost power, or a loose connection. Start with the panel and the breaker that controls the area — do not",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "fix dead outlet tripping breaker knox demand outlets tripped gfci lost power loose connection start panel controls area first see far problem spreads safety skip will need step costs call licensed electrician frequently asked questions keep reading electrical",
    "body_keywords": [
     "breaker",
@@ -497,6 +500,7 @@
    "slug": "page07-toilet.html",
    "description": "Fix the most common toilet problems in half an hour: running water, a weak flush, a slow drain, and a supply leak, with the parts you need and when to stop.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "fix toilet 30 minutes quick diy triage common problems half hour running water weak flush slow drain supply leak parts need stop guide covers first identify symptom start flapper check path just base tools test repair costs enough plumbing",
    "body_keywords": [
     "valve",
@@ -537,6 +541,7 @@
    "slug": "page08-electrical.html",
    "description": "A breaker trips to stop too much current, a short, or a ground fault. Reset it fully to OFF, then back to ON, and test the circuit. If it trips again right",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "fix tripped circuit breaker knox demand trips stop much current short ground fault reset fully back test right first know looking breakers trip step costs call electrician frequently asked questions keep reading related guides electrical",
    "body_keywords": [
     "breaker",
@@ -577,6 +582,7 @@
    "slug": "page09-hvac-system.html",
    "description": "Your HVAC system is the heart of your house. It keeps you alive in the sense that it keeps you at a livable temperature. But most homeowners have only a",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "hvac system works complete guide knox demand heart house keeps alive sense livable temperature homeowners related guides trusted resources climate",
    "body_keywords": [
     "system",
@@ -617,6 +623,7 @@
    "slug": "page10-roof-gut.html",
    "description": "Most leaks trace back to a failed seal, a clogged gutter that overflows, or damaged flashing. You can do a lot of the diagnosis from the ground and the",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "repair roof leak clean knox demand leaks trace back failed seal clogged gutter overflows damaged flashing can lot diagnosis ground gutters find fix first minor repairs costs call roofer frequently asked questions keep reading related guides plumbing",
    "body_keywords": [
     "roof",
@@ -657,6 +664,7 @@
    "slug": "page100_home-repair-home-repairs.html",
    "description": "Most failed repairs fail at the planning stage, not the screwdriver stage. If you can name the problem, the finished result, the budget, and the shutoff,",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "home repair plan job can finish knox demand failed repairs fail planning stage screwdriver name problem finished result budget shutoff five questions order operations tools worth mistakes stop call pro start one frequently asked keep reading",
    "body_keywords": [
     "home",
@@ -697,6 +705,7 @@
    "slug": "page100_stairs-stairs-repairs.html",
    "description": "Fix a stair problem by finding the source: loose tread screws, a sagging stringer, a wobbly handrail, or a worn tread. Tools and costs for each repair.",
    "category": "Interior & Structure",
+   "type": "guide",
    "keywords": "fix stairs loose treads rails wobbly spindles stair problem finding source tread screws sagging stringer handrail worn tools costs repair fail find actually tighten rehang squeaky split replace nosing balusters stop call carpenter frequently asked questions interior structure",
    "body_keywords": [
     "tread",
@@ -737,6 +746,7 @@
    "slug": "page102_siding-siding-repair.html",
    "description": "Most siding problems are loose panels, cracked vinyl, caulk failure, or rot behind the panel. Repair the local area first; widespread rot or a full re-side",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "repair siding complete guide knox demand problems loose panels cracked vinyl caulk failure rot behind panel local area first widespread full re-side start problem will need step costs call pro frequently asked questions keep reading trusted resources electrical",
    "body_keywords": [
     "repair",
@@ -777,6 +787,7 @@
    "slug": "page104_dry-cleaning-dry-cleaning.html",
    "description": "Dry cleaning handles fabrics that water can shrink or damage. Learn how the process works, what to tell the cleaner, and what to check when you collect them.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "dry cleaning prepare garments choose cleaner handles fabrics water can shrink damage learn process works tell check collect clothes get better results know right call happens shop item drop questions leave fix cost home alternative frequently asked repair",
    "body_keywords": [
     "can",
@@ -817,6 +828,7 @@
    "slug": "page104_plumbing-repair-plumbing-repair-near-me.html",
    "description": "Compare local plumbing repair options, read a quote, ask the right questions, and know when a leak or clog needs a licensed plumber instead of a weekend fix.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "local plumbing repair hire plumber plan job compare options read quote ask right questions know leak clog needs licensed instead weekend fix decide actually choose kind help get quotes prepare visit involves costs stop call professional frequently asked",
    "body_keywords": [
     "repair",
@@ -856,39 +868,40 @@
    "title": "Plumbing Repair Tips: 10 Common Homeowner Mistakes",
    "slug": "page106_plumbing-repair-plumbing-repair-tips.html",
    "description": "Ten plumbing repair mistakes that turn small fixes into bigger bills, with the checks that prevent each one and what a missed leak or wrong part can cost later.",
-   "category": "Plumbing",
-   "keywords": "plumbing repair tips 10 things homeowners get knox demand blowups come small decisions ignoring drip forcing valve buying wrong part skipping diagnosis ten leak shutoff without matching diagnostic using sealant over-tightening fittings water pressure waiting second",
+   "category": "HVAC & Climate",
+   "type": "guide",
+   "keywords": "plumbing repair tips 10 common homeowner mistakes ten turn small fixes bigger bills checks prevent one missed leak wrong part can cost later homeowners make ignoring forcing shutoff valve buying without matching skipping diagnostic using sealant over-tightening fittings water pressure waiting second hvac climate",
    "body_keywords": [
-    "repair",
-    "plumbing",
-    "home",
     "part",
-    "guides",
-    "tips",
-    "homeowners",
-    "wrong",
-    "small",
-    "ignoring",
-    "fix",
-    "knox",
-    "demand",
-    "browse",
-    "cost",
-    "drip",
-    "valve",
-    "buying",
-    "diagnosis",
+    "repair",
     "leak",
-    "can",
-    "old",
-    "use",
-    "parts",
     "water",
+    "plumbing",
+    "valve",
+    "check",
+    "one",
+    "cabinet",
     "pressure",
-    "things",
-    "get",
-    "real",
-    "knoxville"
+    "wall",
+    "fix",
+    "floor",
+    "supply",
+    "stop",
+    "home",
+    "shutoff",
+    "small",
+    "dry",
+    "open",
+    "cartridge",
+    "fitting",
+    "shut",
+    "next",
+    "drip",
+    "every",
+    "drain",
+    "towel",
+    "will",
+    "call"
    ]
   },
   {
@@ -897,6 +910,7 @@
    "slug": "page108_siding-siding-repairs.html",
    "description": "Repair vinyl, wood, or fiber cement siding panel by panel. Find rot behind the wall, replace a damaged section, seal the seams, and know when to call a pro.",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "repair siding panels rot failed seams vinyl wood fiber cement panel find behind wall replace damaged section seal know call pro moisture gets start type symptom get cover rotted sheathing corners penetrations match finish next stop contractor frequently asked questions electrical",
    "body_keywords": [
     "panel",
@@ -937,6 +951,7 @@
    "slug": "page109_repair-service-repair-service-providers.html",
    "description": "A practical guide to hiring a repair service: define the job, ask for a written quote, check insurance and licenses, and avoid scope creep on the invoice.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair service hire someone home practical guide hiring define job ask written quote check insurance licenses avoid scope creep invoice quotes red flags covers call questions phone include comparing without playing schedule payment change orders work costs stop",
    "body_keywords": [
     "work",
@@ -977,6 +992,7 @@
    "slug": "page11-lawn.html",
    "description": "Most lawn problems come down to water, mowing height, soil compaction, or feeding. Match the fix to the symptom, change one thing at a time, and give it a",
    "category": "Lawn & Garden",
+   "type": "guide",
    "keywords": "fix common lawn problems step-by-step knox demand come water mowing height soil compaction feeding match symptom change one thing time give start naming basics first step costs call care pro frequently asked questions keep reading trusted resources garden",
    "body_keywords": [
     "lawn",
@@ -1017,6 +1033,7 @@
    "slug": "page110_plumbing-repair-plumbing-repair-checklist.html",
    "description": "A plumbing repair checklist to run before any job: main and fixture shutoffs, supply lines, drains, water heater, toilets, vents, and what to fix or call.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "plumbing repair checklist 12 things inspect first run job main fixture shutoffs supply lines drains water heater toilets vents fix call start find fixtures waste appliances stop someone frequently asked questions hvac climate",
    "body_keywords": [
     "water",
@@ -1057,6 +1074,7 @@
    "slug": "page111_repair-service-repair-service-near-me.html",
    "description": "Compare local repair service options, check licensing and insurance, read a quote, and know what a fair diagnostic and warranty look like before you approve it.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "local repair service choose pro near compare options check licensing insurance read quote know fair diagnostic warranty look like approve kind help buying credentials history get quotes visit include costs hire licensed instead frequently asked questions keep reading home",
    "body_keywords": [
     "repair",
@@ -1097,6 +1115,7 @@
    "slug": "page113_maintenance-maintenance.html",
    "description": "A seasonal home maintenance plan for Knoxville houses: what to check each month, each season, and each year, plus when a small job needs a licensed pro.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "home maintenance room-by-room plan knoxville homes seasonal houses check month season year plus small job needs licensed pro covers start monthly walk-through spring roof gutters cooling summer moisture exterior checks fall heat weatherization winter freeze protection indoor costs repair",
    "body_keywords": [
     "check",
@@ -1137,6 +1156,7 @@
    "slug": "page114_railing-railing-repair.html",
    "description": "A practical railing repair guide: find the loose connection, fix brackets, replace a rotted post, and check guarding and baluster spacing before you use it.",
    "category": "Interior & Structure",
+   "type": "guide",
    "keywords": "railing repair fix loose posts brackets boards practical guide find connection replace rotted post check guarding baluster spacing use wobbly start push test screwdriver tighten connections still sound damaged board top rail handle metal glass composite railings differently guard just keep way frequently asked questions interior structure",
    "body_keywords": [
     "post",
@@ -1177,6 +1197,7 @@
    "slug": "page114_services-service.html",
    "description": "Handyman, plumber, electrician, or HVAC tech: match the trade to the job, check license and insurance, compare quotes, and avoid payment or warranty surprises.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "type home service pro need practical guide handyman plumber electrician hvac tech match trade job check license insurance compare quotes avoid payment warranty surprises services one problem specialist ask hiring work costs red flags quote frequently asked questions keep reading climate",
    "body_keywords": [
     "work",
@@ -1217,6 +1238,7 @@
    "slug": "page114_upholstery-upholstery-repair.html",
    "description": "A guide to upholstery repair: find whether the frame, foam, or fabric is the problem, sew a torn seam, fix a sagging seat, and decide when to reupholster.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "upholstery repair fix seams cushions worn fabric guide find whether frame foam problem sew torn seam sagging seat decide reupholster replace chair start opening piece clean loose cover patch cushion frequently asked questions keep reading home",
    "body_keywords": [
     "fabric",
@@ -1257,6 +1279,7 @@
    "slug": "page116_handyman-services-handyman-near-me.html",
    "description": "A handyman handles small repairs that do not need a licensed trade. Scope the work, compare written quotes, confirm insurance, and know which jobs need a pro.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "handyman services near ask hire handles small repairs need licensed trade scope work compare written quotes confirm insurance know jobs pro skip job call questions pricing payment instead costs stop frequently asked home repair",
    "body_keywords": [
     "work",
@@ -1297,6 +1320,7 @@
    "slug": "page116_plumbing-repair-plumbing-repair-cost.html",
    "description": "Plumbing repair ranges from about $150 for a fixture part to $2,000+ for a repipe. Diagnostics often run $75–150 and get credited toward the work. Hidden",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "much plumbing repair cost 2026 knox demand ranges 150 fixture part 000 repipe diagnostics often run 75 get credited toward work hidden typical costs moves price avoid overpaying cheap fix frequently asked questions keep reading",
    "body_keywords": [
     "repair",
@@ -1337,6 +1361,7 @@
    "slug": "page12-pests.html",
    "description": "Call a licensed pest control pro if you see termites, have a bedbug infestation, face wasps near high-traffic areas, or can't identify the problem. DIY",
    "category": "Pest Control",
+   "type": "guide",
    "keywords": "handle 12 common home pests repair guide call licensed pest control pro see termites bedbug infestation face wasps near high-traffic areas can glance ones professional related guides trusted resources",
    "body_keywords": [
     "home",
@@ -1377,6 +1402,7 @@
    "slug": "page122_deck-deck-repair.html",
    "description": "Most deck issues are loose fasteners, rotted boards/railings, or failed flashing. Repair local rot and hardware first; structural or footing problems need a",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "repair deck complete guide knox demand issues loose fasteners rotted boards railings failed flashing local rot hardware first structural footing problems need start problem will step costs call pro frequently asked questions keep reading trusted resources roofing weather",
    "body_keywords": [
     "deck",
@@ -1417,6 +1443,7 @@
    "slug": "page122_dry-cleaning-dry-cleanings-near-me.html",
    "description": "Dry cleaning is for fabrics that should not be washed with water. Learn what to send, how to choose a cleaner, and what to do if an item comes back damaged.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "dry cleaning near choose reliable cleaner fabrics washed water learn send item comes back damaged prepare clothes pickup pricing turnaround cleaned costs wash home instead frequently asked questions repair",
    "body_keywords": [
     "cleaner",
@@ -1457,6 +1484,7 @@
    "slug": "page124_hearing-hearing-repair.html",
    "description": "Most hearing aid issues are batteries, wax, feedback, or pairing. Try the safe fixes first; internal repairs and fitting changes need a hearing More detail insi",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair hearing aid complete guide knox demand issues batteries wax feedback pairing try safe fixes first internal repairs fitting changes need detail insi start problem checks common costs see professional frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "hearing",
@@ -1497,6 +1525,7 @@
    "slug": "page126_deck-deck-repair-tips.html",
    "description": "Ten deck repair mistakes that turn small fixes into big bills, with the checks that prevent each one, what later damage costs, and when to stop and call a pro.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "deck repair tips 10 mistakes cost fix ten turn small fixes big bills checks prevent one later damage costs stop call pro homeowners make ignoring soft wood skipping fastener check overtightening screws flashing leaving wobbly railing using wrong fasteners checking posts footings sealing early hvac climate",
    "body_keywords": [
     "deck",
@@ -1537,6 +1566,7 @@
    "slug": "page128_deck-deck-repairs.html",
    "description": "Fix a wobbly rail, a split board, or a soft deck board. Check the ledger and joists first, then replace the damaged wood and fasten it back together securely.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "repair deck boards joists loose rails fix wobbly rail split board soft check ledger first replace damaged wood fasten back together securely rot reaches house inspect top cracked joist stairs railings stain seal maintain costs call contractor roofing weather",
    "body_keywords": [
     "deck",
@@ -1577,6 +1607,7 @@
    "slug": "page128_hearing-hearing-repair-tips.html",
    "description": "Ten common hearing aid mistakes and the simple checks that fix them: wax, batteries, moisture, fit, programs, pairing, and when to call a professional.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "hearing aid mistakes 10 fixes try first knox demand ten common simple checks fix wax batteries moisture fit programs pairing call professional things ignoring buildup using wrong battery skipping cleaning wearing wet conditions adjusting program sudden one-sided changes charging storing incorrectly resetting app drops home repair",
    "body_keywords": [
     "device",
@@ -1617,6 +1648,7 @@
    "slug": "page13-safety.html",
    "description": "Safety is not about having expensive gear. It is about knowing where the important things are and checking them occasionally. Most of the time you will not",
    "category": "Safety & Security",
+   "type": "guide",
    "keywords": "home safety checklist complete guide knox demand expensive gear knowing important things checking occasionally time will related guides trusted resources security",
    "body_keywords": [
     "put",
@@ -1657,6 +1689,7 @@
    "slug": "page130_deck-deck-repair-checklist.html",
    "description": "Walk your deck before repair: probe boards for rot, check posts, footings, railings, stairs, flashing, and fasteners, and know what needs a pro in Knoxville.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "deck checklist inspect start knox demand walk repair probe boards rot check posts footings railings stairs flashing fasteners know needs pro knoxville structure beams guards water ledger hardware will spend stop call frequently asked questions roofing weather",
    "body_keywords": [
     "deck",
@@ -1697,6 +1730,7 @@
    "slug": "page130_hearing-hearing-repairs.html",
    "description": "Most hearing aid problems are cleaning, wax, or fit issues. Learn what to check at home, how to stop feedback, and when a repair or replacement makes sense.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "hearing aid repair cleaning feedback replacement problems wax fit issues learn check home stop makes sense can hand back start things mimic actually helps whistling sound weak device cuts replace frequently asked questions keep reading",
    "body_keywords": [
     "device",
@@ -1737,6 +1771,7 @@
    "slug": "page132_hearing-hearing-repair-checklist.html",
    "description": "Check the device and ears before service: battery, wax, mic and receiver openings, moisture, fit and feedback, and pairing. Know what you can fix yourself.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "hearing aid checklist inspect starting knox demand check device ears service battery wax mic receiver openings moisture fit feedback pairing know can fix start batteries charging debris domes molds sound programs apps cleaning will spend stop call professional home repair",
    "body_keywords": [
     "device",
@@ -1777,6 +1812,7 @@
    "slug": "page133_handyman-handyman.html",
    "description": "A handyman handles small repairs, fixtures, and mounting work. See what the job covers, what needs a licensed trade, and what to ask before you book one.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "handyman hire handles small repairs fixtures mounting work see job covers needs licensed trade ask book one will take line sits scope call hourly flat mix comparing two three quotes red flags protecting happens home repair",
    "body_keywords": [
     "work",
@@ -1817,6 +1853,7 @@
    "slug": "page134_appliances-appliance-repair.html",
    "description": "Fix a washer that will not drain, a dryer that will not heat, or a fridge that warms up. Test the common parts, replace what fails, and know when to stop.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "repair common appliances washers dryers fix washer will drain dryer heat fridge warms test parts replace fails know stop appliance problems machine start symptom error code fill spin tumble belt refrigerators cooling defrost ice ovens ranges bake broil igniters dishwashers spray pay costs call technician plumbing",
    "body_keywords": [
     "drain",
@@ -1857,6 +1894,7 @@
    "slug": "page134_deck-deck-repair-guide.html",
    "description": "A deck repair guide for homeowners: how to scope the job, inspect boards, framing, flashing, railings and footings, choose materials, and plan DIY vs. pro work.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "deck repair guide inspect plan fix knox demand homeowners scope job boards framing flashing railings footings choose materials diy vs pro work start cosmetic local structural zone room read damage replace suit climate permits codes questions ask hire keep coming back frequently asked roofing weather",
    "body_keywords": [
     "deck",
@@ -1897,6 +1935,7 @@
    "slug": "page134_home-improvement-home-improvement.html",
    "description": "Plan a home improvement project before you spend. Define the problem, set a budget, check permits, sequence the work, and know when to hire out a pro.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "home improvement plan job buy anything project spend define problem set budget check permits sequence work know hire pro start real contingency hoa rules resale limits early measure twice nothing gets torn tools waste cleanup will forget common cost killers repair",
    "body_keywords": [
     "work",
@@ -1937,6 +1976,7 @@
    "slug": "page134_storage-storage-repair.html",
    "description": "Most storage problems are sagging shelves, loose hardware, or a unit not anchored to the wall. Fix the support and anchor it; replace badly damaged units.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair storage complete guide knox demand problems sagging shelves loose hardware unit anchored wall fix support anchor replace badly damaged units start problem will need step costs instead frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "home",
@@ -1977,6 +2017,7 @@
    "slug": "page136_deck-deck-repair-cost.html",
    "description": "Deck repair costs in 2026 for boards, railing, posts, footings, and rot repair, plus what drives the price in Knoxville and when repair is not worth it.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "deck repair costs 2026 boards posts railings railing footings rot plus drives price knoxville worth much cost actually includes typical moves replace quote include stop call pro frequently asked questions keep reading roofing weather",
    "body_keywords": [
     "deck",
@@ -2017,6 +2058,7 @@
    "slug": "page136_hearing-hearing-repair-guide.html",
    "description": "How hearing aid repair works: what fails, what gets replaced or cleaned, how a shop tests a repaired device before you accept it, and how to ship it safely.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "hearing aid repair guide symptom tested fix works fails gets replaced cleaned shop tests repaired device accept ship safely happens start naming part cleaning programming thing will usually check common component repairs test shipping handling mail warranty rma voids stops making sense home",
    "body_keywords": [
     "repair",
@@ -2057,6 +2099,7 @@
    "slug": "page138_deck-deck-repair-services.html",
    "description": "How to hire a deck repair contractor: define the scope, compare written estimates, ask about licenses, insurance, permits, payment, and warranty, and risks.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "deck repair services hire pro knox demand contractor define scope compare written estimates ask licenses insurance permits payment warranty risks start price work usually includes get plan starts read contract schedule closeout frequently asked questions keep reading roofing weather",
    "body_keywords": [
     "deck",
@@ -2097,6 +2140,7 @@
    "slug": "page138_hearing-hearing-repair-cost.html",
    "description": "Hearing aid repair costs in 2026: batteries, cleaning, minor repairs, parts, and when a new device is the better buy, plus what drives the typical price.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "hearing aid repair cost 2026 expect knox demand costs batteries cleaning minor repairs parts new device better buy plus drives typical price worth ask authorize work frequently asked questions keep reading home",
    "body_keywords": [
     "repair",
@@ -2133,10 +2177,11 @@
   },
   {
    "id": 156,
-   "title": "How to Paint a Room — Complete Guide | Knox Demand",
+   "title": "How to Paint a Room: Prep, Sheen, Coats, and the Real Cost",
    "slug": "page14-paint.html",
-   "description": "A good paint job is mostly prep: clean, patch, sand, prime, and cut in before you roll. Use the right sheen, two thin coats, and let each coat dry properly.",
+   "description": "Prep, patch, sand, prime, cut in, and roll without lap marks. Room paint estimates, sheen choices, two thin coats, dry times, and the mistakes that show later.",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "paint room complete guide knox demand good job mostly prep clean patch sand prime cut roll use right sheen two thin coats let coat dry properly plan will need step costs mistakes show later frequently asked questions keep reading exterior",
    "body_keywords": [
     "paint",
@@ -2177,6 +2222,7 @@
    "slug": "page140_contractors-contractors.html",
    "description": "A contractor handles work that needs permits and trades. Learn how licensing works, what a fair bid should include, and how to pay without getting burned.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "contractor licensing scope get fair bid handles work needs permits trades learn works include pay without getting burned hiring wrong handyman check license insurance first price read contract sign progresses change orders budgets move inspections sequence red flags home repair",
    "body_keywords": [
     "work",
@@ -2217,6 +2263,7 @@
    "slug": "page140_hearing-hearing-repair-services.html",
    "description": "Compare hearing aid repair options: in-person clinics, independent shops, mail-in service, and manufacturer returns, plus what each covers and what to ask.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "hearing aid repair services choosing shop mail-in compare options in-person clinics independent shops service manufacturer returns plus covers ask choose take know four routes visit include things go wrong otherwise versus person pricing structured warranty closeout records protect device away frequently asked questions home",
    "body_keywords": [
     "repair",
@@ -2257,6 +2304,7 @@
    "slug": "page140_storage-storage-repairs.html",
    "description": "Fix a sticking storage door, adjust tracks and rollers, stop damp and odors in a unit, keep pests out of stored belongings, with practical steps and costs.",
    "category": "Pest Control",
+   "type": "guide",
    "keywords": "storage unit repairs doors tracks moisture pests fix sticking door adjust rollers stop damp odors keep stored belongings practical steps costs home cover diagnose problem first hinges organizing stays usable cost call professional pest control",
    "body_keywords": [
     "door",
@@ -2297,6 +2345,7 @@
    "slug": "page142_pest_control-pest_control-repair.html",
    "description": "Pests enter for food, water, and shelter. Learn how to inspect a home, seal entry points, remove attractants, and use the right treatment inside your home.",
    "category": "Pest Control",
+   "type": "guide",
    "keywords": "pest control home inspect exclude treat safely pests enter food water shelter learn seal entry points remove attractants use right treatment inside keep inspection exclusion plan start finding point attracts gaps let method safe documented call professional frequently asked questions reading",
    "body_keywords": [
     "pest",
@@ -2337,6 +2386,7 @@
    "slug": "page144_footwear-footwear-repair.html",
    "description": "Most footwear repairs are soles, heels, seams, or straps. Simple stitching/strap fixes are DIY; sole replacement and structural repairs need a cobbler. Big,",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair shoes boots complete guide knox demand footwear repairs soles heels seams straps simple stitching strap fixes diy sole replacement structural need cobbler big start problem safe checks first common costs use frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "repair",
@@ -2377,6 +2427,7 @@
    "slug": "page146_appliances-appliance-repair-guide.html",
    "description": "Most appliance problems start with power, a supply, a clogged filter, or a worn part. Check the simple causes first, read the error code, and decide whether",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair common home appliances knox demand appliance problems start power supply clogged filter worn part check simple causes first read error code decide whether symptom universal checks washer dryer refrigerator oven replace costs call technician frequently asked questions hvac climate",
    "body_keywords": [
     "repair",
@@ -2417,6 +2468,7 @@
    "slug": "page148_contractors-contractor-cost.html",
    "description": "Typical contractor repair costs for home jobs, what drives the price, how estimates are built, and how to compare bids without choosing the cheapest number.",
    "category": "Pest Control",
+   "type": "guide",
    "keywords": "much contractor repair cost 2026 real ranges typical costs home jobs drives price estimates built compare bids without choosing cheapest number estimate put together move bid frequently asked questions keep reading pest control",
    "body_keywords": [
     "repair",
@@ -2457,6 +2509,7 @@
    "slug": "page148_footwear-footwear-repair-tips.html",
    "description": "Ten footwear repair mistakes: ignoring a separated sole, using the wrong adhesive, overtightening, skipping care, and waiting until the shoe is unsafe.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "footwear repair tips 10 mistakes avoid knox demand ten ignoring separated sole using wrong adhesive overtightening skipping care waiting shoe unsafe untreatable cleaning drying screws eyelets clips heel wear patching stitched welt soaking leather shoes cracks upper home",
    "body_keywords": [
     "repair",
@@ -2496,39 +2549,40 @@
    "title": "Home Maintenance Checklist: Monthly, Seasonal, Annual",
    "slug": "page15-checklist.html",
    "description": "A home maintenance checklist by season: monthly tasks, what changes with the weather, and the annual jobs that keep water and heat from becoming repairs.",
-   "category": "HVAC & Climate",
-   "keywords": "home maintenance checklist complete guide knox demand use seasonal monthly filters leaks heating cooling exterior tasks annual inspections adjust detai frequently asked questions keep reading trusted resources related guides hvac climate",
+   "category": "Home Repair",
+   "type": "guide",
+   "keywords": "home maintenance checklist monthly seasonal annual season tasks changes weather jobs keep water heat becoming repairs every month year find problem use list frequently asked questions reading repair",
    "body_keywords": [
     "home",
     "check",
+    "water",
+    "list",
+    "system",
+    "book",
+    "every",
+    "now",
+    "test",
     "maintenance",
-    "guides",
-    "seasonal",
-    "leaks",
-    "tasks",
-    "checklist",
-    "knoxville",
-    "filters",
-    "checks",
-    "guide",
-    "knox",
-    "demand",
-    "browse",
-    "use",
     "monthly",
+    "season",
+    "checklist",
     "annual",
-    "hvac",
-    "alarms",
-    "service",
-    "sewer",
-    "gas",
-    "structural",
-    "topics",
-    "homeowners",
+    "roof",
+    "replace",
+    "get",
+    "find",
+    "seasonal",
+    "month",
+    "walk-through",
+    "small",
+    "repair",
+    "house",
+    "look",
+    "cooling",
+    "clear",
     "heating",
-    "exterior",
-    "inspections",
-    "adjust"
+    "fix",
+    "keep"
    ]
   },
   {
@@ -2537,6 +2591,7 @@
    "slug": "page150_footwear-footwear-repairs.html",
    "description": "Shoes and boots fail at the soles, heels, seams, and upper. Learn which repairs you can do at home, when to use a cobbler, and what each repair costs.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "shoe boot repair soles seams heels home shoes boots fail upper learn repairs can use cobbler costs fix covers assess first clean dry work stitch seam sole heel need care extends life stop go",
    "body_keywords": [
     "shoe",
@@ -2577,38 +2632,39 @@
    "slug": "page152_footwear-footwear-repair-checklist.html",
    "description": "A shoe repair checklist to find the failure, see whether the sole is stitched or glued, clean and dry before gluing, and know when a cobbler is the better call.",
    "category": "Home Repair",
-   "keywords": "footwear repair checklist check first knox demand identify failure sole upper attached clean dry gluing know cobbler needed adhesive stitching stop use frequently asked questions keep reading home",
+   "type": "guide",
+   "keywords": "shoe repair checklist checks start find failure see whether sole stitched glued clean dry gluing know cobbler better call check buy anything attached material damage prepare bond line take test finish match fix frequently asked questions home",
    "body_keywords": [
-    "repair",
-    "footwear",
-    "home",
-    "checklist",
-    "check",
-    "guides",
-    "clean",
     "shoe",
-    "failure",
-    "sole",
-    "upper",
+    "repair",
     "adhesive",
-    "bond",
-    "use",
-    "first",
-    "knox",
-    "demand",
-    "browse",
-    "area",
-    "dry",
-    "heel",
+    "sole",
     "whether",
-    "stitching",
-    "homeowners",
-    "knoxville",
-    "attached",
-    "glue",
-    "cracked",
-    "stitched",
-    "welt"
+    "cobbler",
+    "upper",
+    "check",
+    "clean",
+    "seam",
+    "bond",
+    "area",
+    "stitch",
+    "can",
+    "home",
+    "failure",
+    "midsole",
+    "still",
+    "diy",
+    "see",
+    "dry",
+    "edge",
+    "heel",
+    "toe",
+    "welt",
+    "leather",
+    "knit",
+    "checklist",
+    "start",
+    "footwear"
    ]
   },
   {
@@ -2617,6 +2673,7 @@
    "slug": "page153_DIY-diy.html",
    "description": "Plan a DIY project before you buy tools. Choose work that matches your skill, shut off utilities safely, budget the job, and know when to call a professional.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "diy home projects plan job know stop project buy tools choose work matches skill shut utilities safely budget call professional single tool clear finish line match working near right order crosses whole frequently asked questions keep reading repair",
    "body_keywords": [
     "work",
@@ -2657,6 +2714,7 @@
    "slug": "page154_clothing-clothing-repair.html",
    "description": "Most clothing issues are seams, zippers, buttons, or hems. Simple stitches and button fixes are DIY; zipper replacement and tailored work need a shop. Big,",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair clothing complete guide knox demand issues seams zippers buttons hems simple stitches button fixes diy zipper replacement tailored work need shop big start problem safe checks first common costs use tailor frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "repair",
@@ -2697,6 +2755,7 @@
    "slug": "page156_footwear-footwear-repair-guide.html",
    "description": "A step-by-step footwear repair guide: choose the right method for glued, stitched, and cemented soles, then clean, glue, stitch, cure, and test the repair.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "footwear repair guide fix soles seams heels step-by-step choose right method glued stitched cemented clean glue stitch cure test project plan shoe built work whether actually worth repairing gather materials start strap seam sole heel replace tap full resole involves finish home",
    "body_keywords": [
     "sole",
@@ -2737,6 +2796,7 @@
    "slug": "page158_footwear-footwear-repair-cost.html",
    "description": "What footwear repair costs: typical ranges for heel tips, resoles, strap and seam stitches, lining, and waterproofing, plus DIY and mail-in trade-offs.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "footwear repair cost resoles heels stitches costs typical ranges heel tips strap seam lining waterproofing plus diy mail-in trade-offs expect pay drives price versus cobbler economics worth getting fair frequently asked questions keep reading roofing weather",
    "body_keywords": [
     "repair",
@@ -2777,6 +2837,7 @@
    "slug": "page160_clothing-clothing-repairs.html",
    "description": "Clothing repair covers a loose button, a split seam, a dropped hem, a stuck zipper, and a stain that needs the right first step. Learn what to fix at home.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "clothing repair sewing hems zippers stains covers loose button split seam dropped hem stuck zipper stain needs right first step learn fix home assess sew tear missing teeth treat iron anything replace",
    "body_keywords": [
     "repair",
@@ -2817,6 +2878,7 @@
    "slug": "page160_footwear-footwear-repair-services.html",
    "description": "Compare cobbler, mail-in, and DIY footwear repair: what each handles, what to ask, turnaround, and how to protect your shoes while they are in the shop.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "footwear repair services cobbler vs mail-in knox demand compare diy handles ask turnaround protect shoes shop choose job hand expect pricing frequently asked questions keep reading home",
    "body_keywords": [
     "repair",
@@ -2857,6 +2919,7 @@
    "slug": "page162_dryer-dryer-repair.html",
    "description": "Most dryer problems are lint blockage, a vent issue, power, or a failed thermal fuse/heating element. Clear airflow first; gas and sealed components need a",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair clothes dryer complete guide knox demand problems lint blockage vent issue power failed thermal fuse heating element clear airflow first gas sealed components need start symptom safe checks common repairs costs call technician frequently asked questions keep reading trusted resources hvac climate",
    "body_keywords": [
     "dryer",
@@ -2893,10 +2956,11 @@
   },
   {
    "id": 248,
-   "title": "How to Repair a Watch — Complete Guide | Knox Demand",
+   "title": "Watch Repair: Is It a Battery, Strap, or a Watchmaker Job?",
    "slug": "page164_watch-watch-repair.html",
-   "description": "Most watch issues are the battery, strap, crown, or settings. Quartz battery swaps are easy; mechanical service and module replacement need a watchmaker.",
+   "description": "Triage a stopped, slow, or scratched watch by symptom. Battery swaps, strap and spring bars, water damage, and when a movement needs a watchmaker, with costs.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair watch complete guide knox demand issues battery strap crown settings quartz swaps easy mechanical service module replacement need watchmaker start symptom safe checks first common repairs costs call frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "watch",
@@ -2937,6 +3001,7 @@
    "slug": "page168_dryer-dryer-repairs.html",
    "description": "Diagnose a dryer that will not heat, takes too long, or rumbles. Clean the vent, test the element and thermal fuse, and fix belt or roller problems safely.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair clothes dryer heat vent drum diagnose will takes long rumbles clean test element thermal fuse fix belt roller problems safely start safety symptom path anything else heating circuit turn deal noise vibration call technician frequently asked questions keep reading hvac climate",
    "body_keywords": [
     "dryer",
@@ -2977,6 +3042,7 @@
    "slug": "page17-bathroom-sink.html",
    "description": "A leaking bathroom sink is one of the most common and most fixable things in a house. The good news: most sink leaks are caused by a few specific problems,",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "fix bathroom sink leak step-by-step knox demand leaking one common fixable things house good news leaks caused specific problems related guides trusted resources plumbing",
    "body_keywords": [
     "sink",
@@ -3017,6 +3083,7 @@
    "slug": "page170_watch-watch-repairs.html",
    "description": "Repair a watch with a dead quartz battery, a wet case, a cracked crystal, or a broken strap. Match the fix to the movement and know when to service it.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair watch battery strap crystal dead quartz wet case cracked broken match fix movement know service without damaging identify open change deal water-damaged replace band shattered mechanical costs call professional frequently asked questions home",
    "body_keywords": [
     "watch",
@@ -3057,6 +3124,7 @@
    "slug": "page174_fabric-fabric-repair.html",
    "description": "Repair fabric at home: sew a tear, patch a hole, fix a stretched seam, and stop a rip from spreading. Tools, stitch choices, and when to take it to a pro.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair fabric tears holes stretched seams home sew tear patch hole fix seam stop rip spreading tools stitch choices take pro turns identify damage close split distorted reinforce wear point keep tearing professional frequently asked questions",
    "body_keywords": [
     "fabric",
@@ -3097,6 +3165,7 @@
    "slug": "page174_help-help-repair.html",
    "description": "Decide what help a home repair needs, what a helper versus a licensed pro should do, and what to clarify on scope, price, and timing before anyone starts.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "getting help home repairs helper handyman pro decide repair needs versus licensed clarify scope price timing anyone starts whether job compare levels different costs check someone hire frequently asked questions keep reading",
    "body_keywords": [
     "handyman",
@@ -3137,6 +3206,7 @@
    "slug": "page18-winterize.html",
    "description": "Winterize before the first freeze: shut off and drain outdoor lines, protect faucets, seal ducts and vents, and know what to do if a pipe bursts in your home.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "winterize home pipes faucets outdoor systems first freeze shut drain lines protect seal ducts vents know pipe bursts prepare freezing weather water shuts hose bibs crawlspaces exterior walls hvac freezes cost timing frequently asked questions keep reading climate",
    "body_keywords": [
     "pipe",
@@ -3177,6 +3247,7 @@
    "slug": "page182_washing-machine-washing-machine-repair.html",
    "description": "Repair a washer by symptom and part, see what each brand needs, and compare service, independent shops, and parts options before you pay for a diagnosis.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "washing machine repair parts brands call washer symptom part see brand needs compare service independent shops options pay diagnosis start fail often businesses deal washers costs questions ask approve work frequently asked keep reading home",
    "body_keywords": [
     "repair",
@@ -3217,6 +3288,7 @@
    "slug": "page184_optical-optical-repair.html",
    "description": "Most eyewear issues are loose hinges/frames, worn nose pads, or a cracked lens. Adjustments and nose pads are often DIY; lens replacement needs an optician.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair eyeglasses complete guide knox demand eyewear issues loose hinges frames worn nose pads cracked lens adjustments often diy replacement needs optician start problem safe checks first common fixes costs see frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "home",
@@ -3257,6 +3329,7 @@
    "slug": "page188_refrigerator-refrigerator-repairs.html",
    "description": "A fridge that warms up, ices over, or stops making ice. Test the fan, sensors, and defrost parts, clean the coils, and learn which repairs need a technician.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "fix refrigerator cooling defrost ice fridge warms ices stops making test fan sensors parts clean coils learn repairs need technician start safety symptom check airflow first icing problems control water inlet valve costs call frequently asked questions keep reading home repair",
    "body_keywords": [
     "defrost",
@@ -3297,6 +3370,7 @@
    "slug": "page19-bed-bug-bites.html",
    "description": "Bed bugs feed on blood and often leave bites in lines or clusters. Confirm them by inspecting seams and cracks, then clean and heat-treat what you can, and",
    "category": "Pest Control",
+   "type": "guide",
    "keywords": "get rid bed bugs complete guide knox demand feed blood often leave bites lines clusters confirm inspecting seams cracks clean heat-treat can first keep coming back will need step costs mistakes make worse frequently asked questions reading pest control",
    "body_keywords": [
     "bed",
@@ -3337,6 +3411,7 @@
    "slug": "page19-garden-bed.html",
    "description": "A 4-foot-wide, 6-to-8-foot-long bed that is 10–12 inches deep fits most vegetables and is easy to reach from both sides. Use rot-resistant wood, keep More detai",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "build raised garden bed home repair guide 4-foot-wide 6-to-8-foot-long 10 12 inches deep fits vegetables easy reach sides use rot-resistant wood keep detai pick size spot materials step cost common mistakes frequently asked questions reading related guides exterior",
    "body_keywords": [
     "home",
@@ -3377,6 +3452,7 @@
    "slug": "page190_optical-optical-repairs.html",
    "description": "Optical repair means adjusting a frame, tightening a hinge, or cleaning a lens. Learn the safe checks and when a scratch or prescription needs new lenses.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "optical repairs eyeglasses contacts lens care repair means adjusting frame tightening hinge cleaning learn safe checks scratch prescription needs new lenses adjust clean know limits covers adjustable sits wrong tighten screws hinges right way scratches coating damage replacement contact eye symptoms cost home",
    "body_keywords": [
     "lens",
@@ -3417,6 +3493,7 @@
    "slug": "page194_fix-fix-repair.html",
    "description": "See which home repairs are safe to do yourself, which need a licensed pro, and what each job costs before you buy tools or call anyone in Knoxville, TN.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "home repair basics fix vs call pro see repairs safe need licensed job costs buy tools anyone knoxville tn start risk size jobs usually line moves stop mid-job notes frequently asked questions",
    "body_keywords": [
     "repair",
@@ -3457,6 +3534,7 @@
    "slug": "page194_refrigerator-refrigerator-repair-guide.html",
    "description": "Most refrigerator problems are airflow, temperature control, or a door seal issue. Check the simple causes first, but do not open the sealed refrigerant",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "repair refrigerator complete guide knox demand problems airflow temperature control door seal issue check simple causes first open sealed refrigerant start symptom universal checks common fixes replace costs call technician frequently asked questions keep reading exterior",
    "body_keywords": [
     "home",
@@ -3497,6 +3575,7 @@
    "slug": "page20-toddler-bed.html",
    "description": "Most children are ready somewhere between 18 months and 3 years, or when they outgrow the crib's height and weight limits. A conversion kit keeps the More detai",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "convert crib twin mattress toddler knox children ready somewhere 18 months years outgrow bed child choose setup kit usually includes step safety checks costs frequently asked questions keep reading home repair",
    "body_keywords": [
     "crib",
@@ -3537,6 +3616,7 @@
    "slug": "page202_oven-oven-repair.html",
    "description": "Most oven heating problems are a blown element, a bad igniter, a fuse, or a thermostat/control issue. Unplug or shut off the breaker first; gas and sealed",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair oven complete guide knox demand heating problems blown element bad igniter fuse thermostat control issue unplug shut breaker first gas sealed start symptom safe checks common repairs costs call technician frequently asked questions keep reading trusted resources hvac climate",
    "body_keywords": [
     "oven",
@@ -3577,6 +3657,7 @@
    "slug": "page204_jewelry-jewelry-repair.html",
    "description": "Most jewelry issues are a loose stone, worn clasp, tarnish, or sizing. Simple fixes can be DIY; stone setting, sizing, and delicate metals need a jeweler.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair jewelry complete guide knox demand issues loose stone worn clasp tarnish sizing simple fixes can diy setting delicate metals need jeweler start problem safe checks first common costs go frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "stone",
@@ -3617,6 +3698,7 @@
    "slug": "page208_oven-oven-repairs.html",
    "description": "Repair an oven that will not heat, heats unevenly, or has a broken door seal. Identify electric and gas faults, test the parts, and when to call a technician.",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "repair oven elements igniter door seals will heat heats unevenly broken seal identify electric gas faults test parts call technician fix whether light uneven baking temperature drift glass hinge problem costs frequently asked questions keep reading exterior",
    "body_keywords": [
     "oven",
@@ -3657,6 +3739,7 @@
    "slug": "page21-mattress.html",
    "description": "Size is about more than length: it is about room fit, space for two, and how you sleep. Queen is the default for most adults; king if you want more room;",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "choose right mattress size knox demand length room fit space two sleep queen default adults king want standard sizes match couples pets types firmness step costs frequently asked questions keep reading home repair",
    "body_keywords": [
     "home",
@@ -3697,6 +3780,7 @@
    "slug": "page210_jewelry-jewelry-repairs.html",
    "description": "Jewelry repair usually means a loose stone, a worn clasp, tarnish, or a ring that no longer fits. Learn what you can clean at home and what needs a jeweler.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "jewelry repair loose stones clasps sizing cleaning usually means stone worn clasp tarnish ring longer fits learn can clean home needs jeweler check setting fit covers know metal first prongs fix bent prong chains earring backs resizing costs",
    "body_keywords": [
     "stone",
@@ -3737,6 +3821,7 @@
    "slug": "page222_sink-sink-repair.html",
    "description": "Most faucet leaks are a worn cartridge, O-ring, or a loose connection. Identify the faucet type, shut off the supply, and replace the part — or replace the",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "repair sink faucet complete guide knox demand leaks worn cartridge o-ring loose connection identify type shut supply replace part start leak will need step costs instead frequently asked questions keep reading plumbing",
    "body_keywords": [
     "faucet",
@@ -3777,6 +3862,7 @@
    "slug": "page224_electronics-electronics-repair.html",
    "description": "Repair common electronics at home: clear a TV's picture and sound problems, test a charger or battery, and know what to unplug before you open anything.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair electronics home safe checks fixes common clear tv fix problems without replacing whole thing start power source cables picture sound flash speakers chargers batteries swelling laptops consoles overheating stop pay pro frequently asked questions keep reading",
    "body_keywords": [
     "power",
@@ -3817,6 +3903,7 @@
    "slug": "page226_sink-sink-repair-tips.html",
    "description": "Ten sink repair mistakes that turn small fixes into big bills, with the checks that prevent each one and what a missed drip or wrong part can cost later.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "sink repair tips 10 kitchen habits cost ten mistakes turn small fixes big bills checks prevent one missed drip wrong part can later homeowners make ignoring slow guessing faucet skipping shutoff overtightening connections p-trap forgetting supply lines using sealant replacing whole soon hvac climate",
    "body_keywords": [
     "sink",
@@ -3857,6 +3944,7 @@
    "slug": "page228_sink-sink-repairs.html",
    "description": "Clear a slow drain, replace a P-trap, and stop a leak under the kitchen cabinet. Parts, costs, and the fixes worth doing yourself in Knoxville homes today.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "fix sink drains p-traps leaks clogs clear slow drain replace p-trap stop leak kitchen cabinet parts costs fixes worth knoxville homes today clogged leaking floods start symptom without making worse disposal supply line smell gurgle call plumber frequently asked questions keep reading plumbing",
    "body_keywords": [
     "drain",
@@ -3897,6 +3985,7 @@
    "slug": "page230_sink-sink-repair-checklist.html",
    "description": "Check a kitchen or bathroom sink before you repair it: supply lines, drain trap, faucet base, stopper, disposal, and the shutoffs, plus what needs a plumber.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "sink repair checklist inspect first knox demand check kitchen bathroom supply lines drain trap faucet base stopper disposal shutoffs plus needs plumber start know kind shut water open cabinet valves overflow will spend stop call plumbing",
    "body_keywords": [
     "sink",
@@ -3937,6 +4026,7 @@
    "slug": "page236_sink-sink-repair-cost.html",
    "description": "Sink repair prices in 2026: faucet parts, drain clogs, P-trap work, supply lines, and replacement, plus access and water damage that pushes a quote past $600.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "sink repair cost 2026 faucets drains hidden leaks prices faucet parts drain clogs p-trap work supply lines replacement plus access water damage pushes quote past 600 much start typical costs moves price versus replace using numbers getting holds can stops stop call someone plumbing",
    "body_keywords": [
     "sink",
@@ -3977,6 +4067,7 @@
    "slug": "page242_toilet-toilet-repair.html",
    "description": "Most toilet problems are the flapper, fill valve, chain, or a loose connection. Start there; replace parts rather than chasing leaks, and stop if the supply",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "repair toilet complete guide knox demand problems flapper fill valve chain loose connection start replace parts rather chasing leaks stop supply symptom will need step costs call plumber frequently asked questions keep reading trusted resources plumbing",
    "body_keywords": [
     "flapper",
@@ -4017,6 +4108,7 @@
    "slug": "page244_computer-computer-repair.html",
    "description": "Most computer issues are power, heat, storage, software, or malware. Back up first; clean/dust and swap SSD/RAM are often DIY, while board-level repair",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair computer complete guide knox demand issues power heat storage software malware back first clean dust swap ssd ram often diy board-level start symptom safe checks common fixes costs use shop frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "repair",
@@ -4057,6 +4149,7 @@
    "slug": "page246_toilet-toilet-repair-tips.html",
    "description": "Practical toilet tips: stop running water, fix flappers early, keep rim jets clear, skip in-tank tablets, and catch leaks before they show up on the bill.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "toilet repair tips habits prevent water waste practical stop running fix flappers early keep rim jets clear skip in-tank tablets catch leaks show bill save avoid calls start tank happens run dye test month flush actually works cleaning designed use plunger right way protect supply shutoff handle base bolts carefully hvac climate",
    "body_keywords": [
     "toilet",
@@ -4097,6 +4190,7 @@
    "slug": "page250_computer-computer-repairs.html",
    "description": "A computer repair starts with the symptom: no boot, slow performance, noise, or crashes. Check power, storage, heat, and software, and know when to shop.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "computer repair diagnose power storage heat software starts symptom boot slow performance noise crashes check know shop start part covers back open anything freezing crashing overheating problem drive data costs home",
    "body_keywords": [
     "drive",
@@ -4137,6 +4231,7 @@
    "slug": "page250_toilet-toilet-repair-checklist.html",
    "description": "Before any toilet repair, check the tank and base: flapper, chain, fill valve, water level, supply connections, tank bolts, base leaks, and how it flushes.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "toilet checklist inspect knox demand repair check tank base flapper chain fill valve water level supply connections bolts leaks flushes start components performance will spend stop call plumber frequently asked questions keep reading plumbing",
    "body_keywords": [
     "toilet",
@@ -4177,6 +4272,7 @@
    "slug": "page254_toilet-toilet-repair-guide.html",
    "description": "A toilet repair guide: map symptoms to flappers, fill valves, chains, and wax rings, match parts to your toilet, and know when replacement is the better call.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "toilet repair guide diagnose shop knox demand map symptoms flappers fill valves chains wax rings match parts know replacement better call problem buy symptom component part install day without surprises keep working frequently asked questions reading plumbing",
    "body_keywords": [
     "toilet",
@@ -4217,6 +4313,7 @@
    "slug": "page256_toilet-toilet-repair-cost.html",
    "description": "What toilet repair costs in 2026: flappers, fill valves, wax rings, base leaks, replacement, and after-hours calls, plus the work that pushes a job past $800.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "toilet repair cost 2026 job actually runs costs flappers fill valves wax rings base leaks replacement after-hours calls plus work pushes past 800 much start symptom price follows diagnosis typical moves ring without sales talk replace using numbers getting quote holds can stops stop call someone plumbing",
    "body_keywords": [
     "toilet",
@@ -4257,6 +4354,7 @@
    "slug": "page258_toilet-toilet-repair-services.html",
    "description": "When to hire a plumber for a toilet, what a service visit includes, pricing structures, replacement and disposal, warranty, and questions to ask before booking.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "toilet repair services hire plumber knox demand service visit includes pricing structures replacement disposal warranty questions ask booking pays call pro problem structural water risk covers understand structure preventing next frequently asked keep reading plumbing",
    "body_keywords": [
     "toilet",
@@ -4297,6 +4395,7 @@
    "slug": "page260_toilet-toilet-repairs-near-me.html",
    "description": "A running toilet or a base leak usually comes from the flapper, fill valve, or wax ring. Shut off the water, test each part; know when to replace the toilet.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "toilet repair fix running tank weak flush base leak usually comes flapper fill valve wax ring shut water test part know replace diagnose covers symptom drain adjust chain wobbly costs stop call plumber plumbing",
    "body_keywords": [
     "toilet",
@@ -4337,6 +4436,7 @@
    "slug": "page262_carpet-carpet-repair.html",
    "description": "A practical carpet repair guide: identify the fiber and backing, treat stains without over-wetting, fix small tears, and decide when to patch or replace.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "carpet repair stains wrinkles tears patches practical guide identify fiber backing treat without over-wetting fix small decide patch replace attached type habit ripples tear hole loose edge worn area frequently asked questions keep reading home",
    "body_keywords": [
     "carpet",
@@ -4377,6 +4477,7 @@
    "slug": "page264_mobile-mobile-repair.html",
    "description": "Most mobile issues are battery, charging port, screen, or water damage. Back up first; battery/screen are often DIY-friendly, board-level repair needs a",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair mobile device complete guide knox demand issues battery charging port screen water damage back first often diy-friendly board-level needs start problem safe checks common fixes costs use shop frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "home",
@@ -4417,6 +4518,7 @@
    "slug": "page270_mobile-mobile-repairs.html",
    "description": "Repair phone problems: back up first, clean the charging port, swap a battery, test the repair, and know when a screen or water-damaged phone needs a shop.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair mobile phone practical home guide problems back first clean charging port swap battery test know screen water-damaged needs shop decide whether worth try cheap fixes replace repairs cost stop take frequently asked questions keep reading",
    "body_keywords": [
     "phone",
@@ -4457,6 +4559,7 @@
    "slug": "page27_hvac-boiler-repair.html",
    "description": "Boiler problems are often pressure, circulation, ignition, or controls. Check the simple items first, but do not open the combustion or gas circuit — that",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair boiler complete guide knox demand problems often pressure circulation ignition controls check simple items first open combustion gas circuit start symptom safe checks common repairs costs call technician frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "repair",
@@ -4497,6 +4600,7 @@
    "slug": "page282_flooring-flooring-repair.html",
    "description": "Flooring repair depends on the material. Squeaks and loose boards can often be fixed, but water damage or a failing subfloor needs attention before new",
    "category": "Interior & Structure",
+   "type": "guide",
    "keywords": "repair flooring complete guide knox demand depends material squeaks loose boards can often fixed water damage failing subfloor needs attention new identify first common problems fixes step costs call pro frequently asked questions keep reading interior structure",
    "body_keywords": [
     "home",
@@ -4537,6 +4641,7 @@
    "slug": "page284_phone-phone-repair.html",
    "description": "Most phone issues are screen, battery, charging port, or water damage. Back up first; screen and battery are often DIY-friendly, while board-level repair",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair phone complete guide knox demand issues screen battery charging port water damage back first often diy-friendly board-level start symptom safe checks common repairs costs call shop frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "phone",
@@ -4577,6 +4682,7 @@
    "slug": "page288_flooring-flooring-repairs.html",
    "description": "Fix a squeaky or lifted board, close a gap that should not be there, and replace one damaged plank or tile. Tools, fasteners, and costs for Knoxville homes.",
    "category": "Interior & Structure",
+   "type": "guide",
    "keywords": "fix flooring lifts gaps damaged boards squeaky lifted board close gap replace one plank tile tools fasteners costs knoxville homes repair problems spread start floor type find cause patch stop squeak without trapping moisture call contractor frequently asked questions keep reading interior structure",
    "body_keywords": [
     "plank",
@@ -4617,6 +4723,7 @@
    "slug": "page290_phone-phone-repairs.html",
    "description": "Cracked screen, dying battery, or a charging port that will not hold a cable. Back up your phone first, then match the repair to the cost of a new phone.",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair phone screens batteries charging cracked screen dying battery port will hold cable back first match cost new start symptom replace refresh fix handle water damage decide replacement costs call professional frequently asked questions home",
    "body_keywords": [
     "phone",
@@ -4657,6 +4764,7 @@
    "slug": "page29_hvac-hvac-maintenance.html",
    "description": "Keep your HVAC running through the season: change filters, clean coils and the condensate drain, clear registers, and know what to check before a service call.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "hvac maintenance filters coils drain line tune-ups keep running season change clean condensate clear registers know check service call system maintained calls start filter returns area around unit condenser coil pan look blower indoor insulation seasonal include frequently asked questions climate",
    "body_keywords": [
     "filter",
@@ -4697,6 +4805,7 @@
    "slug": "page302_chimney-chimney-repair.html",
    "description": "Chimney problems are usually draft, blockage, creosote, or cap/liner damage. Cleaning and inspection are the first steps; structural or liner work needs a",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "repair chimney complete guide knox demand problems usually draft blockage creosote cap liner damage cleaning inspection first steps structural work needs start symptom safe checks common repairs costs call professional frequently asked questions keep reading trusted resources roofing weather",
    "body_keywords": [
     "home",
@@ -4737,6 +4846,7 @@
    "slug": "page304_camera-camera-repair.html",
    "description": "Most camera problems are power, network, storage, or focus. Check the basics first; sealed lenses, antennas, and DVR/NVR work usually need a technician.",
    "category": "Safety & Security",
+   "type": "guide",
    "keywords": "repair security camera step-by-step knox demand problems power network storage focus check basics first sealed lenses antennas dvr nvr work usually need technician start symptom safe checks common repairs costs call frequently asked questions keep reading trusted resources safety",
    "body_keywords": [
     "home",
@@ -4777,6 +4887,7 @@
    "slug": "page308_chimney-chimney-repairs.html",
    "description": "Repair a cracked chimney crown, loose mortar, or a damaged flue. Inspect from the ground and roof, plan the masonry work, and know when to call a chimney pro.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "repair chimney crown flue masonry cracks cracked loose mortar damaged inspect ground roof plan work know call pro gives way safe distance first re-point joints check liner replace cap flashing missing pieces professional costs frequently asked questions roofing weather",
    "body_keywords": [
     "crown",
@@ -4817,6 +4928,7 @@
    "slug": "page310_camera-camera-repairs.html",
    "description": "A camera that goes offline or loses image is often a power, lens, or network fault. Check the adapter, cable, card, and app settings before replacing the unit.",
    "category": "Safety & Security",
+   "type": "guide",
    "keywords": "security camera repair power lens network fixes goes offline loses image often fault check adapter cable card app settings replacing unit diagnose first covers start symptom anything else fix problems recording weather mounting physical damage home costs safety",
    "body_keywords": [
     "camera",
@@ -4857,6 +4969,7 @@
    "slug": "page31_hvac-heat-pump-repair.html",
    "description": "Heat pump issues are often airflow, a dirty filter, thermostat settings, defrost cycling, or a refrigerant/component fault. Check the simple causes first;",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair heat pump complete guide knox demand issues often airflow dirty filter thermostat settings defrost cycling refrigerant component fault check simple causes first start symptom safe checks common repairs costs call technician frequently asked questions keep reading trusted resources hvac climate",
    "body_keywords": [
     "repair",
@@ -4897,6 +5010,7 @@
    "slug": "page322_garbage-garbage-repair.html",
    "description": "Most disposals are jammed, leaking at the flange, or have a tripped breaker/reset. Turn off power, clear the jam, reset, and check the flange/connections;",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "repair garbage disposal home guide disposals jammed leaking flange tripped breaker reset turn power clear jam check connections start symptom safe checks first common repairs costs replace call pro frequently asked questions keep reading trusted resources plumbing",
    "body_keywords": [
     "home",
@@ -4937,6 +5051,7 @@
    "slug": "page328_garbage-garbage-repairs.html",
    "description": "Fix a garbage disposal that leaks, hums without spinning, or drains slowly. Test the mount, flywheel, and drain line, and learn when to replace the unit.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "fix garbage disposal leaks clogs jams hums without spinning drains slowly test mount flywheel drain line learn replace unit start symptom shut power first clear jam leak sink flange repair dishwasher connections deal grinding poor drainage costs call plumber plumbing",
    "body_keywords": [
     "disposal",
@@ -4977,6 +5092,7 @@
    "slug": "page33_hvac-duct-repair.html",
    "description": "Poor airflow is often blocked vents, a dirty coil, or leaky ducts. Check the simple causes first, seal accessible joints with mastic, and call a pro for",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "fix hvac duct work poor air flow knox demand airflow often blocked vents dirty coil leaky ducts check simple causes first seal accessible joints mastic call pro start symptoms common will need step costs frequently asked questions keep reading climate",
    "body_keywords": [
     "home",
@@ -5017,6 +5133,7 @@
    "slug": "page34_fireplace-fireplace-repair.html",
    "description": "Most fireplace issues are draft, damper, cap, or debris. Clean and inspect first; cracked fireboxes, liners, or masonry need a professional. Big, More detail in",
    "category": "Home Repair",
+   "type": "guide",
    "keywords": "repair fireplace complete guide knox demand issues draft damper cap debris clean inspect first cracked fireboxes liners masonry need professional big detail start problem safe checks common repairs costs call frequently asked questions keep reading trusted resources home",
    "body_keywords": [
     "home",
@@ -5057,6 +5174,7 @@
    "slug": "page35_hvac-thermostat-installation.html",
    "description": "Most thermostat swaps are DIY if you turn off power and match the wires. Smart thermostats may need a C-wire or professional configuration. Big, established",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "install thermostat complete guide knox demand swaps diy turn power match wires smart thermostats may need c-wire professional configuration big established start plan safe checks first step costs call technician frequently asked questions keep reading trusted resources hvac climate",
    "body_keywords": [
     "thermostat",
@@ -5097,6 +5215,7 @@
    "slug": "page36_hvac-furnace-repair.html",
    "description": "Most furnace complaints are airflow, a dirty filter, a thermostat issue, or a failed igniter/flame sensor. Gas and heat-exchanger work is not DIY — More detail ",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair furnace complete guide knox demand complaints airflow dirty filter thermostat issue failed igniter flame sensor gas heat-exchanger work diy detail start symptom safe checks first common repairs safety costs call technician frequently asked questions keep reading hvac climate",
    "body_keywords": [
     "gas",
@@ -5137,6 +5256,7 @@
    "slug": "page40_fireplace-fireplace-repairs.html",
    "description": "A fireplace repair covers cracked fireboxes, weak drafts, and failing seals. Learn the checks, the worn parts, and the jobs that may need a chimney pro.",
    "category": "Roofing & Weather",
+   "type": "guide",
    "keywords": "fireplace repair can fix needs pro covers cracked fireboxes weak drafts failing seals learn checks worn parts jobs may need chimney diagnose problem buy actually problems reasonably will check stop call someone frequently asked questions keep reading roofing weather",
    "body_keywords": [
     "fireplace",
@@ -5177,6 +5297,7 @@
    "slug": "page40_hvac-ac-repair.html",
    "description": "Most AC problems are airflow, a dirty filter, a bad thermostat, or a refrigerant/component fault. Check the simple causes first, but do not handle More detail i",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair air conditioner home guide ac problems airflow dirty filter bad thermostat refrigerant component fault check simple causes first handle detail start symptom safe checks common repairs costs call technician frequently asked questions keep reading trusted resources hvac climate",
    "body_keywords": [
     "refrigerant",
@@ -5217,6 +5338,7 @@
    "slug": "page41_hvac-furnace-repair.html",
    "description": "A furnace that will not heat is often a thermostat, igniter, flame sensor, or airflow problem. Learn the safe checks and the jobs that need a technician.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "furnace repair heat ignition noise diagnosis will often thermostat igniter flame sensor airflow problem learn safe checks jobs need technician start controls covers safety first call check settings diagnose sequence mind clean spark gas valve blower limit switch overheating exchanger combustion concerns hvac climate",
    "body_keywords": [
     "furnace",
@@ -5257,6 +5379,7 @@
    "slug": "page43_hvac-boiler-repair.html",
    "description": "A boiler that loses pressure, makes noise, or will not heat often has a leak or a failed part. Check the gauge and visible fittings before calling a pro.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "boiler repair diagnose pressure noise no-heat faults loses makes will heat often leak failed part check gauge visible fittings calling pro fault call covers start symptom leaks flame ignition checks circulator expansion tank work thermostat controls gas side costs stop technician plumbing",
    "body_keywords": [
     "boiler",
@@ -5297,6 +5420,7 @@
    "slug": "page44_hvac-heat-pump-repair.html",
    "description": "Heat pump repair usually starts with the thermostat, a dirty filter, or ice on the outdoor unit. Learn the defrost cycle and the parts that fail first.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "heat pump repair fix icing weak cooling usually starts thermostat dirty filter ice outdoor unit learn defrost cycle parts fail first diagnose call tech covers behaves differently furnace start settings read understand strange sounds refrigerant compressors jobs need pro costs hvac climate",
    "body_keywords": [
     "heat",
@@ -5337,6 +5461,7 @@
    "slug": "page45_hvac-ac-repair.html",
    "description": "An AC that blows warm air, ices up, or cools weakly has a filter, airflow, thermostat, or refrigerant issue. Check the simple causes first, then call a pro.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "ac repair diagnose warm air ice weak cooling blows ices cools weakly filter airflow thermostat refrigerant issue check simple causes first call pro fix covers start symptom clean coils clear capacitors limits diy costs stop hvac technician frequently asked questions climate",
    "body_keywords": [
     "refrigerant",
@@ -5377,6 +5502,7 @@
    "slug": "page46_hvac-duct-repair.html",
    "description": "Airflow is often weak because ducts leak or come loose. Check simple causes, seal accessible joints with mastic, and know when a pro must replace the run.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "fix hvac ducts seal leaks rehang flex restore flow airflow often weak leak come loose check simple causes accessible joints mastic know pro must replace run repair ductwork duct covers diagnose open anything prepare space safely tools materials disconnected crushed insulate unconditioned balance system climate",
    "body_keywords": [
     "duct",
@@ -5417,6 +5543,7 @@
    "slug": "page48_hvac-thermostat-installation.html",
    "description": "Install a compatible thermostat without guesswork: check wires and a C-wire, label the old terminals, mount the new unit, and test both heat and cooling.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "thermostat installation homeowner's step-by-step guide install compatible without guesswork check wires c-wire label old terminals mount new unit test heat cooling compatibility buy turn power photograph everything wire set system common mistakes cost call hvac technician frequently asked questions keep reading climate",
    "body_keywords": [
     "thermostat",
@@ -5457,6 +5584,7 @@
    "slug": "page500-story-home-journey.html",
    "description": "When I bought my house, the to-do list felt endless. A dripping faucet here, a sticking door there, and a few small things that had been put off for years.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "story home small repairs added knox bought house to-do list felt endless dripping faucet sticking door things put years better place live happened tackled common questions related guides trusted resources plumbing",
    "body_keywords": [
     "fix",
@@ -5497,6 +5625,7 @@
    "slug": "page501-story-home-fixes-planting.html",
    "description": "A homeowner's account of fixing leaks and drainage first, then planting a yard that holds up, with the order, the costs, and the mistakes that slowed it down.",
    "category": "Lawn & Garden",
+   "type": "guide",
    "keywords": "home repair planting journey fixes worked homeowner leaky pipes lush lawns happened fixed first part stages learned hard way kept going order made work differently frequently asked questions lawn garden",
    "body_keywords": [
     "house",
@@ -5537,6 +5666,7 @@
    "slug": "page50_hvac-air-filter-replacement.html",
    "description": "Change an HVAC filter on the right schedule, match the size and MERV rating, and know what a pro visit costs. Includes a step-by-step swap and common mistakes.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "hvac air filter replacement costs change right schedule match size merv rating know pro visit includes step-by-step swap common mistakes find measure choose fits five steps often call technician climate",
    "body_keywords": [
     "filter",
@@ -5577,6 +5707,7 @@
    "slug": "page52_hvac-vent-cleaning.html",
    "description": "Clean registers and accessible ducts yourself, and learn when pro duct cleaning is worth the money. Covers what it fixes, what it does not, and real costs.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "hvac vent cleaning helps costs limits clean registers accessible ducts learn pro duct worth money covers fixes real start cheaper causes actually can safely professional makes sense ask pay knoxville homes airflow climate",
    "body_keywords": [
     "cleaning",
@@ -5617,6 +5748,7 @@
    "slug": "page53_service-plumbing-service.html",
    "description": "A practical plumbing guide for Knoxville homeowners: stop leaks, clear slow drains, replace fixtures, and know when a job needs a local licensed plumber.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "plumbing fix leaks clogs water damage home practical guide knoxville homeowners stop clear slow drains replace fixtures know job needs local licensed plumber repair covers find source open anything supply leak drain safely running toilet faucet shower head heater basics limits costs",
    "body_keywords": [
     "water",
@@ -5657,6 +5789,7 @@
    "slug": "page54_hvac-heat-recovery-ventilator.html",
    "description": "Keep an HRV or ERV running with filter changes, core cleaning, and drain checks. Includes symptom fixes, frost control, and what repairs and replacements cost.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "heat recovery ventilator maintenance repairs costs keep hrv erv running filter changes core cleaning drain checks includes symptom fixes frost control replacements cost actually parts wear routine basic service steps symptoms usually mean cold weather repair replace hvac climate",
    "body_keywords": [
     "core",
@@ -5697,6 +5830,7 @@
    "slug": "page54_pool-pool-repair.html",
    "description": "Most pool problems are circulation, pressure, or water level. Check the pump, filter, valves, and leaks first; chemical and structural work needs a More detail ",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "repair pool complete guide knox demand problems circulation pressure water level check pump filter valves leaks first chemical structural work needs detail start symptom safe checks common repairs costs call tech frequently asked questions keep reading trusted resources hvac climate",
    "body_keywords": [
     "pump",
@@ -5737,6 +5871,7 @@
    "slug": "page56_hvac-water-heater-repair.html",
    "description": "Most water heater problems are power, a failed heating element/thermometer, sediment, or a leaking valve. Check the simple causes first; gas, electrical,",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "repair water heater complete guide knox demand problems power failed heating element thermometer sediment leaking valve check simple causes first gas electrical start symptom safe checks common repairs costs call technician frequently asked questions keep reading trusted resources plumbing",
    "body_keywords": [
     "gas",
@@ -5777,6 +5912,7 @@
    "slug": "page58_hvac-garage-repair.html",
    "description": "Most garage door issues are sensors, tracks, rollers, springs, or the opener. Do the safe checks yourself; springs and cables are dangerous — call a pro.",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "repair garage door complete guide knox demand issues sensors tracks rollers springs opener safe checks cables dangerous call pro start symptom first common fixes costs professional frequently asked questions keep reading trusted resources exterior",
    "body_keywords": [
     "door",
@@ -5817,6 +5953,7 @@
    "slug": "page59_service-plumbing-services.html",
    "description": "Plumbing services cover leaks, clogs, drains, water heaters, and installations. Choose a licensed, insured plumber, get a written quote, and know which",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "plumbing services expect home repair guide cover leaks clogs drains water heaters installations choose licensed insured plumber get written quote know usually include typical costs diy vs call pro immediately frequently asked questions keep reading trusted resources",
    "body_keywords": [
     "home",
@@ -5857,6 +5994,7 @@
    "slug": "page60_hvac-security-system.html",
    "description": "Most security problems are false alarms from sensor placement or dirt, low batteries, or a lost connection. Check the panel or app for the zone, replace",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "fix home security system problem knox demand problems false alarms sensor placement dirt low batteries lost connection check panel app zone replace start fault guesswork common causes will need step costs call installer frequently asked questions keep reading electrical",
    "body_keywords": [
     "home",
@@ -5897,6 +6035,7 @@
    "slug": "page60_pool-pool-repairs.html",
    "description": "Fix a pool pump that loses prime, find a leak before it wastes water, and troubleshoot a pool heater. Include safety checks and when to call a pool tech.",
    "category": "Plumbing",
+   "type": "guide",
    "keywords": "repair pool pump leak heater problems fix loses prime find wastes water troubleshoot include safety checks call tech problem buy parts vinyl liner plaster surface maintain equipment winterize costs technician frequently asked questions plumbing",
    "body_keywords": [
     "pump",
@@ -5937,6 +6076,7 @@
    "slug": "page61_hvac-water-heater-repair.html",
    "description": "Diagnose a water heater that makes noise, leaks, or runs out of hot water. Test the thermostat, element, and anode, and learn which parts you can replace.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "fix water heater noises leaks hot diagnose makes noise runs test thermostat element anode learn parts can replace start symptom shut power gas open anything check reset thermostats heating flush sediment leak fitting tank checks costs call plumber hvac climate",
    "body_keywords": [
     "water",
@@ -5977,6 +6117,7 @@
    "slug": "page62_hvac-energy-repair.html",
    "description": "A big jump in HVAC use is often a dirty filter, closed vents, leaky ducts, a bad thermostat setting, or low refrigerant. Check in that order, then book a",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "reduce hvac energy use fix common knox demand big jump often dirty filter closed vents leaky ducts bad thermostat setting low refrigerant check order book causes cheap first look airflow duct waste probably service issue step costs call technician frequently asked questions keep reading climate",
    "body_keywords": [
     "hvac",
@@ -6017,6 +6158,7 @@
    "slug": "page62_lighting-lighting-repair.html",
    "description": "Most lighting issues are a bad bulb, loose connection, switch/plate, or fixture. Turn off power first; wiring or panel work needs an electrician. Big,",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "repair lighting complete guide knox demand issues bad bulb loose connection switch plate fixture turn power first wiring panel work needs electrician big start problem safe checks common fixes costs call frequently asked questions keep reading trusted resources electrical",
    "body_keywords": [
     "home",
@@ -6053,10 +6195,11 @@
   },
   {
    "id": 602,
-   "title": "How to Repair Windows — Complete Guide | Knox Demand",
+   "title": "Window Repair: What to Fix, What to Seal, When to Replace",
    "slug": "page62_windows-windows-repair.html",
-   "description": "Most window problems are seals, hinges, tracks, or lubrication. Fogged panes usually mean a failed sealed unit and often need replacement, not a patch. Big,",
+   "description": "Drafty, sticking, or fogged windows: match the symptom to the fix, weatherstrip, adjust hardware, and decide if a sealed unit or full window is the better call.",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "repair windows complete guide knox demand window problems seals hinges tracks lubrication fogged panes usually mean failed sealed unit often need replacement patch big start symptom will step costs call pro frequently asked questions keep reading trusted resources exterior",
    "body_keywords": [
     "repair",
@@ -6097,6 +6240,7 @@
    "slug": "page63_hvac-garage-repair.html",
    "description": "Compare space heaters, garage heaters, and attached-system options, size a unit for your garage, seal the door, and keep combustion and electrical work safe.",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "garage heating heater types sizing safe installation compare space heaters attached-system options size unit seal door keep combustion electrical work garages get cold installing safely insulation sealing costs call professional frequently asked questions",
    "body_keywords": [
     "garage",
@@ -6137,6 +6281,7 @@
    "slug": "page64_hvac-insulation-repair.html",
    "description": "Repair HVAC insulation by finding the leak or tear first: duct joints, wrapped runs, and attic insulation. Work safely and add material only to dry surfaces.",
    "category": "HVAC & Climate",
+   "type": "guide",
    "keywords": "hvac insulation repair ducts attic air sealing finding leak tear first duct joints wrapped runs work safely add material dry surfaces know inspect stop hazard real seal leaks torn compressed wrap top replace settled deal moisture insulate costs expect frequently asked questions climate",
    "body_keywords": [
     "insulation",
@@ -6177,6 +6322,7 @@
    "slug": "page65_hvac-security-system.html",
    "description": "Plan and install a home security system yourself or hire a pro: choose wired or wireless, place sensors and cameras, run low-voltage wiring, test every zone.",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "home security system installation practical guide plan install hire pro choose wired wireless place sensors cameras run low-voltage wiring test every zone start coverage diy monitored placement drill order live costs call professional frequently asked questions electrical",
    "body_keywords": [
     "system",
@@ -6217,6 +6363,7 @@
    "slug": "page68_lighting-lighting-repairs.html",
    "description": "A lighting repair starts with the switch and the breaker, not the fixture. Learn how to trace a flickering or dead light, and when to call an electrician.",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "lighting repair fix switches fixtures flickers starts switch breaker fixture learn trace flickering dead light call electrician start power work stops different problem replacing without losing circuit wiring needs frequently asked questions keep reading electrical",
    "body_keywords": [
     "fixture",
@@ -6257,6 +6404,7 @@
    "slug": "page68_windows-windows-repairs.html",
    "description": "Fix drafts, fogged panes, cracked glass, and sticky sashes. Weatherstrip, adjust hardware, replace a pane, and decide when a new window makes more sense.",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "repair windows seals glass moving parts fix drafts fogged panes cracked sticky sashes weatherstrip adjust hardware replace pane decide new window makes sense without full replacement start symptom check frame drainage first seal draft sealed unit broken frequently asked questions exterior",
    "body_keywords": [
     "glass",
@@ -6297,6 +6445,7 @@
    "slug": "page74_walking-walking-repair.html",
    "description": "Check stairs, handrails, and hallways for the hazards that cause falls: loose rails, worn treads, poor lighting, and clutter, with a practical safety plan.",
    "category": "Electrical",
+   "type": "guide",
    "keywords": "stair hallway safety check every route home stairs handrails hallways hazards cause falls loose rails worn treads poor lighting clutter practical plan comes first walkthrough touch tool guard posts nosings carpet visibility fix cheap problems repairs cost stop call carpenter inspector electrical",
    "body_keywords": [
     "stair",
@@ -6337,6 +6486,7 @@
    "slug": "page82_doors-doors-repair.html",
    "description": "Most door problems are loose hinges, a misaligned strike plate, or swelling. Adjust the hinges and strike plate first; replace the door only if the frame or",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "repair door complete guide knox demand problems loose hinges misaligned strike plate swelling adjust first replace frame start symptom will need step costs call pro frequently asked questions keep reading trusted resources exterior",
    "body_keywords": [
     "door",
@@ -6377,6 +6527,7 @@
    "slug": "page88_doors-doors-repairs.html",
    "description": "Door repair usually starts with the hinge, the latch, or the wood. Learn to fix a sagging door, a sticking door, a failed strike, and when a new door is needed.",
    "category": "Exterior",
+   "type": "guide",
    "keywords": "door repair hinge latch swelling fixes work usually starts wood learn fix sagging sticking failed strike new needed start swing covers symptom side first sticks drags will locks deadbolts security doors frame needs replacing costs exterior",
    "body_keywords": [
     "door",
@@ -6416,8 +6567,9 @@
    "title": "Privacy Policy | Knox Demand",
    "slug": "privacy.html",
    "description": "Read the Knox Demand privacy policy: what we collect, how we use it, and how we keep your information safe.",
-   "category": "Home Repair",
-   "keywords": "privacy policy knox demand read collect use keep information safe cookies analytics third-party links services data retention security choices rights children's changes home repair",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "privacy policy knox demand read collect use keep information safe cookies analytics third-party links services data retention security choices rights children's changes site page",
    "body_keywords": [
     "privacy",
     "policy",
@@ -6455,9 +6607,10 @@
    "id": 703,
    "title": "Search | Knox Demand",
    "slug": "search.html",
-   "description": "Search 704 Knox Demand home repair guides by symptom, room, system, or term — from leaky faucets and furnace noises to mortgage pre-approval.",
-   "category": "HVAC & Climate",
-   "keywords": "search knox demand 704 home repair guides symptom room system term leaky faucets furnace noises mortgage pre-approval find guide matches seeing popular starting points hvac climate",
+   "description": "Search 696 Knox Demand home repair guides and site pages by symptom, room, system, or term — from leaky faucets and furnace noises to mortgage pre-approval.",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "search knox demand 696 home repair guides site pages symptom room system term leaky faucets furnace noises mortgage pre-approval find guide matches seeing popular starting points page",
    "body_keywords": [
     "search",
     "guides",
@@ -6496,8 +6649,9 @@
    "title": "Terms of Use | Knox Demand",
    "slug": "terms.html",
    "description": "Terms of use for Knox Demand home guides: what the site is for, how to use the information, affiliate links, and limits of liability.",
-   "category": "Home Repair",
-   "keywords": "terms use knox demand home guides site information affiliate links limits liability service accuracy updates limitation content trademarks changing contact repair",
+   "category": "Site page",
+   "type": "site",
+   "keywords": "terms use knox demand home guides site information affiliate links limits liability service accuracy updates limitation content trademarks changing contact page",
    "body_keywords": [
     "guides",
     "terms",

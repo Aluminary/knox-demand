@@ -7,32 +7,4 @@ Disallow: /keywords.txt
 
 Sitemap: https://3cae537a.knox-demand.pages.dev/sitemap.xml
 
-Image: https://3cae537a.knox-demand.pages.dev/shape-home.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-fix.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-garden.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-winter.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-safety.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-pest.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-hvac.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-roof.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-plumbing.png
-Image: https://3cae537a.knox-demand.pages.dev/shape-home-electrical.png
 
-Priority: / (priority: 1.0)
-Priority: /index.html (priority: 1.0)
-Crawl-delay: 1
-Max-age: 86400
-
-Meta: description "Knox Demand answers every homeowner question - buying, maintenance, plumbing, HVAC, roofing, and more. Practical guides for Knoxville and beyond."
-Meta: keywords "knoxville, home repair, knox county, tennessee, home tips, maintenance, plumber, electrician, hvac, roofer"
-Meta: author "Knox Demand"
-Meta: copyright "2026 Knox Demand. All rights reserved."
-Meta: googlebot "index, follow"
-Meta: bingbot "index, follow"
-
-Disallow: /*.js$
-Disallow: /*.css$
-Disallow: /*.png$
-Disallow: /*.jpg$
-Disallow: /*.gif$
-Disallow: /*.ico$

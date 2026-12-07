@@ -1,83 +1,143 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Contact | Knox Demand</title>
-<meta name="description" content="Contact Knox Demand with questions, corrections, or repair estimates for Knoxville homeowners.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<style>
-:root{--fg:#16202b;--muted:#5b6770;--accent:#1f4e79;--border:#e3e7ea;--soft:#f5f7f9;}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Nunito',system-ui,sans-serif;line-height:1.7;color:var(--fg);background:#fff}
-a{color:var(--accent)}
-.site-header{background:var(--accent);color:#fff;position:sticky;top:0;z-index:10}
-.site-header .inner{max-width:820px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;justify-content:space-between}
-.brand{color:#fff;text-decoration:none;font-weight:700;font-size:19px}
-main{max-width:820px;margin:0 auto;padding:32px 20px 64px}
-h1{font-size:30px;line-height:1.2;margin-bottom:8px}
-.meta{color:var(--muted);font-size:14px;font-style:italic;margin-bottom:24px}
-.card{background:var(--soft);border:1px solid var(--border);border-radius:12px;padding:20px;margin:20px 0}
-label{display:block;font-weight:700;margin:14px 0 4px;font-size:15px}
-input,textarea{width:100%;padding:11px 12px;font:inherit;border:1px solid var(--border);border-radius:8px;background:#fff}
-textarea{min-height:140px;resize:vertical}
-button{margin-top:16px;background:var(--accent);color:#fff;border:0;padding:12px 20px;border-radius:8px;font:inherit;font-weight:700;cursor:pointer}
-footer{max-width:820px;margin:0 auto;padding:0 20px 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}
-</style>
+<meta name="description" content="Contact Knox Demand with questions, corrections, or repair estimates for Knoxville homeowners. Also see the business page for demand generation work." />
+<link rel="stylesheet" href="site.css" />
 </head>
 <body>
-<header class="site-header"><div class="inner">
-<a class="brand" href="index.html">Knox <span>Demand</span></a>
-<a href="browse.html" style="color:#e8f0f8;text-decoration:none;font-size:14px">Browse guides</a>
-</div></header>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">🏠</span>
+      <span class="brand-text">
+        <strong>Knox Demand</strong>
+        <span>Homeowner guides</span>
+      </span>
+    </a>
+    <nav class="nav-main" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="browse.html">Browse</a>
+      <a href="search.html">Search</a>
+      <a href="glossary.html">Glossary</a>
+      <a href="business.html">For Business</a>
+    </nav>
+    <div class="header-cta">
+      <a href="business.html" class="btn-business">Work with me</a>
+    </div>
+  </div>
+</header>
+
 <main>
-<h1>Contact</h1>
-<p class="meta">Questions, corrections, or a project you want covered.</p>
+  <section class="hero" style="padding:52px 0 60px">
+    <div class="container">
+      <p class="eyebrow">Contact</p>
+      <h1>Contact Knox Demand</h1>
+      <p class="lede">Questions, corrections, or a project you want covered. For homeowners, tell us which guide you are reading and what you are seeing. For business work, use the business page or email the business address.</p>
+      <div class="hero-actions">
+        <a href="business.html" class="btn btn-primary">Business services →</a>
+        <a href="browse.html" class="btn btn-secondary">Browse guides</a>
+      </div>
+    </div>
+  </section>
 
-<div class="card">
-  <p><strong>Email:</strong> <a href="mailto:nathan.saunders2005@gmail.com">nathan.saunders2005@gmail.com</a></p>
-  <p><strong>Where:</strong> Knoxville, Tennessee and nearby areas.</p>
-  <p><strong>What to include:</strong> the guide you are asking about, what you are seeing, and your city or zip code so I can keep local advice relevant.</p>
-</div>
+  <section class="section">
+    <div class="container split">
+      <div>
+        <h2 style="margin-top:0">Send a note</h2>
+        <p class="muted">This form opens your email app with the details filled in. If it does not, email the address below directly.</p>
+        <form action="mailto:nathan.saunders2005@gmail.com" method="post" enctype="text/plain" style="background:#fff;border:1px solid var(--border);border-radius:14px;padding:24px;box-shadow:var(--shadow-sm)">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required style="margin-bottom:10px" />
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required style="margin-bottom:10px" />
+          <label for="message">Message</label>
+          <textarea id="message" name="message" required></textarea>
+          <button type="submit" class="btn btn-primary" style="margin-top:16px">Open email</button>
+        </form>
+        <p class="muted" style="font-size:14px;margin-top:14px">Email: <a href="mailto:nathan.saunders2005@gmail.com">nathan.saunders2005@gmail.com</a><br>
+        Where: Knoxville, Tennessee and nearby areas.</p>
+      </div>
+      <div>
+        <div class="split-cards">
+          <div class="split-card">
+            <span class="card-kicker">For homeowners</span>
+            <h3>Guide questions</h3>
+            <p>Tell us the guide you are reading, what you are seeing, and your city or zip code so we can keep the advice local. We read every note, though we may not be able to answer every one.</p>
+          </div>
+          <div class="split-card" style="border-left:4px solid var(--orange)">
+            <span class="card-kicker" style="color:var(--orange)">For businesses</span>
+            <h3>Demand generation work</h3>
+            <p>If you run a local business and want help with SEO, lead response, CRM, reviews, referrals, or retention, start with the business page. It explains the package and how to book a call.</p>
+            <p style="margin-top:12px"><a href="business.html" style="font-weight:900;color:var(--orange)">See the business work →</a></p>
+          </div>
+          <div class="split-card">
+            <span class="card-kicker">What to include</span>
+            <h3>Make it easy to answer</h3>
+            <p>The guide name or link, what you are seeing, how long it has been happening, and your location. For safety issues, stop and call the appropriate professional or emergency services first.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-<h2>Send a note</h2>
-<form action="mailto:nathan.saunders2005@gmail.com" method="post" enctype="text/plain">
-  <label for="name">Name</label>
-  <input id="name" name="name" type="text" required>
-  <label for="email">Email</label>
-  <input id="email" name="email" type="email" required>
-  <label for="message">Message</label>
-  <textarea id="message" name="message" required></textarea>
-  <button type="submit">Open email</button>
-</form>
-
-<p style="margin-top:20px;font-size:15px;color:var(--muted)">This form opens your email app with the details filled in. If it does not, email the address above directly.</p>
-<div style="margin:28px 0;padding:18px 20px;background:#f5f7f9;border:1px solid #e3e7ea;border-radius:10px;">
-  <h2 style="margin:0 0 8px;font-size:18px;">Trusted resources</h2>
-  <p style="margin:0 0 10px;font-size:14px;color:#5b6770;">Big, established names worth knowing for supplies, estimates, and safety guidance.</p>
-  <ul style="margin:0;padding-left:20px;font-size:15px;">
-<li><a href="https://www.homedepot.com" rel="nofollow noopener" target="_blank">Home Depot</a></li>
-<li><a href="https://www.lowes.com" rel="nofollow noopener" target="_blank">Lowe's</a></li>
-<li><a href="https://www.angi.com" rel="nofollow noopener" target="_blank">Angi</a></li>
-<li><a href="https://www.thumbtack.com" rel="nofollow noopener" target="_blank">Thumbtack</a></li>
-<li><a href="https://www.energystar.gov" rel="nofollow noopener" target="_blank">ENERGY STAR</a></li>
-<li><a href="https://www.epa.gov" rel="nofollow noopener" target="_blank">EPA</a></li>
-<li><a href="https://www.consumerreports.org" rel="nofollow noopener" target="_blank">Consumer Reports</a></li>
-  </ul>
-</div>
-<div style="margin:28px 0;padding:18px 20px;background:#f5f7f9;border:1px solid #e3e7ea;border-radius:10px;">
-  <h2 style="margin:0 0 8px;font-size:18px;">Related guides</h2>
-  <ul style="margin:0;padding-left:20px;">
-<li><a href="page01-afford.html">How Much House Can I Afford in Knoxville? (2026 Guide)</a></li>
-<li><a href="page02-preapproval.html">How to Get Mortgage Pre-Approval in Knoxville</a></li>
-<li><a href="page03-leaky-faucet.html">How to Fix a Leaky Faucet in 30 Minutes (No Plumber Needed)</a></li>
-<li><a href="page04-hvac-filter.html">How to Change Your HVAC Air Filter (Step-by-Step)</a></li>
-<li><a href="page05-unclog-sink.html">How to Unclog a Sink</a></li>
-<li><a href="page06-electrical.html">How to Fix a Dead Outlet or Tripping Breaker</a></li>
-  </ul>
-</div>
+  <section class="cta-section">
+    <div class="container">
+      <h2>Need a repair, not marketing?</h2>
+      <p>Start with the guides. If the job involves gas, electrical panels, structural work, or a main sewer line, call a licensed pro.</p>
+      <a href="browse.html" class="btn btn-primary">Browse all guides</a>
+    </div>
+  </section>
 </main>
-<footer>Knox Demand — practical home repair and maintenance guides for Knoxville homeowners.</footer>
+
+<footer class="site-footer">
+  <div class="footer-grid">
+    <div class="footer-brand-content">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">🏠</span>
+        <span class="brand-text">
+          <strong>Knox Demand</strong>
+          <span>Homeowner guides</span>
+        </span>
+      </a>
+      <p>Practical home repair and maintenance guides for Knoxville homeowners. Free to read, written for real houses and real budgets.</p>
+    </div>
+    <div class="footer-col">
+      <h4>Guides</h4>
+      <ul>
+        <li><a href="browse.html">Browse all guides</a></li>
+        <li><a href="search.html">Search guides</a></li>
+        <li><a href="glossary.html">Glossary</a></li>
+        <li><a href="page01-afford.html">Buying &amp; selling</a></li>
+        <li><a href="page09-hvac-system.html">HVAC &amp; climate</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h4>Knox Demand</h4>
+      <ul>
+        <li><a href="about.html">About us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="privacy.html">Privacy policy</a></li>
+        <li><a href="terms.html">Terms of service</a></li>
+        <li><a href="business.html">For Business</a></li>
+      </ul>
+    </div>
+    <div class="footer-col footer-newsletter">
+      <h4>Stay updated</h4>
+      <p>Get a short note when a new guide is posted.</p>
+      <form class="newsletter-form" onsubmit="alert('Thanks — this demo form does not collect emails yet.'); return false;">
+        <input type="email" placeholder="Your email" aria-label="Your email" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Knox Demand. All rights reserved.</span>
+    <span>Made in Knoxville, TN · <a href="business.html" style="color:#9fb0bd">For Business</a></span>
+  </div>
+</footer>
 </body>
 </html>

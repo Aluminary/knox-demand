@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="Illustration of a Knoxville home with a repair wrench">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#eef4fa"/>
+      <stop offset="0.55" stop-color="#f7f3ea"/>
+      <stop offset="1" stop-color="#e8f2e8"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f06a22"/>
+      <stop offset="1" stop-color="#d94a0c"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a5d88"/>
+      <stop offset="1" stop-color="#1f4e79"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" rx="28" fill="url(#bg)"/>
+
+  <!-- sun -->
+  <circle cx="735" cy="145" r="96" fill="#E8560F" opacity="0.12"/>
+  <circle cx="735" cy="145" r="62" fill="#E8560F" opacity="0.9"/>
+
+  <!-- ground -->
+  <rect x="120" y="520" width="660" height="18" rx="9" fill="#c9d6df"/>
+  <rect x="190" y="548" width="180" height="12" rx="6" fill="#b9c7d1"/>
+  <rect x="560" y="548" width="150" height="12" rx="6" fill="#b9c7d1"/>
+
+  <!-- chimney -->
+  <rect x="640" y="245" width="40" height="95" fill="#173a58"/>
+  <rect x="628" y="232" width="64" height="20" rx="5" fill="#17181a"/>
+
+  <!-- house -->
+  <path d="M185 365 L185 485 L715 485 L715 365 Z" fill="url(#body)"/>
+  <path d="M145 375 L450 185 L755 375 Z" fill="url(#roof)"/>
+  <path d="M180 360 L450 210 L720 360" fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="10" stroke-linejoin="round"/>
+
+  <!-- door -->
+  <rect x="390" y="390" width="120" height="155" rx="10" fill="#2e7d32"/>
+  <rect x="402" y="402" width="96" height="131" rx="7" fill="none" stroke="#ffffff" stroke-opacity="0.28" stroke-width="3"/>
+  <circle cx="490" cy="470" r="7" fill="#f7f3ea"/>
+
+  <!-- left window -->
+  <rect x="255" y="400" width="105" height="105" rx="10" fill="#ffffff"/>
+  <path d="M307.5 400 V505 M255 452.5 H360" stroke="#1f4e79" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- right window -->
+  <rect x="540" y="400" width="105" height="105" rx="10" fill="#ffffff"/>
+  <path d="M592.5 400 V505 M540 452.5 H645" stroke="#1f4e79" stroke-width="9" stroke-linecap="round"/>
+
+  <!-- wrench -->
+  <g transform="translate(650 360) rotate(-25)">
+    <path d="M18 8 C34 8 46 20 46 36 C46 46 41 54 34 58 L8 70 C2 74 -2 70 -2 64 L10 46 C14 40 18 36 18 28 Z" fill="#17181a"/>
+    <circle cx="36" cy="36" r="12" fill="#f7f3ea"/>
+  </g>
+
+  <!-- little plant -->
+  <g transform="translate(792 430) scale(.9)">
+    <path d="M0 70 V30" stroke="#1f4e79" stroke-width="7" stroke-linecap="round"/>
+    <path d="M0 45 C-35 20 -45 -10 -20 -22 C5 -32 25 -10 0 10 Z" fill="#2e7d32"/>
+    <path d="M0 30 C35 5 45 -25 20 -35 C-5 -45 -30 -25 -15 -5 Z" fill="#1f5e2a"/>
+  </g>
+</svg>
