@@ -1233,6 +1233,22 @@
    "description": "Read the Knox Demand privacy policy: what we collect, how we use it, and how we keep your information safe.",
    "keywords": [],
    "body_keywords": []
+  },
+  {
+   "id": 36,
+   "title": "Terms of Use | Knox Demand",
+   "slug": "terms.html",
+   "description": "Terms of use for Knox Demand home guides: what the site is for, how to use the information, affiliate links, and limits of liability.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 37,
+   "title": "Contact | Knox Demand",
+   "slug": "contact.html",
+   "description": "Contact Knox Demand with questions, corrections, or repair estimates for Knoxville homeowners.",
+   "keywords": [],
+   "body_keywords": []
   }
  ]
 }
