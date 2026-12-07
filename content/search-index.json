@@ -1500,6 +1500,62 @@
   {
    "slug": "page98_doors-doors-repair-services.html",
    "title": "Home Doors Repair — Knox Demand Guide"
+  },
+  {
+   "id": 29,
+   "title": "About Knox Demand | Homeowner Guides &amp; Maintenance",
+   "slug": "about.html",
+   "description": "Meet the neighbors behind Knox Demand. We fix our own old houses so you do not have to learn the hard way.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 30,
+   "title": "Glossary | Knox Demand",
+   "slug": "glossary.html",
+   "description": "Knox Demand Glossary - A visual dictionary of home repair terms with pictures. Learn what each term means and see what it looks like.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 31,
+   "title": "How to Fix Plumbing Repair in 30 Minutes (No Pro Needed)",
+   "slug": "page05-unclog-sink.html",
+   "description": "Step-by-step guide to plumbing repair repair. Diagnose the problem, fix it safely, and know when to call a pro. Real steps, parts, and costs for homeowners.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 32,
+   "title": "How to Fix a Tripped Circuit Breaker | Knox Demand",
+   "slug": "page08-electrical.html",
+   "description": "A tripped breaker is your home protecting you. Learn why it trips, how to reset it safely, what to check, and when a trip means call an electrician.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 33,
+   "title": "The Story of My Home: How Small Repairs Added Up to a Better Place to Live",
+   "slug": "page500-story-home-journey.html",
+   "description": "A real home repair story from a Knoxville homeowner: how small fixes added up to a better place to live, with practical lessons on tackling projects one at a time.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 34,
+   "title": "From Leaky Pipes to Lush Lawns: My Home Repair and Planting Journey",
+   "slug": "page501-story-home-fixes-planting.html",
+   "description": "A real home repair and planting story from a Knoxville homeowner: fixing leaks first, then improving the yard, with practical lessons on working in stages.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 35,
+   "title": "Privacy Policy | Knox Demand",
+   "slug": "privacy.html",
+   "description": "Read the Knox Demand privacy policy: what we collect, how we use it, and how we keep your information safe.",
+   "keywords": [],
+   "body_keywords": []
   }
  ]
 }
