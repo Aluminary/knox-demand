@@ -17,16 +17,16 @@
   },
   {
    "id": 1,
-   "title": "How Much House Can I Afford in Knoxville? (2026 Guide)",
+   "title": "How Much House Can I Afford? — Complete Guide | Knox Demand",
    "slug": "page01-afford.html",
-   "description": "Figure out what you can afford to buy in Knoxville. We give you the numbers, the debt rules, and a worksheet to work through before you call a lender.",
+   "description": "The biggest mistake we see is buyers falling for the biggest house the bank says they can get. Banks will happily lend you more than you should carry, and",
    "keywords": "how much house can I afford, mortgage affordability, home buying budget, 28/36 rule, mortgage pre-approval"
   },
   {
    "id": 22,
    "title": "How to Get Mortgage Pre-Approval in Knoxville | Knox Demand",
    "slug": "page02-preapproval.html",
-   "description": "How mortgage pre-approval works in Knoxville: what documents to gather, how long it takes, what it costs, and how to use the letter when you make an offer.",
+   "description": "A pre-approval is a lender's written estimate of how much it may lend you, based on a review of your income, assets, debts, and credit. It is not a promise",
    "keywords": [
     "mortgage pre-approval",
     "how to get pre-approved",
@@ -57,23 +57,23 @@
   },
   {
    "id": 3,
-   "title": "Fix a Leaky Faucet: Steps, Cost & DIY Guide | Knox Demand",
+   "title": "How to Fix a Leaky Faucet — Complete Guide | Knox Demand",
    "slug": "page03-leaky-faucet.html",
-   "description": "Find the leak first, match your faucet type, and replace the cartridge, washer, or O-ring. Steps, parts, costs, and when to replace the fixture. Quick plan.",
+   "description": "Find the leak first: spout, base, or under the sink. Then match the faucet type and replace the cartridge/washer/O-ring — or replace the faucet if the body",
    "keywords": "fix leaky faucet, kitchen faucet repair, replace washer, faucet cartridge, leaky faucet fix"
   },
   {
    "id": 4,
-   "title": "How to Change Your HVAC Air Filter (Step-by-Step)",
+   "title": "How to Change Your HVAC Air Filter | Home Repair Guide",
    "slug": "page04-hvac-filter.html",
-   "description": "A plain-English guide to changing your HVAC air filter: what size you need, how often to do it, and why it matters for airflow and your energy bill.",
+   "description": "If you buy nothing else from this site, buy this: changing your HVAC air filter is the single cheapest thing you can do to keep your system running without",
    "keywords": "change HVAC air filter, replace air filter, hvac maintenance, filter replacement, ac filter"
   },
   {
    "id": 23,
-   "title": "How to Fix a Dead Outlet or Tripping Breaker | Knox Demand",
+   "title": "How to Fix a Dead Outlet or a Tripping Breaker | Knox Demand",
    "slug": "page06-electrical.html",
-   "description": "Find out why an outlet is dead or a breaker keeps tripping, test power safely, and know the electrical jobs that need a licensed electrician. Start at the panel.",
+   "description": "Most dead outlets are a tripped breaker, a GFCI that lost power, or a loose connection. Start with the panel and the breaker that controls the area — do not",
    "keywords": [
     "dead outlet",
     "tripping breaker",
@@ -103,16 +103,16 @@
   },
   {
    "id": 8,
-   "title": "How Your HVAC System Actually Works (Plain English)",
+   "title": "How Your HVAC System Works — Complete Guide | Knox Demand",
    "slug": "page09-hvac-system.html",
-   "description": "A plain-English guide to how your furnace, AC, and thermostat work together. Learn what is normal, what is not, and when to call a pro.",
+   "description": "Your HVAC system is the heart of your house. It keeps you alive in the sense that it keeps you at a livable temperature. But most homeowners have only a",
    "keywords": "hvac maintenance, hvac tune up, hvac system maintenance, furnace maintenance, ac maintenance"
   },
   {
    "id": 24,
-   "title": "How to Repair a Roof Leak and Clean Gutters | Knox Demand",
+   "title": "How to Repair a Roof Leak and Clean the | Knox Demand",
    "slug": "page10-roof-gut.html",
-   "description": "Find a roof leak from the attic, clear gutters and downspouts, and make minor repairs safely. Costs included, plus the jobs that need a roofer. Safety first.",
+   "description": "Most leaks trace back to a failed seal, a clogged gutter that overflows, or damaged flashing. You can do a lot of the diagnosis from the ground and the",
    "keywords": [
     "roof leak",
     "gutter cleaning",
@@ -141,44 +141,44 @@
   },
   {
    "id": 10,
-   "title": "How to Fix Common Lawn Problems | Knox Demand",
+   "title": "How to Fix Common Lawn Problems — Step-by-Step | Knox Demand",
    "slug": "page11-lawn.html",
-   "description": "Diagnose bare patches, brown spots, and slow-growing grass, then fix watering, mowing, compaction, and feeding without guessing.",
+   "description": "Most lawn problems come down to water, mowing height, soil compaction, or feeding. Match the fix to the symptom, change one thing at a time, and give it a",
    "keywords": "lawn care, lawn maintenance, mow lawn, water lawn, grass care"
   },
   {
    "id": 11,
-   "title": "How to Handle 12 Common Home Pests | Knox Demand",
+   "title": "How to Handle 12 Common Home Pests | Home Repair Guide",
    "slug": "page12-pests.html",
-   "description": "Practical guide to 12 common home pests — rodents, ants, wasps, spiders, mosquitoes and more. Identify them, remove them safely, and keep them from coming back.",
+   "description": "Call a licensed pest control pro if you see termites, have a bedbug infestation, face wasps near high-traffic areas, or can't identify the problem. DIY",
    "keywords": "pest control, deal with pests, pests in house, rodents, ants, wasps, mosquitoes, wildlife"
   },
   {
    "id": 12,
-   "title": "Home Safety Checklist: 45 Things to Check This Weekend",
+   "title": "Home Safety Checklist — Complete Guide | Knox Demand",
    "slug": "page13-safety.html",
-   "description": "A practical two-minute walkthrough of the things that keep your house safe: detectors, locks, shutoff valves, and emergency basics.",
+   "description": "Safety is not about having expensive gear. It is about knowing where the important things are and checking them occasionally. Most of the time you will not",
    "keywords": "smoke detector, carbon monoxide detector, test detector, replace smoke detector, home safety"
   },
   {
    "id": 14,
-   "title": "Home Maintenance Checklist | Knox Demand",
+   "title": "Home Maintenance Checklist — Complete Guide | Knox Demand",
    "slug": "page15-checklist.html",
-   "description": "A practical home maintenance checklist by system and season: HVAC, plumbing, roof, appliances, and exterior tasks with frequency.",
+   "description": "Use this as a seasonal checklist: monthly filters/leaks, seasonal heating/cooling and exterior tasks, and annual inspections. Adjust to your home and More detai",
    "keywords": "home maintenance checklist, home maintenance, home care, seasonal maintenance"
   },
   {
    "id": 16,
-   "title": "How to Fix a Bathroom Sink Leak (No Plumber Needed)",
+   "title": "How to Fix a Bathroom Sink Leak — Step-by-Step | Knox Demand",
    "slug": "page17-bathroom-sink.html",
-   "description": "A step-by-step guide to fixing a bathroom sink leak: find the source, what tools you need, and how to replace a supply line or faucet.",
+   "description": "A leaking bathroom sink is one of the most common and most fixable things in a house. The good news: most sink leaks are caused by a few specific problems,",
    "keywords": "fix clogged bathroom sink, clogged sink, bathroom sink drain"
   },
   {
    "id": 18,
-   "title": "How to Get Rid of Bed Bugs | Knox Demand",
+   "title": "How to Get Rid of Bed Bugs — Complete Guide | Knox Demand",
    "slug": "page19-bed-bug-bites.html",
-   "description": "Bed bug bites, how to confirm an infestation, what to wash and treat, and when to call a professional. Practical Knoxville steps, no foggers. Step by step.",
+   "description": "Bed bugs feed on blood and often leave bites in lines or clusters. Confirm them by inspecting seams and cracks, then clean and heat-treat what you can, and",
    "keywords": "bed bugs, bed bug bites, bed bug treatment, how to get rid of bed bugs, bed bug bites, bed bugs, knoxville, tennessee",
    "body_keywords": [
     "bed bugs",
@@ -192,9 +192,9 @@
   },
   {
    "id": 26,
-   "title": "How to Convert a Crib to a Toddler Bed | Knox Demand",
+   "title": "How to Convert a Crib or Twin Mattress to a Toddler | Knox D",
    "slug": "page20-toddler-bed.html",
-   "description": "Turn a crib or twin mattress into a safe toddler bed: readiness, conversion kit parts, assembly, height, guardrails, and safety checks. Safety checks included.",
+   "description": "Most children are ready somewhere between 18 months and 3 years, or when they outgrow the crib's height and weight limits. A conversion kit keeps the More detai",
    "keywords": [
     "toddler bed",
     "crib conversion",
@@ -223,7 +223,7 @@
    "id": 27,
    "title": "How to Choose the Right Mattress Size | Knox Demand",
    "slug": "page21-mattress.html",
-   "description": "A plain guide to mattress sizes, room minimums, and how to pick a bed that fits your space, your partner, and your sleep style. Sizes, room fit, costs.",
+   "description": "Size is about more than length: it is about room fit, space for two, and how you sleep. Queen is the default for most adults; king if you want more room;",
    "keywords": [
     "mattress sizes",
     "mattress size guide",
@@ -252,9 +252,9 @@
   },
   {
    "id": 25,
-   "title": "How to Build a Raised Garden Bed (Full Guide) | Knox Demand",
+   "title": "How to Build a Raised Garden Bed | Home Repair Guide",
    "slug": "page19-garden-bed.html",
-   "description": "Build a raised bed that drains and lasts: the right size, safe materials, soil mix, assembly steps, and a realistic cost for a Knoxville yard. Size, soil, cost.",
+   "description": "A 4-foot-wide, 6-to-8-foot-long bed that is 10–12 inches deep fits most vegetables and is easy to reach from both sides. Use rot-resistant wood, keep More detai",
    "keywords": [
     "raised garden bed",
     "build a raised bed",
@@ -284,7 +284,7 @@
    "slug": "page100_home-repair-home-repairs.html",
    "title": "Home Repair: How to Plan a Job You Can Finish | Knox Demand",
    "id": 28,
-   "description": "A simple plan for any home repair: define the problem, set a budget, gather tools, sequence the work, and know when to call a pro. A practical, hands-on plan.",
+   "description": "Most failed repairs fail at the planning stage, not the screwdriver stage. If you can name the problem, the finished result, the budget, and the shutoff,",
    "keywords": [
     "home repair",
     "repair planning",
@@ -311,198 +311,198 @@
   },
   {
    "slug": "page102_siding-siding-repair.html",
-   "title": "How to Repair Siding | Knox Demand",
-   "description": "Loose, cracked, or rotten siding? Work through the panel, fasteners, and caulk, and know when rot or a full re-side needs a pro."
+   "title": "How to Repair Siding — Complete Guide | Knox Demand",
+   "description": "Most siding problems are loose panels, cracked vinyl, caulk failure, or rot behind the panel. Repair the local area first; widespread rot or a full re-side"
   },
   {
    "slug": "page122_deck-deck-repair.html",
-   "title": "How to Repair a Deck | Knox Demand",
-   "description": "Loose boards, a wobbly railing, or rot on a deck? Check fasteners, joists, and flashing, and know when structural repair needs a pro."
+   "title": "How to Repair a Deck — Complete Guide | Knox Demand",
+   "description": "Most deck issues are loose fasteners, rotted boards/railings, or failed flashing. Repair local rot and hardware first; structural or footing problems need a"
   },
   {
    "slug": "page124_hearing-hearing-repair.html",
-   "title": "How to Repair a Hearing Aid | Knox Demand",
-   "description": "Hearing aid whistling, quiet, or not working? Check batteries, wax, feedback, and pairing first, and know when a hearing professional is needed."
+   "title": "How to Repair a Hearing Aid — Complete Guide | Knox Demand",
+   "description": "Most hearing aid issues are batteries, wax, feedback, or pairing. Try the safe fixes first; internal repairs and fitting changes need a hearing More detail insi"
   },
   {
    "slug": "page134_storage-storage-repair.html",
-   "title": "How to Repair Storage | Knox Demand",
-   "description": "Sagging shelves, a wobbly storage unit, or a damaged garage cabinet? Anchor it, replace hardware, and know when a unit needs replacing."
+   "title": "How to Repair Storage — Complete Guide | Knox Demand",
+   "description": "Most storage problems are sagging shelves, loose hardware, or a unit not anchored to the wall. Fix the support and anchor it; replace badly damaged units."
   },
   {
    "slug": "page144_footwear-footwear-repair.html",
-   "title": "How to Repair Shoes and Boots | Knox Demand",
-   "description": "Fix common shoe and boot problems: soles, heels, stitching, and straps — and know when a cobbler is the better call."
+   "title": "How to Repair Shoes and Boots — Complete Guide | Knox Demand",
+   "description": "Most footwear repairs are soles, heels, seams, or straps. Simple stitching/strap fixes are DIY; sole replacement and structural repairs need a cobbler. Big,"
   },
   {
    "slug": "page146_appliances-appliance-repair-guide.html",
    "title": "How to Repair Common Home Appliances | Knox Demand",
-   "description": "The checks that save an appliance service call: power, supplies, filters, and error codes for washers, fridges, dryers, and ovens — plus repair vs replace."
+   "description": "Most appliance problems start with power, a supply, a clogged filter, or a worn part. Check the simple causes first, read the error code, and decide whether"
   },
   {
    "slug": "page154_clothing-clothing-repair.html",
-   "title": "How to Repair Clothing | Knox Demand",
-   "description": "Torn seam, broken zipper, or loose button? Try the safe fixes first, and know when a tailor or repair shop is the better call."
+   "title": "How to Repair Clothing — Complete Guide | Knox Demand",
+   "description": "Most clothing issues are seams, zippers, buttons, or hems. Simple stitches and button fixes are DIY; zipper replacement and tailored work need a shop. Big,"
   },
   {
    "slug": "page162_dryer-dryer-repair.html",
-   "title": "How to Repair a Clothes Dryer | Knox Demand",
-   "description": "Dryer not heating, tumbling, or venting? Check the lint filter, vent, power, and thermal fuse, and know when a repair tech is needed."
+   "title": "How to Repair a Clothes Dryer — Complete Guide | Knox Demand",
+   "description": "Most dryer problems are lint blockage, a vent issue, power, or a failed thermal fuse/heating element. Clear airflow first; gas and sealed components need a"
   },
   {
    "slug": "page164_watch-watch-repair.html",
-   "title": "How to Repair a Watch | Knox Demand",
-   "description": "Watch not keeping time, stopped, or screen issues? Check the battery, strap, and settings, and know when a watchmaker or module replacement is needed."
+   "title": "How to Repair a Watch — Complete Guide | Knox Demand",
+   "description": "Most watch issues are the battery, strap, crown, or settings. Quartz battery swaps are easy; mechanical service and module replacement need a watchmaker."
   },
   {
    "slug": "page184_optical-optical-repair.html",
-   "title": "How to Repair Eyeglasses | Knox Demand",
-   "description": "Slipped frames, loose hinges, or scratched lenses? Try the safe adjustments first, and know when an optician should replace or repair the lenses."
+   "title": "How to Repair Eyeglasses — Complete Guide | Knox Demand",
+   "description": "Most eyewear issues are loose hinges/frames, worn nose pads, or a cracked lens. Adjustments and nose pads are often DIY; lens replacement needs an optician."
   },
   {
    "slug": "page194_refrigerator-refrigerator-repair-guide.html",
-   "title": "How to Repair a Refrigerator | Knox Demand",
-   "description": "Not cooling, frost, noise, or leaks? Work through the checks that matter: thermostat, coils, fan, door seal, and when a sealed-system repair is not DIY."
+   "title": "How to Repair a Refrigerator — Complete Guide | Knox Demand",
+   "description": "Most refrigerator problems are airflow, temperature control, or a door seal issue. Check the simple causes first, but do not open the sealed refrigerant"
   },
   {
    "slug": "page202_oven-oven-repair.html",
-   "title": "How to Repair an Oven | Knox Demand",
-   "description": "Oven not heating, uneven bakes, or a broken door? Check power, elements, igniter, and temperature settings, and know when to call a pro."
+   "title": "How to Repair an Oven — Complete Guide | Knox Demand",
+   "description": "Most oven heating problems are a blown element, a bad igniter, a fuse, or a thermostat/control issue. Unplug or shut off the breaker first; gas and sealed"
   },
   {
    "slug": "page204_jewelry-jewelry-repair.html",
-   "title": "How to Repair Jewelry | Knox Demand",
-   "description": "Loose stone, broken clasp, or tarnished jewelry? Try the safe fixes first, and know when a jeweler should do the work."
+   "title": "How to Repair Jewelry — Complete Guide | Knox Demand",
+   "description": "Most jewelry issues are a loose stone, worn clasp, tarnish, or sizing. Simple fixes can be DIY; stone setting, sizing, and delicate metals need a jeweler."
   },
   {
    "slug": "page222_sink-sink-repair.html",
-   "title": "How to Repair a Sink Faucet | Knox Demand",
-   "description": "Dripping, leaking, or loose sink faucet? Work through the cartridge, O-rings, and connections, and know when to replace the whole faucet."
+   "title": "How to Repair a Sink Faucet — Complete Guide | Knox Demand",
+   "description": "Most faucet leaks are a worn cartridge, O-ring, or a loose connection. Identify the faucet type, shut off the supply, and replace the part — or replace the"
   },
   {
    "slug": "page242_toilet-toilet-repair.html",
-   "title": "How to Repair a Toilet | Knox Demand",
-   "description": "Running toilet, weak flush, or leaks? Work through the flapper, fill valve, chain, and base — plus when a pro is the right call."
+   "title": "How to Repair a Toilet — Complete Guide | Knox Demand",
+   "description": "Most toilet problems are the flapper, fill valve, chain, or a loose connection. Start there; replace parts rather than chasing leaks, and stop if the supply"
   },
   {
    "slug": "page244_computer-computer-repair.html",
-   "title": "How to Repair a Computer | Knox Demand",
-   "description": "Slow, crashing, or won't boot? Back up first, check power/heat/storage, and know when hardware repair or replacement makes sense."
+   "title": "How to Repair a Computer — Complete Guide | Knox Demand",
+   "description": "Most computer issues are power, heat, storage, software, or malware. Back up first; clean/dust and swap SSD/RAM are often DIY, while board-level repair"
   },
   {
    "slug": "page264_mobile-mobile-repair.html",
-   "title": "How to Repair a Mobile Device | Knox Demand",
-   "description": "Phone or tablet not charging, screen, or battery? Try the safe fixes, back up first, and know when a repair shop or replacement makes sense."
+   "title": "How to Repair a Mobile Device — Complete Guide | Knox Demand",
+   "description": "Most mobile issues are battery, charging port, screen, or water damage. Back up first; battery/screen are often DIY-friendly, board-level repair needs a"
   },
   {
    "slug": "page284_phone-phone-repair.html",
-   "title": "How to Repair a Phone | Knox Demand",
-   "description": "Cracked screen, dead battery, or charging issues? Try the safe fixes first, and know when to back up and take it to a repair shop."
+   "title": "How to Repair a Phone — Complete Guide | Knox Demand",
+   "description": "Most phone issues are screen, battery, charging port, or water damage. Back up first; screen and battery are often DIY-friendly, while board-level repair"
   },
   {
    "slug": "page302_chimney-chimney-repair.html",
-   "title": "How to Repair a Chimney | Knox Demand",
-   "description": "Chimney smoking, weak draft, or a blocked flue? Check the cap, liner, and creosote, and know when a sweep or mason is required."
+   "title": "How to Repair a Chimney — Complete Guide | Knox Demand",
+   "description": "Chimney problems are usually draft, blockage, creosote, or cap/liner damage. Cleaning and inspection are the first steps; structural or liner work needs a"
   },
   {
    "slug": "page304_camera-camera-repair.html",
-   "title": "How to Repair a Security Camera | Knox Demand",
-   "description": "Camera offline, blurry, or not recording? Check power, wifi, SD card, and settings first, and know when a camera or DVR job needs a pro."
+   "title": "How to Repair a Security Camera — Step-by-Step | Knox Demand",
+   "description": "Most camera problems are power, network, storage, or focus. Check the basics first; sealed lenses, antennas, and DVR/NVR work usually need a technician."
   },
   {
    "slug": "page31_hvac-heat-pump-repair.html",
-   "title": "How to Repair a Heat Pump | Knox Demand",
-   "description": "Heat pump not heating or cooling, icing, or odd sounds? Check airflow, thermostat, and defrost behavior, and know when to call a tech."
+   "title": "How to Repair a Heat Pump — Complete Guide | Knox Demand",
+   "description": "Heat pump issues are often airflow, a dirty filter, thermostat settings, defrost cycling, or a refrigerant/component fault. Check the simple causes first;"
   },
   {
    "slug": "page322_garbage-garbage-repair.html",
-   "title": "How to Repair a Garbage Disposal | Knox Demand",
-   "description": "Garbage disposal jammed, leaking, or not running? Turn off power, clear the obstruction, reset, and check the flange/parts — and when to replace."
+   "title": "How to Repair a Garbage Disposal | Home Repair Guide",
+   "description": "Most disposals are jammed, leaking at the flange, or have a tripped breaker/reset. Turn off power, clear the jam, reset, and check the flange/connections;"
   },
   {
    "slug": "page33_hvac-duct-repair.html",
-   "title": "How to Fix HVAC Ducts and Air Flow | Knox Demand",
-   "description": "Some rooms cold or dusty? Check airflow, seal accessible duct joints with mastic, insulate runs, and know when ductwork needs a pro."
+   "title": "How to Fix HVAC Duct Work and Poor Air Flow | Knox Demand",
+   "description": "Poor airflow is often blocked vents, a dirty coil, or leaky ducts. Check the simple causes first, seal accessible joints with mastic, and call a pro for"
   },
   {
    "slug": "page34_fireplace-fireplace-repair.html",
-   "title": "How to Repair a Fireplace | Knox Demand",
-   "description": "Fireplace smoking, weak draft, or a cracked firebox? Check the damper, cap, and clearance, and know when a mason or chimney pro is needed."
+   "title": "How to Repair a Fireplace — Complete Guide | Knox Demand",
+   "description": "Most fireplace issues are draft, damper, cap, or debris. Clean and inspect first; cracked fireboxes, liners, or masonry need a professional. Big, More detail in"
   },
   {
    "slug": "page35_hvac-thermostat-installation.html",
-   "title": "How to Install a Thermostat | Knox Demand",
-   "description": "Installing or replacing a thermostat? Turn off power, match the wires, and set it up safely — and know when a pro is needed."
+   "title": "How to Install a Thermostat — Complete Guide | Knox Demand",
+   "description": "Most thermostat swaps are DIY if you turn off power and match the wires. Smart thermostats may need a C-wire or professional configuration. Big, established"
   },
   {
    "slug": "page36_hvac-furnace-repair.html",
-   "title": "How to Repair a Furnace | Knox Demand",
-   "description": "No heat, strange noise, or repeated igniter failures? Work through the safe checks, and know when a gas furnace job needs a licensed tech."
+   "title": "How to Repair a Furnace — Complete Guide | Knox Demand",
+   "description": "Most furnace complaints are airflow, a dirty filter, a thermostat issue, or a failed igniter/flame sensor. Gas and heat-exchanger work is not DIY — More detail "
   },
   {
    "slug": "page37_hvac-air-filter-replacement.html",
-   "title": "How to Change an Air Filter | Knox Demand",
-   "description": "How to change your HVAC air filter: find it, get the right size/MERV, and set a replacement schedule that fits your home."
+   "title": "How to Change an Air Filter — Complete Guide | Knox Demand",
+   "description": "Changing an air filter is simple: turn the system off, note the size, slide in the new filter with the airflow arrow correct, and set a schedule based on"
   },
   {
    "slug": "page39_hvac-vent-cleaning.html",
-   "title": "How to Clean Vents and Ducts | Knox Demand",
-   "description": "Dusty vents, weak airflow, or musty ducts? Check registers and filters first, and know when duct cleaning or a pro is warranted."
+   "title": "How to Clean Vents and Ducts — Complete Guide | Knox Demand",
+   "description": "Most vent problems are dust in the registers or a clogged filter. Clean accessible registers/vents first; duct cleaning is not a fix for every airflow"
   },
   {
    "slug": "page40_hvac-ac-repair.html",
-   "title": "How to Repair an Air Conditioner | Knox Demand",
-   "description": "AC not cooling, icing, or strange noises? Check airflow, filters, and refrigerant signs, and know when a sealed-system tech is required."
+   "title": "How to Repair an Air Conditioner | Home Repair Guide",
+   "description": "Most AC problems are airflow, a dirty filter, a bad thermostat, or a refrigerant/component fault. Check the simple causes first, but do not handle More detail i"
   },
   {
    "slug": "page41_hvac-heat-recovery-ventilator.html",
-   "title": "How to Maintain an HRV Ventilator | Knox Demand",
-   "description": "How a heat recovery ventilator brings in fresh air, the filter and core maintenance it needs, and when to call a technician."
+   "title": "How to Maintain an HRV (Heat Recovery | Knox Demand",
+   "description": "An HRV brings in fresh air while recovering heat from outgoing air. Keep it working by changing filters on schedule, cleaning the core and drain, and More detai"
   },
   {
    "slug": "page54_pool-pool-repair.html",
-   "title": "How to Repair a Pool | Knox Demand",
-   "description": "Pool not circulating, leaking, or losing pressure? Check the pump, filter, valves, and water level, and know when a pool tech is needed."
+   "title": "How to Repair a Pool — Complete Guide | Knox Demand",
+   "description": "Most pool problems are circulation, pressure, or water level. Check the pump, filter, valves, and leaks first; chemical and structural work needs a More detail "
   },
   {
    "slug": "page56_hvac-water-heater-repair.html",
-   "title": "How to Repair a Water Heater | Knox Demand",
-   "description": "Water heater not heating, leaking, or making noise? Check power/energy, thermostat, pilot/igniter, and the T&P valve, and know when to call a pro."
+   "title": "How to Repair a Water Heater — Complete Guide | Knox Demand",
+   "description": "Most water heater problems are power, a failed heating element/thermometer, sediment, or a leaking valve. Check the simple causes first; gas, electrical,"
   },
   {
    "slug": "page58_hvac-garage-repair.html",
-   "title": "How to Repair a Garage Door | Knox Demand",
-   "description": "Garage door off track, opener not working, or a noisy door? Check the tracks, springs, sensors, and opener — and know when to call a pro."
+   "title": "How to Repair a Garage Door — Complete Guide | Knox Demand",
+   "description": "Most garage door issues are sensors, tracks, rollers, springs, or the opener. Do the safe checks yourself; springs and cables are dangerous — call a pro."
   },
   {
    "slug": "page59_service-plumbing-services.html",
-   "title": "Plumbing Services: What to Expect | Knox Demand",
-   "description": "What Knoxville plumbing services cover, how to choose a plumber, typical costs, and which jobs are worth DIY versus calling a pro."
+   "title": "Plumbing Services: What to Expect | Home Repair Guide",
+   "description": "Plumbing services cover leaks, clogs, drains, water heaters, and installations. Choose a licensed, insured plumber, get a written quote, and know which"
   },
   {
    "slug": "page60_hvac-security-system.html",
-   "title": "Home Security System Fixes | Knox Demand",
-   "description": "Troubleshoot false alarms, dead sensors, and connectivity problems in a home security system, and learn when to call the installer. A simple diagnostic order."
+   "title": "How to Fix a Home Security System Problem | Knox Demand",
+   "description": "Most security problems are false alarms from sensor placement or dirt, low batteries, or a lost connection. Check the panel or app for the zone, replace"
   },
   {
    "slug": "page62_hvac-energy-repair.html",
-   "title": "Reduce HVAC Energy Use | Knox Demand",
-   "description": "High HVAC bills often mean filters, airflow, ducts, or a thermostat issue. Check in order, then decide whether you need a tune-up or pro."
+   "title": "How to Reduce HVAC Energy Use and Fix Common | Knox Demand",
+   "description": "A big jump in HVAC use is often a dirty filter, closed vents, leaky ducts, a bad thermostat setting, or low refrigerant. Check in that order, then book a"
   },
   {
    "slug": "page62_lighting-lighting-repair.html",
-   "title": "How to Repair Lighting | Knox Demand",
-   "description": "Flickering light, dead fixture, or a faulty switch? Check bulbs, power, and connections first, and know when to call an electrician."
+   "title": "How to Repair Lighting — Complete Guide | Knox Demand",
+   "description": "Most lighting issues are a bad bulb, loose connection, switch/plate, or fixture. Turn off power first; wiring or panel work needs an electrician. Big,"
   },
   {
    "slug": "page62_windows-windows-repair.html",
-   "title": "How to Repair Windows | Knox Demand",
-   "description": "Drafty, sticking, or fogged windows? Check seals, hinges, and tracks, and know when glass or frame work needs a pro."
+   "title": "How to Repair Windows — Complete Guide | Knox Demand",
+   "description": "Most window problems are seals, hinges, tracks, or lubrication. Fogged panes usually mean a failed sealed unit and often need replacement, not a patch. Big,"
   },
   {
    "slug": "page82_doors-doors-repair.html",
-   "title": "How to Repair a Door | Knox Demand",
-   "description": "Squeaky, sticky, or misaligned door? Adjust hinges, tighten screws, clear the path, and fix the strike plate — plus when a door needs replacing."
+   "title": "How to Repair a Door — Complete Guide | Knox Demand",
+   "description": "Most door problems are loose hinges, a misaligned strike plate, or swelling. Adjust the hinges and strike plate first; replace the door only if the frame or"
   },
   {
    "id": 29,
@@ -522,25 +522,25 @@
   },
   {
    "id": 31,
-   "title": "How to Unclog a Sink | Knox Demand",
+   "title": "How to Unclog a Sink — Complete Guide | Knox Demand",
    "slug": "page05-unclog-sink.html",
-   "description": "Slow or standing water in a sink? Clear the stopper, plunge, clean the trap, and snake the drain — plus when a recurring clog means a pro.",
+   "description": "Most sink clogs are grease, hair, or soap scum close to the drain. Start with the stopper and a plunger, then clean the trap, and use a drain snake only as",
    "keywords": [],
    "body_keywords": []
   },
   {
    "id": 33,
-   "title": "The Story of My Home: How Small Repairs Added Up to a Better Place to Live",
+   "title": "The Story of My Home: How Small Repairs Added Up to | Knox D",
    "slug": "page500-story-home-journey.html",
-   "description": "A real home repair story from a Knoxville homeowner: how small fixes added up to a better place to live, with practical lessons on tackling projects one at a time.",
+   "description": "When I bought my house, the to-do list felt endless. A dripping faucet here, a sticking door there, and a few small things that had been put off for years.",
    "keywords": [],
    "body_keywords": []
   },
   {
    "id": 34,
-   "title": "From Leaky Pipes to Lush Lawns: My Home Repair and Planting Journey",
+   "title": "From Leaky Pipes to Lush Lawns: My Home Repair and | Knox De",
    "slug": "page501-story-home-fixes-planting.html",
-   "description": "A real home repair and planting story from a Knoxville homeowner: fixing leaks first, then improving the yard, with practical lessons on working in stages.",
+   "description": "I started with a few leaky pipes and a yard that needed real work. Over time, fixing the house and improving the yard became one project. The plumbing fixes",
    "keywords": [],
    "body_keywords": []
   },
@@ -586,9 +586,9 @@
   },
   {
    "id": 42,
-   "title": "How to Repair a Boiler | Knox Demand",
+   "title": "How to Repair a Boiler — Complete Guide | Knox Demand",
    "slug": "page27_hvac-boiler-repair.html",
-   "description": "No heat, pressure drops, or a boiler that keeps shutting down? Work through the safe checks, and know when a boiler job needs a pro.",
+   "description": "Boiler problems are often pressure, circulation, ignition, or controls. Check the simple items first, but do not open the combustion or gas circuit — that",
    "keywords": [],
    "body_keywords": []
   },
@@ -604,7 +604,7 @@
    "id": 44,
    "title": "How to Fix a Tripped Circuit Breaker | Knox Demand",
    "slug": "page08-electrical.html",
-   "description": "A tripped breaker is your home protecting you. Learn why it trips, how to reset it safely, what to check, and when a trip means call an electrician.",
+   "description": "A breaker trips to stop too much current, a short, or a ground fault. Reset it fully to OFF, then back to ON, and test the circuit. If it trips again right",
    "keywords": [],
    "body_keywords": []
   },
@@ -698,9 +698,9 @@
   },
   {
    "id": 56,
-   "title": "Plumbing Repair Tips: 10 Mistakes to Avoid | Knox Demand",
+   "title": "Plumbing Repair Tips: 10 Things Homeowners Get | Knox Demand",
    "slug": "page106_plumbing-repair-plumbing-repair-tips.html",
-   "description": "Ten plumbing repair mistakes that raise costs: ignoring small leaks, wrong parts, skipping the diagnostic, and more — with how to avoid each one.",
+   "description": "Most plumbing repair blowups come from small decisions: ignoring a drip, forcing a valve, buying the wrong part, or skipping the diagnosis. These ten tips",
    "keywords": [],
    "body_keywords": []
   },
@@ -762,9 +762,9 @@
   },
   {
    "id": 64,
-   "title": "Plumbing Repair Checklist: Inspect Before You Start | Knox Demand",
+   "title": "Plumbing Repair Checklist: What to Inspect Before | Knox Dem",
    "slug": "page110_plumbing-repair-plumbing-repair-checklist.html",
-   "description": "A pre-repair plumbing checklist: shutoffs, supply lines, drains, water heater, toilet, and under-sink areas to inspect before work begins.",
+   "description": "Walk the house with this checklist before any plumbing repair: find the main shutoff, check supply lines and under-sink areas, test drains, inspect the",
    "keywords": [],
    "body_keywords": []
   },
@@ -890,9 +890,9 @@
   },
   {
    "id": 80,
-   "title": "Plumbing Repair Cost in 2026: Real Ranges | Knox Demand",
+   "title": "How Much Does Plumbing Repair Cost in 2026? | Knox Demand",
    "slug": "page116_plumbing-repair-plumbing-repair-cost.html",
-   "description": "What plumbing repair actually costs in 2026: faucet, drain, water heater, toilet, leak, and repipe ranges, plus Knoxville factors and how to avoid overpaying.",
+   "description": "Plumbing repair ranges from about $150 for a fixture part to $2,000+ for a repipe. Diagnostics often run $75–150 and get credited toward the work. Hidden",
    "keywords": [],
    "body_keywords": []
   },
@@ -1338,9 +1338,9 @@
   },
   {
    "id": 136,
-   "title": "How to Paint a Room | Knox Demand",
+   "title": "How to Paint a Room — Complete Guide | Knox Demand",
    "slug": "page14-paint.html",
-   "description": "Prep, patches, primer, cut-in, and rolling a room without lap marks — plus how much paint to buy and the mistakes that show later.",
+   "description": "A good paint job is mostly prep: clean, patch, sand, prime, and cut in before you roll. Use the right sheen, two thin coats, and let each coat dry properly.",
    "keywords": [],
    "body_keywords": []
   },
@@ -2330,9 +2330,9 @@
   },
   {
    "id": 260,
-   "title": "Sink Tips: 10 Mistakes Homeowners Make | Knox Demand",
+   "title": "Sink Tips: 10 Things Homeowners Get Wrong | Knox Demand",
    "slug": "page226_sink-sink-repair-tips.html",
-   "description": "Ten sink repair mistakes: ignoring drips, wrong faucet parts, skipping the shutoff, overtightening, and more—plus how to avoid each.",
+   "description": "Sink problems usually come from a few habits: ignoring drips, guessing at parts, skipping the shutoff, and over-tightening. These ten tips target those",
    "keywords": [],
    "body_keywords": []
   },
@@ -2354,9 +2354,9 @@
   },
   {
    "id": 263,
-   "title": "Sink Checklist: Inspect Before You Start | Knox Demand",
+   "title": "Sink Checklist: What to Inspect Before You | Knox Demand",
    "slug": "page230_sink-sink-repair-checklist.html",
-   "description": "A pre-repair sink checklist: under-sink moisture, supply lines, drain trap, faucet base, shutoffs, stopper, and disposal connections.",
+   "description": "Walk the sink area before repair: check under the cabinet for moisture, inspect supply lines and the drain trap, test the faucet base and shutoffs, and note",
    "keywords": [],
    "body_keywords": []
   },
@@ -2388,7 +2388,7 @@
    "id": 267,
    "title": "How Much Does Sink Repair Cost in 2026? | Knox Demand",
    "slug": "page236_sink-sink-repair-cost.html",
-   "description": "Sink repair costs in 2026: faucet repair/replacement, drain clogs, P-trap, supply lines, and leak fixes, with ranges and what drives the price.",
+   "description": "Sink repair usually runs $150–600. A faucet part is inexpensive, but drain work, hidden leaks, and full faucet replacement push it toward or above $600.",
    "keywords": [],
    "body_keywords": []
   },
@@ -2426,9 +2426,9 @@
   },
   {
    "id": 272,
-   "title": "Toilet Tips: 10 Mistakes Homeowners Make | Knox Demand",
+   "title": "Toilet Tips: 10 Things Homeowners Get Wrong | Knox Demand",
    "slug": "page246_toilet-toilet-repair-tips.html",
-   "description": "Ten toilet repair mistakes: ignoring running water, wrong flapper, overtightening bolts, skipping the shutoff, and more—plus how to avoid each.",
+   "description": "Toilet repairs go wrong when homeowners ignore a running tank, guess at flappers, overtighten bolts, or skip the shutoff. These ten tips target those More detai",
    "keywords": [],
    "body_keywords": []
   },
@@ -2450,9 +2450,9 @@
   },
   {
    "id": 275,
-   "title": "Toilet Checklist: Inspect Before You Start | Knox Demand",
+   "title": "Toilet Checklist: What to Inspect Before You | Knox Demand",
    "slug": "page250_toilet-toilet-repair-checklist.html",
-   "description": "A pre-repair toilet checklist: tank parts, flapper, fill valve, chain, base leak, supply, bolts, water level, and flush performance.",
+   "description": "Check the toilet tank and base before repair: flapper and chain, fill valve and water level, supply connections, tank bolts, base leaks, and how the toilet",
    "keywords": [],
    "body_keywords": []
   },
@@ -2484,7 +2484,7 @@
    "id": 279,
    "title": "How Much Does Toilet Repair Cost in 2026? | Knox Demand",
    "slug": "page256_toilet-toilet-repair-cost.html",
-   "description": "Toilet repair costs in 2026: flapper, fill valve, chain, base leak/wax ring, and replacement ranges, plus what drives the price.",
+   "description": "Toilet repair usually runs $100–400 for parts and simple fixes. Base leaks/wax ring work and full replacement push it to $400–1,500+. Access and water",
    "keywords": [],
    "body_keywords": []
   },
@@ -2626,9 +2626,9 @@
   },
   {
    "id": 297,
-   "title": "How to Repair Flooring | Knox Demand",
+   "title": "How to Repair Flooring — Complete Guide | Knox Demand",
    "slug": "page282_flooring-flooring-repair.html",
-   "description": "Fix squeaks, loose boards, small plank replacements, and worn areas by material — plus when a subfloor or pro is the real fix.",
+   "description": "Flooring repair depends on the material. Squeaks and loose boards can often be fixed, but water damage or a failing subfloor needs attention before new",
    "keywords": [],
    "body_keywords": []
   },
