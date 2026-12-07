@@ -1,0 +1,117 @@
+=== UNIQUE TITLES (count 1) ===
+count: 22
+index.html                                 200 | title(48)=Knox Demand | Every Homeowner Question, Answered
+    h1(53)=Every Homeowner Question,Answered — in Plain English. | meta(145)=Knox Demand answers every homeowner question — buying, maintenance, plumbing, HVAC, roofing, and mor | ld=['Organization', 'Article'] badurl=True faq=None
+page01-afford.html                         200 | title(42)=How Much House Can I Afford? | Knox Demand
+    h1(28)=How Much House Can I Afford? | meta(0)= | ld=['FAQPage'] badurl=False faq=2
+page02-preapproval.html                    200 | title(44)=What Is Mortgage Pre-Approval? | Knox Demand
+    h1(30)=What Is Mortgage Pre-Approval? | meta(0)= | ld=['FAQPage'] badurl=False faq=2
+page03-leaky-faucet.html                   200 | title(47)=How to Fix a Leaky Kitchen Faucet | Knox Demand
+    h1(33)=How to Fix a Leaky Kitchen Faucet | meta(0)= | ld=['FAQPage'] badurl=False faq=2
+page04-hvac-filter.html                    200 | title(48)=How to Change Your HVAC Air Filter | Knox Demand
+    h1(34)=How to Change Your HVAC Air Filter | meta(134)=Learn how to change your HVAC air filter step by step, why it matters for airflow and efficiency, an | ld=['FAQPage'] badurl=False faq=2
+page05-unclog-sink.html                    200 | title(42)=How to Unclog a Kitchen Sink | Knox Demand
+    h1(28)=How to Unclog a Kitchen Sink | meta(0)= | ld=['FAQPage'] badurl=False faq=2
+page06-electrical.html                     200 | title(42)=How to Fix a Tripped Breaker | Knox Demand
+    h1(28)=How to Fix a Tripped Breaker | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page07-toilet.html                         200 | title(41)=How to Fix a Running Toilet | Knox Demand
+    h1(27)=How to Fix a Running Toilet | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page09-hvac-system.html                    200 | title(46)=How to Maintain Your HVAC System | Knox Demand
+    h1(32)=How to Maintain Your HVAC System | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page10-roof-gut.html                       200 | title(48)=How to Inspect Your Roof & Gutters | Knox Demand
+    h1(34)=How to Inspect Your Roof & Gutters | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page11-lawn.html                           200 | title(46)=How to Maintain Your Lawn & Yard | Knox Demand
+    h1(32)=How to Maintain Your Lawn & Yard | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page12-pests.html                          200 | title(43)=How to Handle Pests & Animals | Knox Demand
+    h1(29)=How to Handle Pests & Animals | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page13-safety.html                         200 | title(47)=How to Check Smoke & CO Detectors | Knox Demand
+    h1(33)=How to Check Smoke & CO Detectors | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page14-paint.html                          200 | title(46)=How to Refresh a Room with Paint | Knox Demand
+    h1(32)=How to Refresh a Room with Paint | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page15-checklist.html                      200 | title(55)=How to Build a Home Maintenance Checklist | Knox Demand
+    h1(41)=How to Build a Home Maintenance Checklist | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page16-pipe.html                           200 | title(52)=How to Fix a Leaky Pipe Under the Sink — Knox Demand
+    h1(38)=How to Fix a Leaky Pipe Under the Sink | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page17-bathroom-sink.html                  200 | title(48)=How to Fix a Clogged Bathroom Sink | Knox Demand
+    h1(34)=How to Fix a Clogged Bathroom Sink | meta(0)= | ld=['FAQPage'] badurl=True faq=0
+page18-winterize.html                      200 | title(40)=How to Winterize Your Home | Knox Demand
+    h1(26)=How to Winterize Your Home | meta(119)=How to winterize your home: pipes, attic, windows, and furnace to prevent cold weather damage and sa | ld=['FAQPage'] badurl=True faq=0
+page19-bed-bug-bites.html                  200 | title(48)=How to Get Rid of Bed Bugs — Complete Guide 2026
+    h1(48)=How to Get Rid of Bed Bugs — Complete Guide 2026 | meta(156)=How to get rid of bed bugs: identify, treat, and prevent bed bug bites and infestations. Complete st | ld=['Article'] badurl=True faq=None
+page19-garden-bed.html                     200 | title(44)=How to Build a Raised Garden Bed — DIY Guide
+    h1(32)=How to Build a Raised Garden Bed | meta(132)=How to build a raised garden bed: step-by-step guide for beginners. Wood, soil, drainage, and planti | ld=['Article'] badurl=True faq=None
+page20-toddler-bed.html                    200 | title(61)=How to Choose the Right Bed Frame & Toddler Bed — Knox Demand
+    h1(47)=How to Choose the Right Bed Frame & Toddler Bed | meta(154)=How to choose the right bed frame: match to mattress size, style, and budget. Includes toddler bed,  | ld=['Article'] badurl=True faq=None
+page21-mattress.html                       200 | title(54)=How to Choose the Right Mattress & Sizes — Knox Demand
+    h1(40)=How to Choose the Right Mattress & Sizes | meta(150)=How to choose the right mattress: types (memory foam, hybrid, latex), sizes (queen, king, twin, cali | ld=['Article'] badurl=True faq=None
+
+=== DUPLICATE TITLE GROUPS ===
+groups: 53 pages: 670
+ 40 | Home Hvac Repair — Knox Demand Guide | sample=page23_hvac-furnace-repair.html | http=200 | meta=116 | ld=['Article'] | h1eq=True
+ 30 | Home Home Repair — Knox Demand Guide | sample=page100_home-repair-home-repairs.html | http=200 | meta=109 | ld=['Article'] | h1eq=True
+ 30 | Home Home Improvement — Knox Demand Guide | sample=page134_home-improvement-home-improvement.html | http=200 | meta=118 | ld=['Article'] | h1eq=True
+ 20 | Home Appliances Repair — Knox Demand Guide | sample=page100_appliances-appliance-repairs-near-me.html | http=200 | meta=133 | ld=['Article'] | h1eq=True
+ 20 | Home Fabric Repair — Knox Demand Guide | sample=page100_fabric-fabric-repair-services.html | http=200 | meta=126 | ld=['Article'] | h1eq=True
+ 20 | Home Repair Service — Knox Demand Guide | sample=page101_repair-service-repair-service-checklist.html | http=200 | meta=124 | ld=['Article'] | h1eq=True
+ 20 | Home Maintenance — Knox Demand Guide | sample=page113_maintenance-maintenance.html | http=200 | meta=108 | ld=['Article'] | h1eq=True
+ 20 | Home Handyman — Knox Demand Guide | sample=page133_handyman-handyman.html | http=200 | meta=102 | ld=['Article'] | h1eq=True
+ 20 | Home Diy — Knox Demand Guide | sample=page153_DIY-diy.html | http=200 | meta=92 | ld=['Article'] | h1eq=True
+ 20 | Home Clothing Repair — Knox Demand Guide | sample=page154_clothing-clothing-repair.html | http=200 | meta=121 | ld=['Article'] | h1eq=True
+ 11 | Home Home Repair Services — Knox Demand Guide | sample=page154_home-repair-services-home-repair-services.html | http=200 | meta=126 | ld=['Article'] | h1eq=True
+ 10 | Home Doors Repair — Knox Demand Guide | sample=page100_doors-doors-repairs-near-me.html | http=200 | meta=124 | ld=['Article'] | h1eq=True
+ 10 | Home Stairs Repair — Knox Demand Guide | sample=page100_stairs-stairs-repairs.html | http=200 | meta=118 | ld=['Article'] | h1eq=True
+ 10 | Home Plumbing Repair Repair — Knox Demand Guide | sample=page102_plumbing-repair-plumbing-repair.html | http=200 | meta=128 | ld=['Article'] | h1eq=True
+ 10 | Home Siding Repair — Knox Demand Guide | sample=page102_siding-siding-repair.html | http=200 | meta=117 | ld=['Article'] | h1eq=True
+ 10 | Home Dry Cleaning Repair — Knox Demand Guide | sample=page104_dry-cleaning-dry-cleaning.html | http=200 | meta=122 | ld=['Article'] | h1eq=True
+ 10 | Home Handyman Services — Knox Demand Guide | sample=page114_handyman-services-handyman.html | http=200 | meta=111 | ld=['Article'] | h1eq=True
+ 10 | Home Railing Repair — Knox Demand Guide | sample=page114_railing-railing-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+ 10 | Home Services — Knox Demand Guide | sample=page114_services-service.html | http=200 | meta=101 | ld=['Article'] | h1eq=True
+ 10 | Home Upholstery Repair — Knox Demand Guide | sample=page114_upholstery-upholstery-repair.html | http=200 | meta=125 | ld=['Article'] | h1eq=True
+ 10 | Home Deck Repair — Knox Demand Guide | sample=page122_deck-deck-repair.html | http=200 | meta=113 | ld=['Article'] | h1eq=True
+ 10 | Home Hearing Repair — Knox Demand Guide | sample=page124_hearing-hearing-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+ 10 | Home Contractors — Knox Demand Guide | sample=page134_contractors-contractor.html | http=200 | meta=107 | ld=['Article'] | h1eq=True
+ 10 | Home Storage Repair — Knox Demand Guide | sample=page134_storage-storage-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+ 10 | Home Pest_Control Repair — Knox Demand Guide | sample=page142_pest_control-pest_control-repair.html | http=200 | meta=129 | ld=['Article'] | h1eq=True
+ 10 | Home Footwear Repair — Knox Demand Guide | sample=page144_footwear-footwear-repair.html | http=200 | meta=121 | ld=['Article'] | h1eq=True
+ 10 | Home Dryer Repair — Knox Demand Guide | sample=page162_dryer-dryer-repair.html | http=200 | meta=115 | ld=['Article'] | h1eq=True
+ 10 | Home Watch Repair — Knox Demand Guide | sample=page164_watch-watch-repair.html | http=200 | meta=115 | ld=['Article'] | h1eq=True
+ 10 | Home Help Repair — Knox Demand Guide | sample=page174_help-help-repair.html | http=200 | meta=113 | ld=['Article'] | h1eq=True
+ 10 | Home Local Home Repairs — Knox Demand Guide | sample=page176_local-home-repairs-local-home-repair.html | http=200 | meta=121 | ld=['Article'] | h1eq=True
+ 10 | Home Refrigerator Repair — Knox Demand Guide | sample=page182_refrigerator-refrigerator-repair.html | http=200 | meta=129 | ld=['Article'] | h1eq=True
+ 10 | Home Optical Repair — Knox Demand Guide | sample=page184_optical-optical-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+ 10 | Home Fix Repair — Knox Demand Guide | sample=page194_fix-fix-repair.html | http=200 | meta=111 | ld=['Article'] | h1eq=True
+ 10 | Home Oven Repair — Knox Demand Guide | sample=page202_oven-oven-repair.html | http=200 | meta=113 | ld=['Article'] | h1eq=True
+ 10 | Home Jewelry Repair — Knox Demand Guide | sample=page204_jewelry-jewelry-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+ 10 | Home Sink Repair — Knox Demand Guide | sample=page222_sink-sink-repair.html | http=200 | meta=113 | ld=['Article'] | h1eq=True
+ 10 | Home Electronics Repair — Knox Demand Guide | sample=page224_electronics-electronics-repair.html | http=200 | meta=127 | ld=['Article'] | h1eq=True
+ 10 | Home Toilet Repair — Knox Demand Guide | sample=page242_toilet-toilet-repair.html | http=200 | meta=117 | ld=['Article'] | h1eq=True
+ 10 | Home Computer Repair — Knox Demand Guide | sample=page244_computer-computer-repair.html | http=200 | meta=121 | ld=['Article'] | h1eq=True
+ 10 | Home Carpet Repair — Knox Demand Guide | sample=page262_carpet-carpet-repair.html | http=200 | meta=117 | ld=['Article'] | h1eq=True
+ 10 | Home Mobile Repair — Knox Demand Guide | sample=page264_mobile-mobile-repair.html | http=200 | meta=117 | ld=['Article'] | h1eq=True
+ 10 | Home Flooring Repair — Knox Demand Guide | sample=page282_flooring-flooring-repair.html | http=200 | meta=121 | ld=['Article'] | h1eq=True
+ 10 | Home Phone Repair — Knox Demand Guide | sample=page284_phone-phone-repair.html | http=200 | meta=115 | ld=['Article'] | h1eq=True
+ 10 | Home Chimney Repair — Knox Demand Guide | sample=page302_chimney-chimney-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+ 10 | Home Camera Repair — Knox Demand Guide | sample=page304_camera-camera-repair.html | http=200 | meta=117 | ld=['Article'] | h1eq=True
+ 10 | Home Fireplace Repair — Knox Demand Guide | sample=page34_fireplace-fireplace-repair.html | http=200 | meta=123 | ld=['Article'] | h1eq=True
+ 10 | Home Service — Knox Demand Guide | sample=page53_service-plumbing-service.html | http=200 | meta=109 | ld=['Article'] | h1eq=True
+ 10 | Home Pool Repair — Knox Demand Guide | sample=page54_pool-pool-repair.html | http=200 | meta=113 | ld=['Article'] | h1eq=True
+ 10 | Home Lighting Repair — Knox Demand Guide | sample=page62_lighting-lighting-repair.html | http=200 | meta=121 | ld=['Article'] | h1eq=True
+ 10 | Home Windows Repair — Knox Demand Guide | sample=page62_windows-windows-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+ 10 | Home Contractor — Knox Demand Guide | sample=page73_contractor-contractor.html | http=200 | meta=106 | ld=['Article'] | h1eq=True
+ 10 | Home Walking Repair — Knox Demand Guide | sample=page74_walking-walking-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+  9 | Home Garbage Repair — Knox Demand Guide | sample=page322_garbage-garbage-repair.html | http=200 | meta=119 | ld=['Article'] | h1eq=True
+
+=== FLAGS ===
+missing meta: ['page01-afford.html', 'page02-preapproval.html', 'page03-leaky-faucet.html', 'page05-unclog-sink.html', 'page06-electrical.html', 'page07-toilet.html', 'page09-hvac-system.html', 'page10-roof-gut.html', 'page11-lawn.html', 'page12-pests.html', 'page13-safety.html', 'page14-paint.html', 'page15-checklist.html', 'page16-pipe.html', 'page17-bathroom-sink.html']
+empty faq: ['page06-electrical.html', 'page07-toilet.html', 'page09-hvac-system.html', 'page10-roof-gut.html', 'page11-lawn.html', 'page12-pests.html', 'page13-safety.html', 'page14-paint.html', 'page15-checklist.html', 'page16-pipe.html', 'page17-bathroom-sink.html', 'page18-winterize.html']
+bad url: ['index.html', 'page06-electrical.html', 'page07-toilet.html', 'page09-hvac-system.html', 'page10-roof-gut.html', 'page11-lawn.html', 'page12-pests.html', 'page13-safety.html', 'page14-paint.html', 'page15-checklist.html', 'page16-pipe.html', 'page17-bathroom-sink.html', 'page18-winterize.html', 'page19-bed-bug-bites.html', 'page19-garden-bed.html', 'page20-toddler-bed.html', 'page21-mattress.html']
+no ld: []
+ld invalid: []
+breadcrumb: []
+title 50-60: [('page15-checklist.html', 55), ('page16-pipe.html', 52), ('page21-mattress.html', 54)]
+title >60: [('page20-toddler-bed.html', 61, 'How to Choose the Right Bed Frame & Toddler Bed — Knox Demand')]
+h1 != title (unique-ish): [('index.html', 'Knox Demand | Every Homeowner Question, Answered', 'Every Homeowner Question,Answered — in Plain Engli'), ('page01-afford.html', 'How Much House Can I Afford? | Knox Demand', 'How Much House Can I Afford?'), ('page02-preapproval.html', 'What Is Mortgage Pre-Approval? | Knox Demand', 'What Is Mortgage Pre-Approval?'), ('page03-leaky-faucet.html', 'How to Fix a Leaky Kitchen Faucet | Knox Demand', 'How to Fix a Leaky Kitchen Faucet'), ('page04-hvac-filter.html', 'How to Change Your HVAC Air Filter | Knox Demand', 'How to Change Your HVAC Air Filter'), ('page05-unclog-sink.html', 'How to Unclog a Kitchen Sink | Knox Demand', 'How to Unclog a Kitchen Sink'), ('page06-electrical.html', 'How to Fix a Tripped Breaker | Knox Demand', 'How to Fix a Tripped Breaker'), ('page07-toilet.html', 'How to Fix a Running Toilet | Knox Demand', 'How to Fix a Running Toilet'), ('page09-hvac-system.html', 'How to Maintain Your HVAC System | Knox Demand', 'How to Maintain Your HVAC System'), ('page10-roof-gut.html', 'How to Inspect Your Roof & Gutters | Knox Demand', 'How to Inspect Your Roof & Gutters'), ('page11-lawn.html', 'How to Maintain Your Lawn & Yard | Knox Demand', 'How to Maintain Your Lawn & Yard'), ('page12-pests.html', 'How to Handle Pests & Animals | Knox Demand', 'How to Handle Pests & Animals'), ('page13-safety.html', 'How to Check Smoke & CO Detectors | Knox Demand', 'How to Check Smoke & CO Detectors'), ('page14-paint.html', 'How to Refresh a Room with Paint | Knox Demand', 'How to Refresh a Room with Paint'), ('page15-checklist.html', 'How to Build a Home Maintenance Checklist | Knox D', 'How to Build a Home Maintenance Checklist'), ('page16-pipe.html', 'How to Fix a Leaky Pipe Under the Sink — Knox Dema', 'How to Fix a Leaky Pipe Under the Sink'), ('page17-bathroom-sink.html', 'How to Fix a Clogged Bathroom Sink | Knox Demand', 'How to Fix a Clogged Bathroom Sink'), ('page18-winterize.html', 'How to Winterize Your Home | Knox Demand', 'How to Winterize Your Home'), ('page19-garden-bed.html', 'How to Build a Raised Garden Bed — DIY Guide', 'How to Build a Raised Garden Bed'), ('page20-toddler-bed.html', 'How to Choose the Right Bed Frame & Toddler Bed — ', 'How to Choose the Right Bed Frame & Toddler Bed'), ('page21-mattress.html', 'How to Choose the Right Mattress & Sizes — Knox De', 'How to Choose the Right Mattress & Sizes')]
+h1 != title count: 21
+article no image: 675
+article no date: 670
+faq with q: [('page01-afford.html', 2), ('page02-preapproval.html', 2), ('page03-leaky-faucet.html', 2), ('page04-hvac-filter.html', 2), ('page05-unclog-sink.html', 2)]

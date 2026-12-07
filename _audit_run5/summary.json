@@ -1,0 +1,4901 @@
+{
+  "total": 692,
+  "http_200": 692,
+  "non_200": [],
+  "no_meta": [
+    "page01-afford.html",
+    "page09-hvac-system.html",
+    "page11-lawn.html",
+    "page15-checklist.html",
+    "page02-preapproval.html",
+    "page14-paint.html",
+    "page16-pipe.html",
+    "page13-safety.html",
+    "page12-pests.html",
+    "page07-toilet.html",
+    "page10-roof-gut.html",
+    "page03-leaky-faucet.html",
+    "page05-unclog-sink.html",
+    "page06-electrical.html",
+    "page17-bathroom-sink.html"
+  ],
+  "no_h1": [],
+  "no_schema": [],
+  "no_breadcrumb": [
+    "page01-afford.html",
+    "page09-hvac-system.html",
+    "page04-hvac-filter.html",
+    "page11-lawn.html",
+    "page15-checklist.html",
+    "page02-preapproval.html",
+    "page14-paint.html",
+    "page16-pipe.html",
+    "page13-safety.html",
+    "page12-pests.html",
+    "page07-toilet.html",
+    "page10-roof-gut.html",
+    "page03-leaky-faucet.html",
+    "page05-unclog-sink.html",
+    "page06-electrical.html",
+    "index.html",
+    "page100_fabric-fabric-repair-services.html",
+    "page100_stairs-stairs-repairs.html",
+    "page100_appliances-appliance-repairs-near-me.html",
+    "page18-winterize.html",
+    "page102_home-repair-home-repair-checklist.html",
+    "page102_fabric-fabric-repairs-near-me.html",
+    "page100_home-repair-home-repairs.html",
+    "page17-bathroom-sink.html",
+    "page19-bed-bug-bites.html",
+    "page101_repair-service-repair-service-checklist.html",
+    "page102_plumbing-repair-plumbing-repair.html",
+    "page20-toddler-bed.html",
+    "page19-garden-bed.html",
+    "page100_doors-doors-repairs-near-me.html",
+    "page21-mattress.html",
+    "page102_siding-siding-repair.html",
+    "page106_siding-siding-repair-tips.html",
+    "page104_siding-siding-repair-near-me.html",
+    "page104_home-repair-home-home-repair.html",
+    "page105_repair-service-repair-service-guide.html",
+    "page108_dry-cleaning-dry-cleaning-tips.html",
+    "page102_stairs-stairs-repair-checklist.html",
+    "page104_dry-cleaning-dry-cleaning.html",
+    "page103_repair-service-repair-home-service.html",
+    "page104_plumbing-repair-plumbing-repair-near-me.html",
+    "page106_home-repair-home-repair-guide.html",
+    "page106_stairs-stairs-repair-guide.html",
+    "page104_stairs-stairs-home-repair.html",
+    "page106_plumbing-repair-plumbing-repair-tips.html",
+    "page107_repair-service-repair-service-cost.html",
+    "page106_dry-cleaning-dry-cleaning-near-me.html",
+    "page108_home-repair-home-repair-cost.html",
+    "page109_repair-service-repair-service-providers.html",
+    "page112_siding-siding-home-repair.html",
+    "page108_plumbing-repair-plumbing-repairs.html",
+    "page110_siding-siding-repair-checklist.html",
+    "page108_stairs-stairs-repair-cost.html",
+    "page110_home-repair-home-repair-services.html",
+    "page111_repair-service-repair-service-near-me.html",
+    "page110_dry-cleaning-dry-cleanings.html",
+    "page112_plumbing-repair-plumbing-home-repair.html",
+    "page112_stairs-stairs-repairs-near-me.html",
+    "page110_plumbing-repair-plumbing-repair-checklist.html",
+    "page108_siding-siding-repairs.html",
+    "page112_home-repair-home-repairs-near-me.html",
+    "page112_dry-cleaning-dry-cleaning-checklist.html",
+    "page110_stairs-stairs-repair-services.html",
+    "page113_maintenance-maintenance.html",
+    "page114_dry-cleaning-dry-cleaning-home-repair.html",
+    "page114_handyman-services-handyman.html",
+    "page114_services-service.html",
+    "page114_upholstery-upholstery-repair.html",
+    "page115_maintenance-maintenance-near-me.html",
+    "page114_plumbing-repair-plumbing-repair-guide.html",
+    "page116_siding-siding-repair-cost.html",
+    "page116_plumbing-repair-plumbing-repair-cost.html",
+    "page114_railing-railing-repair.html",
+    "page117_maintenance-maintenance-tips.html",
+    "page116_railing-railing-repair-near-me.html",
+    "page116_services-service-near-me.html",
+    "page114_siding-siding-repair-guide.html",
+    "page116_handyman-services-handyman-near-me.html",
+    "page116_dry-cleaning-dry-cleaning-guide.html",
+    "page116_upholstery-upholstery-repair-near-me.html",
+    "page118_handyman-services-handyman-tips.html",
+    "page118_dry-cleaning-dry-cleaning-cost.html",
+    "page120_handyman-services-handymen.html",
+    "page118_railing-railing-repair-tips.html",
+    "page118_services-service-tips.html",
+    "page118_plumbing-repair-plumbing-repair-services.html",
+    "page120_siding-siding-repairs-near-me.html",
+    "page120_plumbing-repair-plumbing-repairs-near-me.html",
+    "page119_maintenance-maintenance-services.html",
+    "page120_dry-cleaning-dry-cleaning-services.html",
+    "page118_siding-siding-repair-services.html",
+    "page120_services-services.html",
+    "page120_railing-railing-repairs.html",
+    "page118_upholstery-upholstery-repair-tips.html",
+    "page120_upholstery-upholstery-repairs.html",
+    "page121_maintenance-maintenance-checklist.html",
+    "page122_dry-cleaning-dry-cleanings-near-me.html",
+    "page122_deck-deck-repair.html",
+    "page123_maintenance-maintenance-home.html",
+    "page122_handyman-services-handyman-checklist.html",
+    "page122_services-service-checklist.html",
+    "page124_handyman-services-handyman-home.html",
+    "page124_upholstery-upholstery-home-repair.html",
+    "page124_railing-railing-home-repair.html",
+    "page124_hearing-hearing-repair.html",
+    "page122_railing-railing-repair-checklist.html",
+    "page125_maintenance-maintenance-guide.html",
+    "page122_upholstery-upholstery-repair-checklist.html",
+    "page126_deck-deck-repair-tips.html",
+    "page124_deck-deck-repair-near-me.html",
+    "page126_hearing-hearing-repair-near-me.html",
+    "page124_services-service-home.html",
+    "page126_handyman-services-handyman-guide.html",
+    "page126_railing-railing-repair-guide.html",
+    "page126_services-service-guide.html",
+    "page128_handyman-services-handyman-cost.html",
+    "page128_railing-railing-repair-cost.html",
+    "page127_maintenance-maintenance-cost.html",
+    "page128_services-service-cost.html",
+    "page129_maintenance-maintenance-providers.html",
+    "page126_upholstery-upholstery-repair-guide.html",
+    "page128_hearing-hearing-repair-tips.html",
+    "page128_upholstery-upholstery-repair-cost.html",
+    "page128_deck-deck-repairs.html",
+    "page130_handyman-services-handyman-services.html",
+    "page130_deck-deck-repair-checklist.html",
+    "page130_hearing-hearing-repairs.html",
+    "page130_services-service-providers.html",
+    "page130_railing-railing-repair-services.html",
+    "page131_maintenance-maintenance-near-me.html",
+    "page130_upholstery-upholstery-repair-services.html",
+    "page132_handyman-services-handymen-near-me.html",
+    "page132_railing-railing-repairs-near-me.html",
+    "page132_deck-deck-home-repair.html",
+    "page134_appliances-appliance-repair.html",
+    "page132_hearing-hearing-repair-checklist.html",
+    "page132_services-service-near-me.html",
+    "page134_deck-deck-repair-guide.html",
+    "page134_contractors-contractor.html",
+    "page133_handyman-handyman.html",
+    "page132_upholstery-upholstery-repairs-near-me.html",
+    "page134_home-improvement-home-improvement.html",
+    "page134_hearing-hearing-home-repair.html",
+    "page134_storage-storage-repair.html",
+    "page136_appliances-appliance-repair-near-me.html",
+    "page135_handyman-handyman-near-me.html",
+    "page136_deck-deck-repair-cost.html",
+    "page136_contractors-contractor-near-me.html",
+    "page136_hearing-hearing-repair-guide.html",
+    "page138_appliances-appliance-repair-tips.html",
+    "page136_storage-storage-repair-near-me.html",
+    "page137_handyman-handyman-tips.html",
+    "page138_deck-deck-repair-services.html",
+    "page138_contractors-contractor-tips.html",
+    "page136_home-improvement-home-improvement-near-me.html",
+    "page138_home-improvement-home-improvement-tips.html",
+    "page138_hearing-hearing-repair-cost.html",
+    "page138_storage-storage-repair-tips.html",
+    "page139_handyman-handymen.html",
+    "page140_appliances-appliance-repairs.html",
+    "page140_contractors-contractors.html",
+    "page140_hearing-hearing-repair-services.html",
+    "page140_home-improvement-home-improvements.html",
+    "page140_storage-storage-repairs.html",
+    "page140_deck-deck-repairs-near-me.html",
+    "page142_pest_control-pest_control-repair.html",
+    "page142_contractors-contractor-checklist.html",
+    "page142_hearing-hearing-repairs-near-me.html",
+    "page142_appliances-appliance-repair-checklist.html",
+    "page142_storage-storage-repair-checklist.html",
+    "page143_handyman-handyman-home.html",
+    "page141_handyman-handyman-checklist.html",
+    "page142_home-improvement-home-improvement-checklist.html",
+    "page144_contractors-contractor-home.html",
+    "page144_appliances-appliance-home-repair.html",
+    "page144_footwear-footwear-repair.html",
+    "page144_storage-storage-home-repair.html",
+    "page144_home-improvement-home-improvement-home.html",
+    "page144_pest_control-pest_control-repair-near-me.html",
+    "page146_appliances-appliance-repair-guide.html",
+    "page145_handyman-handyman-guide.html",
+    "page146_contractors-contractor-guide.html",
+    "page146_home-improvement-home-improvement-guide.html",
+    "page146_pest_control-pest_control-repair-tips.html",
+    "page148_appliances-appliance-repair-cost.html",
+    "page147_handyman-handyman-cost.html",
+    "page146_footwear-footwear-repair-near-me.html",
+    "page148_contractors-contractor-cost.html",
+    "page146_storage-storage-repair-guide.html",
+    "page148_footwear-footwear-repair-tips.html",
+    "page149_handyman-handyman-services.html",
+    "page148_home-improvement-home-improvement-cost.html",
+    "page148_storage-storage-repair-cost.html",
+    "page148_pest_control-pest_control-repairs.html",
+    "page150_footwear-footwear-repairs.html",
+    "page150_appliances-appliance-repair-services.html",
+    "page150_pest_control-pest_control-repair-checklist.html",
+    "page150_contractors-contractor-services.html",
+    "page152_footwear-footwear-repair-checklist.html",
+    "page152_appliances-appliance-repairs-near-me.html",
+    "page151_handyman-handymen-near-me.html",
+    "page150_storage-storage-repair-services.html",
+    "page152_contractors-contractors-near-me.html",
+    "page150_home-improvement-home-improvement-services.html",
+    "page152_pest_control-pest_control-home-repair.html",
+    "page152_home-improvement-home-improvements-near-me.html",
+    "page152_storage-storage-repairs-near-me.html",
+    "page154_clothing-clothing-repair.html",
+    "page154_home-home-repair.html",
+    "page153_DIY-diy.html",
+    "page154_footwear-footwear-home-repair.html",
+    "page154_home-repair-services-home-repair-services.html",
+    "page154_pest_control-pest_control-repair-guide.html",
+    "page155_DIY-diy-near-me.html",
+    "page156_footwear-footwear-repair-guide.html",
+    "page156_home-repair-services-home-repair-services-near-me.html",
+    "page156_home-home-repair-near-me.html",
+    "page156_clothing-clothing-repair-near-me.html",
+    "page156_pest_control-pest_control-repair-cost.html",
+    "page154_repair-service-repair-service.html",
+    "page158_clothing-clothing-repair-tips.html",
+    "page158_pest_control-pest_control-repair-services.html",
+    "page158_repair-service-repair-service-tips.html",
+    "page156_repair-service-repair-service-near-me.html",
+    "page160_home-repair-services-home-repair-services-and-repairs.html",
+    "page157_DIY-diy-tips.html",
+    "page159_DIY-diys.html",
+    "page161_DIY-diy-checklist.html",
+    "page160_home-home-repairs.html",
+    "page160_footwear-footwear-repair-services.html",
+    "page160_repair-service-repair-services.html",
+    "page160_pest_control-pest_control-repairs-near-me.html",
+    "page160_clothing-clothing-repairs.html",
+    "page162_clothing-clothing-repair-checklist.html",
+    "page162_dryer-dryer-repair.html",
+    "page162_footwear-footwear-repairs-near-me.html",
+    "page162_home-home-repair-checklist.html",
+    "page164_home-home-home-repair.html",
+    "page163_DIY-diy-home.html",
+    "page164_clothing-clothing-home-repair.html",
+    "page162_home-repair-services-home-repair-services-near-me.html",
+    "page164_dryer-dryer-repair-near-me.html",
+    "page164_home-repair-services-home-repair-services-companies.html",
+    "page162_repair-service-repair-service-checklist.html",
+    "page164_repair-service-repair-home-service.html",
+    "page164_watch-watch-repair.html",
+    "page165_DIY-diy-guide.html",
+    "page166_home-home-repair-guide.html",
+    "page166_dryer-dryer-repair-tips.html",
+    "page166_clothing-clothing-repair-guide.html",
+    "page166_repair-service-repair-service-guide.html",
+    "page166_watch-watch-repair-near-me.html",
+    "page167_DIY-diy-cost.html",
+    "page166_home-repair-services-home-repair-services-cities.html",
+    "page168_dryer-dryer-repairs.html",
+    "page168_clothing-clothing-repair-cost.html",
+    "page168_repair-service-repair-service-cost.html",
+    "page168_home-home-repair-cost.html",
+    "page168_home-repair-services-home-repair-services-providers.html",
+    "page170_clothing-clothing-repair-services.html",
+    "page169_DIY-diy-services.html",
+    "page168_watch-watch-repair-tips.html",
+    "page170_dryer-dryer-repair-checklist.html",
+    "page170_home-home-repair-services.html",
+    "page172_clothing-clothing-repairs-near-me.html",
+    "page170_repair-service-repair-service-providers.html",
+    "page171_DIY-diys-near-me.html",
+    "page172_dryer-dryer-home-repair.html",
+    "page172_home-repair-services-home-repair-services-by-city.html",
+    "page170_home-repair-services-home-repair-services-nationwide.html",
+    "page170_watch-watch-repairs.html",
+    "page172_home-home-repairs-near-me.html",
+    "page172_repair-service-repair-service-near-me.html",
+    "page174_dryer-dryer-repair-guide.html",
+    "page174_fabric-fabric-repair.html",
+    "page172_watch-watch-repair-checklist.html",
+    "page173_home-improvement-home-improvement.html",
+    "page174_help-help-repair.html",
+    "page174_maintenance-maintenance.html",
+    "page175_home-improvement-home-improvement-near-me.html",
+    "page176_fabric-fabric-repair-near-me.html",
+    "page174_watch-watch-home-repair.html",
+    "page176_help-help-repair-near-me.html",
+    "page174_home-repair-services-home-repair-services-for-seniors.html",
+    "page176_dryer-dryer-repair-cost.html",
+    "page176_local-home-repairs-local-home-repair.html",
+    "page178_dryer-dryer-repair-services.html",
+    "page176_watch-watch-repair-guide.html",
+    "page176_maintenance-maintenance-near-me.html",
+    "page177_home-improvement-home-improvement-tips.html",
+    "page178_local-home-repairs-local-home-repair-near-me.html",
+    "page178_fabric-fabric-repair-tips.html",
+    "page178_maintenance-maintenance-tips.html",
+    "page178_help-help-repair-tips.html",
+    "page180_dryer-dryer-repairs-near-me.html",
+    "page178_watch-watch-repair-cost.html",
+    "page179_home-improvement-home-improvements.html",
+    "page180_fabric-fabric-repairs.html",
+    "page180_local-home-repairs-local-home-repair-tips.html",
+    "page180_help-help-repairs.html",
+    "page180_watch-watch-repair-services.html",
+    "page180_maintenance-maintenance-services.html",
+    "page181_home-improvement-home-improvement-checklist.html",
+    "page182_fabric-fabric-repair-checklist.html",
+    "page182_refrigerator-refrigerator-repair.html",
+    "page182_local-home-repairs-local-home-repairs.html",
+    "page182_watch-watch-repairs-near-me.html",
+    "page182_maintenance-maintenance-checklist.html",
+    "page183_home-improvement-home-improvement-home.html",
+    "page184_fabric-fabric-home-repair.html",
+    "page182_help-help-repair-checklist.html",
+    "page184_help-help-home-repair.html",
+    "page184_maintenance-maintenance-home.html",
+    "page184_local-home-repairs-local-home-repair-checklist.html",
+    "page184_refrigerator-refrigerator-repair-near-me.html",
+    "page184_optical-optical-repair.html",
+    "page185_home-improvement-home-improvement-guide.html",
+    "page186_local-home-repairs-local-home-home-repair.html",
+    "page186_fabric-fabric-repair-guide.html",
+    "page186_help-help-repair-guide.html",
+    "page186_maintenance-maintenance-guide.html",
+    "page188_help-help-repair-cost.html",
+    "page187_home-improvement-home-improvement-cost.html",
+    "page188_local-home-repairs-local-home-repair-guide.html",
+    "page186_refrigerator-refrigerator-repair-tips.html",
+    "page188_fabric-fabric-repair-cost.html",
+    "page186_optical-optical-repair-near-me.html",
+    "page188_maintenance-maintenance-cost.html",
+    "page188_optical-optical-repair-tips.html",
+    "page188_refrigerator-refrigerator-repairs.html",
+    "page189_home-improvement-home-improvement-services.html",
+    "page190_fabric-fabric-repair-services.html",
+    "page190_local-home-repairs-local-home-repair-cost.html",
+    "page190_help-help-repair-services.html",
+    "page191_home-improvement-home-improvements-near-me.html",
+    "page190_optical-optical-repairs.html",
+    "page190_maintenance-maintenance-providers.html",
+    "page192_fabric-fabric-repairs-near-me.html",
+    "page190_refrigerator-refrigerator-repair-checklist.html",
+    "page192_local-home-repairs-local-home-repair-services.html",
+    "page192_maintenance-maintenance-near-me.html",
+    "page192_optical-optical-repair-checklist.html",
+    "page192_help-help-repairs-near-me.html",
+    "page192_refrigerator-refrigerator-home-repair.html",
+    "page193_home-repair-home-repair.html",
+    "page195_home-repair-home-repair-near-me.html",
+    "page194_fix-fix-repair.html",
+    "page194_handyman-handyman.html",
+    "page196_fix-fix-repair-near-me.html",
+    "page194_local-home-repairs-local-home-repairs-near-me.html",
+    "page194_refrigerator-refrigerator-repair-guide.html",
+    "page196_handyman-handyman-near-me.html",
+    "page158_home-home-repair-tips.html",
+    "page196_optical-optical-repair-guide.html",
+    "page194_optical-optical-home-repair.html",
+    "page158_footwear-footwear-repair-cost.html",
+    "page158_home-repair-services-home-repair-services-tips.html",
+    "page196_refrigerator-refrigerator-repair-cost.html",
+    "page197_home-repair-home-repair-tips.html",
+    "page198_fix-fix-repair-tips.html",
+    "page199_home-repair-home-repairs.html",
+    "page198_handyman-handyman-tips.html",
+    "page200_handyman-handymen.html",
+    "page198_refrigerator-refrigerator-repair-services.html",
+    "page200_fix-fix-repairs.html",
+    "page198_optical-optical-repair-cost.html",
+    "page200_optical-optical-repair-services.html",
+    "page200_refrigerator-refrigerator-repairs-near-me.html",
+    "page202_optical-optical-repairs-near-me.html",
+    "page202_handyman-handyman-checklist.html",
+    "page201_home-repair-home-repair-checklist.html",
+    "page202_fix-fix-repair-checklist.html",
+    "page202_oven-oven-repair.html",
+    "page203_home-repair-home-home-repair.html",
+    "page204_fix-fix-home-repair.html",
+    "page204_handyman-handyman-home.html",
+    "page204_oven-oven-repair-near-me.html",
+    "page204_jewelry-jewelry-repair.html",
+    "page206_oven-oven-repair-tips.html",
+    "page206_fix-fix-repair-guide.html",
+    "page206_jewelry-jewelry-repair-near-me.html",
+    "page206_handyman-handyman-guide.html",
+    "page205_home-repair-home-repair-guide.html",
+    "page207_home-repair-home-repair-cost.html",
+    "page208_handyman-handyman-cost.html",
+    "page208_jewelry-jewelry-repair-tips.html",
+    "page208_fix-fix-repair-cost.html",
+    "page209_home-repair-home-repair-services.html",
+    "page208_oven-oven-repairs.html",
+    "page210_fix-fix-repair-services.html",
+    "page210_handyman-handyman-services.html",
+    "page210_jewelry-jewelry-repairs.html",
+    "page212_oven-oven-home-repair.html",
+    "page212_jewelry-jewelry-repair-checklist.html",
+    "page212_handyman-handymen-near-me.html",
+    "page214_jewelry-jewelry-home-repair.html",
+    "page212_fix-fix-repairs-near-me.html",
+    "page210_oven-oven-repair-checklist.html",
+    "page214_DIY-diy.html",
+    "page214_oven-oven-repair-guide.html",
+    "page211_home-repair-home-repairs-near-me.html",
+    "page216_oven-oven-repair-cost.html",
+    "page216_DIY-diy-near-me.html",
+    "page218_DIY-diy-tips.html",
+    "page218_jewelry-jewelry-repair-cost.html",
+    "page216_jewelry-jewelry-repair-guide.html",
+    "page220_DIY-diys.html",
+    "page220_jewelry-jewelry-repair-services.html",
+    "page218_oven-oven-repair-services.html",
+    "page220_oven-oven-repairs-near-me.html",
+    "page222_jewelry-jewelry-repairs-near-me.html",
+    "page224_sink-sink-repair-near-me.html",
+    "page222_DIY-diy-checklist.html",
+    "page224_DIY-diy-home.html",
+    "page224_electronics-electronics-repair.html",
+    "page222_sink-sink-repair.html",
+    "page228_sink-sink-repairs.html",
+    "page228_DIY-diy-cost.html",
+    "page226_electronics-electronics-repair-near-me.html",
+    "page226_DIY-diy-guide.html",
+    "page226_sink-sink-repair-tips.html",
+    "page228_electronics-electronics-repair-tips.html",
+    "page230_DIY-diy-services.html",
+    "page230_electronics-electronics-repairs.html",
+    "page232_sink-sink-home-repair.html",
+    "page232_electronics-electronics-repair-checklist.html",
+    "page232_DIY-diys-near-me.html",
+    "page234_electronics-electronics-home-repair.html",
+    "page230_sink-sink-repair-checklist.html",
+    "page236_electronics-electronics-repair-guide.html",
+    "page234_sink-sink-repair-guide.html",
+    "page234_home-improvement-home-improvement.html",
+    "page236_home-improvement-home-improvement-near-me.html",
+    "page238_electronics-electronics-repair-cost.html",
+    "page23_hvac-furnace-repair.html",
+    "page238_home-improvement-home-improvement-tips.html",
+    "page236_sink-sink-repair-cost.html",
+    "page238_sink-sink-repair-services.html",
+    "page240_electronics-electronics-repair-services.html",
+    "page240_sink-sink-repairs-near-me.html",
+    "page240_home-improvement-home-improvements.html",
+    "page244_home-improvement-home-improvement-home.html",
+    "page242_toilet-toilet-repair.html",
+    "page242_electronics-electronics-repairs-near-me.html",
+    "page246_computer-computer-repair-near-me.html",
+    "page246_home-improvement-home-improvement-guide.html",
+    "page242_home-improvement-home-improvement-checklist.html",
+    "page244_computer-computer-repair.html",
+    "page244_toilet-toilet-repair-near-me.html",
+    "page246_toilet-toilet-repair-tips.html",
+    "page248_toilet-toilet-repairs.html",
+    "page248_computer-computer-repair-tips.html",
+    "page248_home-improvement-home-improvement-cost.html",
+    "page250_computer-computer-repairs.html",
+    "page250_toilet-toilet-repair-checklist.html",
+    "page252_computer-computer-repair-checklist.html",
+    "page250_home-improvement-home-improvement-services.html",
+    "page252_toilet-toilet-home-repair.html",
+    "page25_hvac-boiler-repair.html",
+    "page254_toilet-toilet-repair-guide.html",
+    "page256_computer-computer-repair-guide.html",
+    "page254_computer-computer-home-repair.html",
+    "page258_computer-computer-repair-cost.html",
+    "page256_toilet-toilet-repair-cost.html",
+    "page258_toilet-toilet-repair-services.html",
+    "page252_home-improvement-home-improvements-near-me.html",
+    "page262_computer-computer-repairs-near-me.html",
+    "page260_toilet-toilet-repairs-near-me.html",
+    "page262_carpet-carpet-repair.html",
+    "page264_carpet-carpet-repair-near-me.html",
+    "page260_computer-computer-repair-services.html",
+    "page264_mobile-mobile-repair.html",
+    "page266_carpet-carpet-repair-tips.html",
+    "page268_carpet-carpet-repairs.html",
+    "page270_carpet-carpet-repair-checklist.html",
+    "page268_mobile-mobile-repair-tips.html",
+    "page272_mobile-mobile-repair-checklist.html",
+    "page272_carpet-carpet-home-repair.html",
+    "page274_mobile-mobile-home-repair.html",
+    "page274_carpet-carpet-repair-guide.html",
+    "page266_mobile-mobile-repair-near-me.html",
+    "page276_mobile-mobile-repair-guide.html",
+    "page276_carpet-carpet-repair-cost.html",
+    "page270_mobile-mobile-repairs.html",
+    "page278_carpet-carpet-repair-services.html",
+    "page278_mobile-mobile-repair-cost.html",
+    "page280_carpet-carpet-repairs-near-me.html",
+    "page27_hvac-ac-repair.html",
+    "page280_mobile-mobile-repair-services.html",
+    "page286_flooring-flooring-repair-tips.html",
+    "page284_flooring-flooring-repair-near-me.html",
+    "page282_mobile-mobile-repairs-near-me.html",
+    "page284_phone-phone-repair.html",
+    "page282_flooring-flooring-repair.html",
+    "page286_phone-phone-repair-near-me.html",
+    "page290_flooring-flooring-repair-checklist.html",
+    "page292_flooring-flooring-home-repair.html",
+    "page294_flooring-flooring-repair-guide.html",
+    "page290_phone-phone-repairs.html",
+    "page288_flooring-flooring-repairs.html",
+    "page288_phone-phone-repair-tips.html",
+    "page292_phone-phone-repair-checklist.html",
+    "page296_flooring-flooring-repair-cost.html",
+    "page294_phone-phone-home-repair.html",
+    "page296_phone-phone-repair-guide.html",
+    "page29_hvac-hvac-maintenance.html",
+    "page302_phone-phone-repairs-near-me.html",
+    "page298_flooring-flooring-repair-services.html",
+    "page300_phone-phone-repair-services.html",
+    "page298_phone-phone-repair-cost.html",
+    "page300_flooring-flooring-repairs-near-me.html",
+    "page302_chimney-chimney-repair.html",
+    "page306_camera-camera-repair-near-me.html",
+    "page306_chimney-chimney-repair-tips.html",
+    "page304_camera-camera-repair.html",
+    "page308_chimney-chimney-repairs.html",
+    "page308_camera-camera-repair-tips.html",
+    "page304_chimney-chimney-repair-near-me.html",
+    "page310_chimney-chimney-repair-checklist.html",
+    "page310_camera-camera-repairs.html",
+    "page312_camera-camera-repair-checklist.html",
+    "page318_chimney-chimney-repair-services.html",
+    "page316_camera-camera-repair-guide.html",
+    "page316_chimney-chimney-repair-cost.html",
+    "page318_camera-camera-repair-cost.html",
+    "page314_chimney-chimney-repair-guide.html",
+    "page314_camera-camera-home-repair.html",
+    "page312_chimney-chimney-home-repair.html",
+    "page320_camera-camera-repair-services.html",
+    "page322_camera-camera-repairs-near-me.html",
+    "page324_garbage-garbage-repair-near-me.html",
+    "page31_hvac-heat-pump-repair.html",
+    "page322_garbage-garbage-repair.html",
+    "page320_chimney-chimney-repairs-near-me.html",
+    "page326_garbage-garbage-repair-tips.html",
+    "page328_garbage-garbage-repairs.html",
+    "page332_garbage-garbage-home-repair.html",
+    "page338_garbage-garbage-repair-services.html",
+    "page33_hvac-duct-repair.html",
+    "page336_garbage-garbage-repair-cost.html",
+    "page34_fireplace-fireplace-repair.html",
+    "page334_garbage-garbage-repair-guide.html",
+    "page330_garbage-garbage-repair-checklist.html",
+    "page38_fireplace-fireplace-repair-tips.html",
+    "page36_hvac-furnace-repair.html",
+    "page36_fireplace-fireplace-repair-near-me.html",
+    "page35_hvac-thermostat-installation.html",
+    "page37_hvac-air-filter-replacement.html",
+    "page40_fireplace-fireplace-repairs.html",
+    "page39_hvac-vent-cleaning.html",
+    "page40_hvac-ac-repair.html",
+    "page38_hvac-boiler-repair.html",
+    "page44_fireplace-fireplace-home-repair.html",
+    "page43_hvac-boiler-repair.html",
+    "page42_hvac-hvac-maintenance.html",
+    "page41_hvac-furnace-repair.html",
+    "page41_hvac-heat-recovery-ventilator.html",
+    "page42_fireplace-fireplace-repair-checklist.html",
+    "page44_hvac-heat-pump-repair.html",
+    "page45_hvac-ac-repair.html",
+    "page46_fireplace-fireplace-repair-guide.html",
+    "page48_fireplace-fireplace-repair-cost.html",
+    "page47_hvac-hvac-maintenance.html",
+    "page48_hvac-thermostat-installation.html",
+    "page46_hvac-duct-repair.html",
+    "page49_hvac-heat-pump-repair.html",
+    "page50_fireplace-fireplace-repair-services.html",
+    "page50_hvac-air-filter-replacement.html",
+    "page54_hvac-heat-recovery-ventilator.html",
+    "page53_hvac-thermostat-installation.html",
+    "page52_fireplace-fireplace-repairs-near-me.html",
+    "page51_hvac-duct-repair.html",
+    "page52_hvac-vent-cleaning.html",
+    "page53_service-plumbing-service.html",
+    "page54_pool-pool-repair.html",
+    "page55_hvac-air-filter-replacement.html",
+    "page57_hvac-vent-cleaning.html",
+    "page56_pool-pool-repair-near-me.html",
+    "page55_service-plumbing-service-near-me.html",
+    "page56_hvac-water-heater-repair.html",
+    "page57_service-plumbing-service-tips.html",
+    "page58_hvac-garage-repair.html",
+    "page59_hvac-heat-recovery-ventilator.html",
+    "page58_pool-pool-repair-tips.html",
+    "page60_hvac-security-system.html",
+    "page60_pool-pool-repairs.html",
+    "page62_pool-pool-repair-checklist.html",
+    "page61_service-plumbing-service-checklist.html",
+    "page62_hvac-energy-repair.html",
+    "page62_lighting-lighting-repair.html",
+    "page61_hvac-water-heater-repair.html",
+    "page59_service-plumbing-services.html",
+    "page63_hvac-garage-repair.html",
+    "page62_windows-windows-repair.html",
+    "page64_clothing-clothing-repair.html",
+    "page63_service-plumbing-home-service.html",
+    "page64_lighting-lighting-repair-near-me.html",
+    "page64_pool-pool-home-repair.html",
+    "page64_hvac-insulation-repair.html",
+    "page65_hvac-security-system.html",
+    "page66_clothing-clothing-repair-near-me.html",
+    "page66_lighting-lighting-repair-tips.html",
+    "page66_pool-pool-repair-guide.html",
+    "page64_windows-windows-repair-near-me.html",
+    "page65_service-plumbing-service-guide.html",
+    "page66_windows-windows-repair-tips.html",
+    "page67_hvac-energy-repair.html",
+    "page67_service-plumbing-service-cost.html",
+    "page68_pool-pool-repair-cost.html",
+    "page68_clothing-clothing-repair-tips.html",
+    "page68_lighting-lighting-repairs.html",
+    "page69_hvac-insulation-repair.html",
+    "page68_windows-windows-repairs.html",
+    "page69_service-plumbing-service-providers.html",
+    "page70_lighting-lighting-repair-checklist.html",
+    "page70_clothing-clothing-repairs.html",
+    "page70_pool-pool-repair-services.html",
+    "page70_windows-windows-repair-checklist.html",
+    "page71_service-plumbing-service-near-me.html",
+    "page72_windows-windows-home-repair.html",
+    "page74_lighting-lighting-repair-guide.html",
+    "page72_pool-pool-repairs-near-me.html",
+    "page74_walking-walking-repair.html",
+    "page74_clothing-clothing-home-repair.html",
+    "page73_contractor-contractor.html",
+    "page72_lighting-lighting-home-repair.html",
+    "page72_clothing-clothing-repair-checklist.html",
+    "page74_windows-windows-repair-guide.html",
+    "page75_contractor-contractor-near-me.html",
+    "page76_clothing-clothing-repair-guide.html",
+    "page76_walking-walking-repair-near-me.html",
+    "page76_lighting-lighting-repair-cost.html",
+    "page76_windows-windows-repair-cost.html",
+    "page78_clothing-clothing-repair-cost.html",
+    "page77_contractor-contractor-tips.html",
+    "page78_lighting-lighting-repair-services.html",
+    "page79_contractor-contractors.html",
+    "page80_clothing-clothing-repair-services.html",
+    "page78_walking-walking-repair-tips.html",
+    "page78_windows-windows-repair-services.html",
+    "page80_windows-windows-repairs-near-me.html",
+    "page80_lighting-lighting-repairs-near-me.html",
+    "page82_appliances-appliance-repair.html",
+    "page80_walking-walking-repairs.html",
+    "page81_contractor-contractor-checklist.html",
+    "page82_clothing-clothing-repairs-near-me.html",
+    "page82_doors-doors-repair.html",
+    "page84_doors-doors-repair-near-me.html",
+    "page83_contractor-contractor-home.html",
+    "page84_appliances-appliance-repair-near-me.html",
+    "page82_walking-walking-repair-checklist.html",
+    "page85_contractor-contractor-guide.html",
+    "page84_walking-walking-home-repair.html",
+    "page86_appliances-appliance-repair-tips.html",
+    "page84_fabric-fabric-repair.html",
+    "page86_doors-doors-repair-tips.html",
+    "page86_fabric-fabric-repair-near-me.html",
+    "page87_contractor-contractor-cost.html",
+    "page88_doors-doors-repairs.html",
+    "page88_appliances-appliance-repairs.html",
+    "page86_walking-walking-repair-guide.html",
+    "page88_walking-walking-repair-cost.html",
+    "page90_appliances-appliance-repair-checklist.html",
+    "page90_doors-doors-repair-checklist.html",
+    "page91_contractor-contractors-near-me.html",
+    "page89_contractor-contractor-services.html",
+    "page88_fabric-fabric-repair-tips.html",
+    "page90_fabric-fabric-repairs.html",
+    "page90_walking-walking-repair-services.html",
+    "page92_appliances-appliance-home-repair.html",
+    "page92_doors-doors-home-repair.html",
+    "page92_fabric-fabric-repair-checklist.html",
+    "page93_repair-service-repair-service.html",
+    "page94_fabric-fabric-home-repair.html",
+    "page92_walking-walking-repairs-near-me.html",
+    "page94_home-repair-home-repair.html",
+    "page94_appliances-appliance-repair-guide.html",
+    "page94_doors-doors-repair-guide.html",
+    "page95_repair-service-repair-service-near-me.html",
+    "page94_stairs-stairs-repair.html",
+    "page96_appliances-appliance-repair-cost.html",
+    "page96_fabric-fabric-repair-guide.html",
+    "page96_home-repair-home-repair-near-me.html",
+    "page96_doors-doors-repair-cost.html",
+    "page96_stairs-stairs-repair-near-me.html",
+    "page97_repair-service-repair-service-tips.html",
+    "page98_appliances-appliance-repair-services.html",
+    "page98_doors-doors-repair-services.html",
+    "page98_fabric-fabric-repair-cost.html",
+    "page98_home-repair-home-repair-tips.html",
+    "page99_repair-service-repair-services.html",
+    "page98_stairs-stairs-repair-tips.html"
+  ],
+  "bad_json": 0,
+  "bad_url_pages": [
+    "page09-hvac-system.html",
+    "page11-lawn.html",
+    "page15-checklist.html",
+    "page14-paint.html",
+    "page16-pipe.html",
+    "page13-safety.html",
+    "page12-pests.html",
+    "page07-toilet.html",
+    "page10-roof-gut.html",
+    "page06-electrical.html",
+    "index.html",
+    "page18-winterize.html",
+    "page17-bathroom-sink.html",
+    "page19-bed-bug-bites.html",
+    "page20-toddler-bed.html",
+    "page19-garden-bed.html",
+    "page21-mattress.html"
+  ],
+  "stale": [
+    "page01-afford.html",
+    "page09-hvac-system.html",
+    "page04-hvac-filter.html",
+    "page11-lawn.html",
+    "page15-checklist.html",
+    "page02-preapproval.html",
+    "page14-paint.html",
+    "page16-pipe.html",
+    "page13-safety.html",
+    "page12-pests.html",
+    "page07-toilet.html",
+    "page10-roof-gut.html",
+    "page03-leaky-faucet.html",
+    "page05-unclog-sink.html",
+    "page06-electrical.html",
+    "index.html",
+    "page100_fabric-fabric-repair-services.html",
+    "page100_stairs-stairs-repairs.html",
+    "page100_appliances-appliance-repairs-near-me.html",
+    "page18-winterize.html",
+    "page102_home-repair-home-repair-checklist.html",
+    "page102_fabric-fabric-repairs-near-me.html",
+    "page100_home-repair-home-repairs.html",
+    "page17-bathroom-sink.html",
+    "page19-bed-bug-bites.html",
+    "page101_repair-service-repair-service-checklist.html",
+    "page102_plumbing-repair-plumbing-repair.html",
+    "page20-toddler-bed.html",
+    "page19-garden-bed.html",
+    "page100_doors-doors-repairs-near-me.html",
+    "page21-mattress.html",
+    "page102_siding-siding-repair.html",
+    "page106_siding-siding-repair-tips.html",
+    "page104_siding-siding-repair-near-me.html",
+    "page104_home-repair-home-home-repair.html",
+    "page105_repair-service-repair-service-guide.html",
+    "page108_dry-cleaning-dry-cleaning-tips.html",
+    "page102_stairs-stairs-repair-checklist.html",
+    "page104_dry-cleaning-dry-cleaning.html",
+    "page103_repair-service-repair-home-service.html",
+    "page104_plumbing-repair-plumbing-repair-near-me.html",
+    "page106_home-repair-home-repair-guide.html",
+    "page106_stairs-stairs-repair-guide.html",
+    "page104_stairs-stairs-home-repair.html",
+    "page106_plumbing-repair-plumbing-repair-tips.html",
+    "page107_repair-service-repair-service-cost.html",
+    "page106_dry-cleaning-dry-cleaning-near-me.html",
+    "page108_home-repair-home-repair-cost.html",
+    "page109_repair-service-repair-service-providers.html",
+    "page112_siding-siding-home-repair.html",
+    "page108_plumbing-repair-plumbing-repairs.html",
+    "page110_siding-siding-repair-checklist.html",
+    "page108_stairs-stairs-repair-cost.html",
+    "page110_home-repair-home-repair-services.html",
+    "page111_repair-service-repair-service-near-me.html",
+    "page110_dry-cleaning-dry-cleanings.html",
+    "page112_plumbing-repair-plumbing-home-repair.html",
+    "page112_stairs-stairs-repairs-near-me.html",
+    "page110_plumbing-repair-plumbing-repair-checklist.html",
+    "page108_siding-siding-repairs.html",
+    "page112_home-repair-home-repairs-near-me.html",
+    "page112_dry-cleaning-dry-cleaning-checklist.html",
+    "page110_stairs-stairs-repair-services.html",
+    "page113_maintenance-maintenance.html",
+    "page114_dry-cleaning-dry-cleaning-home-repair.html",
+    "page114_handyman-services-handyman.html",
+    "page114_services-service.html",
+    "page114_upholstery-upholstery-repair.html",
+    "page115_maintenance-maintenance-near-me.html",
+    "page114_plumbing-repair-plumbing-repair-guide.html",
+    "page116_siding-siding-repair-cost.html",
+    "page116_plumbing-repair-plumbing-repair-cost.html",
+    "page114_railing-railing-repair.html",
+    "page117_maintenance-maintenance-tips.html",
+    "page116_railing-railing-repair-near-me.html",
+    "page116_services-service-near-me.html",
+    "page114_siding-siding-repair-guide.html",
+    "page116_handyman-services-handyman-near-me.html",
+    "page116_dry-cleaning-dry-cleaning-guide.html",
+    "page116_upholstery-upholstery-repair-near-me.html",
+    "page118_handyman-services-handyman-tips.html",
+    "page118_dry-cleaning-dry-cleaning-cost.html",
+    "page120_handyman-services-handymen.html",
+    "page118_railing-railing-repair-tips.html",
+    "page118_services-service-tips.html",
+    "page118_plumbing-repair-plumbing-repair-services.html",
+    "page120_siding-siding-repairs-near-me.html",
+    "page120_plumbing-repair-plumbing-repairs-near-me.html",
+    "page119_maintenance-maintenance-services.html",
+    "page120_dry-cleaning-dry-cleaning-services.html",
+    "page118_siding-siding-repair-services.html",
+    "page120_services-services.html",
+    "page120_railing-railing-repairs.html",
+    "page118_upholstery-upholstery-repair-tips.html",
+    "page120_upholstery-upholstery-repairs.html",
+    "page121_maintenance-maintenance-checklist.html",
+    "page122_dry-cleaning-dry-cleanings-near-me.html",
+    "page122_deck-deck-repair.html",
+    "page123_maintenance-maintenance-home.html",
+    "page122_handyman-services-handyman-checklist.html",
+    "page122_services-service-checklist.html",
+    "page124_handyman-services-handyman-home.html",
+    "page124_upholstery-upholstery-home-repair.html",
+    "page124_railing-railing-home-repair.html",
+    "page124_hearing-hearing-repair.html",
+    "page122_railing-railing-repair-checklist.html",
+    "page125_maintenance-maintenance-guide.html",
+    "page122_upholstery-upholstery-repair-checklist.html",
+    "page126_deck-deck-repair-tips.html",
+    "page124_deck-deck-repair-near-me.html",
+    "page126_hearing-hearing-repair-near-me.html",
+    "page124_services-service-home.html",
+    "page126_handyman-services-handyman-guide.html",
+    "page126_railing-railing-repair-guide.html",
+    "page126_services-service-guide.html",
+    "page128_handyman-services-handyman-cost.html",
+    "page128_railing-railing-repair-cost.html",
+    "page127_maintenance-maintenance-cost.html",
+    "page128_services-service-cost.html",
+    "page129_maintenance-maintenance-providers.html",
+    "page126_upholstery-upholstery-repair-guide.html",
+    "page128_hearing-hearing-repair-tips.html",
+    "page128_upholstery-upholstery-repair-cost.html",
+    "page128_deck-deck-repairs.html",
+    "page130_handyman-services-handyman-services.html",
+    "page130_deck-deck-repair-checklist.html",
+    "page130_hearing-hearing-repairs.html",
+    "page130_services-service-providers.html",
+    "page130_railing-railing-repair-services.html",
+    "page131_maintenance-maintenance-near-me.html",
+    "page130_upholstery-upholstery-repair-services.html",
+    "page132_handyman-services-handymen-near-me.html",
+    "page132_railing-railing-repairs-near-me.html",
+    "page132_deck-deck-home-repair.html",
+    "page134_appliances-appliance-repair.html",
+    "page132_hearing-hearing-repair-checklist.html",
+    "page132_services-service-near-me.html",
+    "page134_deck-deck-repair-guide.html",
+    "page134_contractors-contractor.html",
+    "page133_handyman-handyman.html",
+    "page132_upholstery-upholstery-repairs-near-me.html",
+    "page134_home-improvement-home-improvement.html",
+    "page134_hearing-hearing-home-repair.html",
+    "page134_storage-storage-repair.html",
+    "page136_appliances-appliance-repair-near-me.html",
+    "page135_handyman-handyman-near-me.html",
+    "page136_deck-deck-repair-cost.html",
+    "page136_contractors-contractor-near-me.html",
+    "page136_hearing-hearing-repair-guide.html",
+    "page138_appliances-appliance-repair-tips.html",
+    "page136_storage-storage-repair-near-me.html",
+    "page137_handyman-handyman-tips.html",
+    "page138_deck-deck-repair-services.html",
+    "page138_contractors-contractor-tips.html",
+    "page136_home-improvement-home-improvement-near-me.html",
+    "page138_home-improvement-home-improvement-tips.html",
+    "page138_hearing-hearing-repair-cost.html",
+    "page138_storage-storage-repair-tips.html",
+    "page139_handyman-handymen.html",
+    "page140_appliances-appliance-repairs.html",
+    "page140_contractors-contractors.html",
+    "page140_hearing-hearing-repair-services.html",
+    "page140_home-improvement-home-improvements.html",
+    "page140_storage-storage-repairs.html",
+    "page140_deck-deck-repairs-near-me.html",
+    "page142_pest_control-pest_control-repair.html",
+    "page142_contractors-contractor-checklist.html",
+    "page142_hearing-hearing-repairs-near-me.html",
+    "page142_appliances-appliance-repair-checklist.html",
+    "page142_storage-storage-repair-checklist.html",
+    "page143_handyman-handyman-home.html",
+    "page141_handyman-handyman-checklist.html",
+    "page142_home-improvement-home-improvement-checklist.html",
+    "page144_contractors-contractor-home.html",
+    "page144_appliances-appliance-home-repair.html",
+    "page144_footwear-footwear-repair.html",
+    "page144_storage-storage-home-repair.html",
+    "page144_home-improvement-home-improvement-home.html",
+    "page144_pest_control-pest_control-repair-near-me.html",
+    "page146_appliances-appliance-repair-guide.html",
+    "page145_handyman-handyman-guide.html",
+    "page146_contractors-contractor-guide.html",
+    "page146_home-improvement-home-improvement-guide.html",
+    "page146_pest_control-pest_control-repair-tips.html",
+    "page148_appliances-appliance-repair-cost.html",
+    "page147_handyman-handyman-cost.html",
+    "page146_footwear-footwear-repair-near-me.html",
+    "page148_contractors-contractor-cost.html",
+    "page146_storage-storage-repair-guide.html",
+    "page148_footwear-footwear-repair-tips.html",
+    "page149_handyman-handyman-services.html",
+    "page148_home-improvement-home-improvement-cost.html",
+    "page148_storage-storage-repair-cost.html",
+    "page148_pest_control-pest_control-repairs.html",
+    "page150_footwear-footwear-repairs.html",
+    "page150_appliances-appliance-repair-services.html",
+    "page150_pest_control-pest_control-repair-checklist.html",
+    "page150_contractors-contractor-services.html",
+    "page152_footwear-footwear-repair-checklist.html",
+    "page152_appliances-appliance-repairs-near-me.html",
+    "page151_handyman-handymen-near-me.html",
+    "page150_storage-storage-repair-services.html",
+    "page152_contractors-contractors-near-me.html",
+    "page150_home-improvement-home-improvement-services.html",
+    "page152_pest_control-pest_control-home-repair.html",
+    "page152_home-improvement-home-improvements-near-me.html",
+    "page152_storage-storage-repairs-near-me.html",
+    "page154_clothing-clothing-repair.html",
+    "page154_home-home-repair.html",
+    "page153_DIY-diy.html",
+    "page154_footwear-footwear-home-repair.html",
+    "page154_home-repair-services-home-repair-services.html",
+    "page154_pest_control-pest_control-repair-guide.html",
+    "page155_DIY-diy-near-me.html",
+    "page156_footwear-footwear-repair-guide.html",
+    "page156_home-repair-services-home-repair-services-near-me.html",
+    "page156_home-home-repair-near-me.html",
+    "page156_clothing-clothing-repair-near-me.html",
+    "page156_pest_control-pest_control-repair-cost.html",
+    "page154_repair-service-repair-service.html",
+    "page158_clothing-clothing-repair-tips.html",
+    "page158_pest_control-pest_control-repair-services.html",
+    "page158_repair-service-repair-service-tips.html",
+    "page156_repair-service-repair-service-near-me.html",
+    "page160_home-repair-services-home-repair-services-and-repairs.html",
+    "page157_DIY-diy-tips.html",
+    "page159_DIY-diys.html",
+    "page161_DIY-diy-checklist.html",
+    "page160_home-home-repairs.html",
+    "page160_footwear-footwear-repair-services.html",
+    "page160_repair-service-repair-services.html",
+    "page160_pest_control-pest_control-repairs-near-me.html",
+    "page160_clothing-clothing-repairs.html",
+    "page162_clothing-clothing-repair-checklist.html",
+    "page162_dryer-dryer-repair.html",
+    "page162_footwear-footwear-repairs-near-me.html",
+    "page162_home-home-repair-checklist.html",
+    "page164_home-home-home-repair.html",
+    "page163_DIY-diy-home.html",
+    "page164_clothing-clothing-home-repair.html",
+    "page162_home-repair-services-home-repair-services-near-me.html",
+    "page164_dryer-dryer-repair-near-me.html",
+    "page164_home-repair-services-home-repair-services-companies.html",
+    "page162_repair-service-repair-service-checklist.html",
+    "page164_repair-service-repair-home-service.html",
+    "page164_watch-watch-repair.html",
+    "page165_DIY-diy-guide.html",
+    "page166_home-home-repair-guide.html",
+    "page166_dryer-dryer-repair-tips.html",
+    "page166_clothing-clothing-repair-guide.html",
+    "page166_repair-service-repair-service-guide.html",
+    "page166_watch-watch-repair-near-me.html",
+    "page167_DIY-diy-cost.html",
+    "page166_home-repair-services-home-repair-services-cities.html",
+    "page168_dryer-dryer-repairs.html",
+    "page168_clothing-clothing-repair-cost.html",
+    "page168_repair-service-repair-service-cost.html",
+    "page168_home-home-repair-cost.html",
+    "page168_home-repair-services-home-repair-services-providers.html",
+    "page170_clothing-clothing-repair-services.html",
+    "page169_DIY-diy-services.html",
+    "page168_watch-watch-repair-tips.html",
+    "page170_dryer-dryer-repair-checklist.html",
+    "page170_home-home-repair-services.html",
+    "page172_clothing-clothing-repairs-near-me.html",
+    "page170_repair-service-repair-service-providers.html",
+    "page171_DIY-diys-near-me.html",
+    "page172_dryer-dryer-home-repair.html",
+    "page172_home-repair-services-home-repair-services-by-city.html",
+    "page170_home-repair-services-home-repair-services-nationwide.html",
+    "page170_watch-watch-repairs.html",
+    "page172_home-home-repairs-near-me.html",
+    "page172_repair-service-repair-service-near-me.html",
+    "page174_dryer-dryer-repair-guide.html",
+    "page174_fabric-fabric-repair.html",
+    "page172_watch-watch-repair-checklist.html",
+    "page173_home-improvement-home-improvement.html",
+    "page174_help-help-repair.html",
+    "page174_maintenance-maintenance.html",
+    "page175_home-improvement-home-improvement-near-me.html",
+    "page176_fabric-fabric-repair-near-me.html",
+    "page174_watch-watch-home-repair.html",
+    "page176_help-help-repair-near-me.html",
+    "page174_home-repair-services-home-repair-services-for-seniors.html",
+    "page176_dryer-dryer-repair-cost.html",
+    "page176_local-home-repairs-local-home-repair.html",
+    "page178_dryer-dryer-repair-services.html",
+    "page176_watch-watch-repair-guide.html",
+    "page176_maintenance-maintenance-near-me.html",
+    "page177_home-improvement-home-improvement-tips.html",
+    "page178_local-home-repairs-local-home-repair-near-me.html",
+    "page178_fabric-fabric-repair-tips.html",
+    "page178_maintenance-maintenance-tips.html",
+    "page178_help-help-repair-tips.html",
+    "page180_dryer-dryer-repairs-near-me.html",
+    "page178_watch-watch-repair-cost.html",
+    "page179_home-improvement-home-improvements.html",
+    "page180_fabric-fabric-repairs.html",
+    "page180_local-home-repairs-local-home-repair-tips.html",
+    "page180_help-help-repairs.html",
+    "page180_watch-watch-repair-services.html",
+    "page180_maintenance-maintenance-services.html",
+    "page181_home-improvement-home-improvement-checklist.html",
+    "page182_fabric-fabric-repair-checklist.html",
+    "page182_refrigerator-refrigerator-repair.html",
+    "page182_local-home-repairs-local-home-repairs.html",
+    "page182_watch-watch-repairs-near-me.html",
+    "page182_maintenance-maintenance-checklist.html",
+    "page183_home-improvement-home-improvement-home.html",
+    "page184_fabric-fabric-home-repair.html",
+    "page182_help-help-repair-checklist.html",
+    "page184_help-help-home-repair.html",
+    "page184_maintenance-maintenance-home.html",
+    "page184_local-home-repairs-local-home-repair-checklist.html",
+    "page184_refrigerator-refrigerator-repair-near-me.html",
+    "page184_optical-optical-repair.html",
+    "page185_home-improvement-home-improvement-guide.html",
+    "page186_local-home-repairs-local-home-home-repair.html",
+    "page186_fabric-fabric-repair-guide.html",
+    "page186_help-help-repair-guide.html",
+    "page186_maintenance-maintenance-guide.html",
+    "page188_help-help-repair-cost.html",
+    "page187_home-improvement-home-improvement-cost.html",
+    "page188_local-home-repairs-local-home-repair-guide.html",
+    "page186_refrigerator-refrigerator-repair-tips.html",
+    "page188_fabric-fabric-repair-cost.html",
+    "page186_optical-optical-repair-near-me.html",
+    "page188_maintenance-maintenance-cost.html",
+    "page188_optical-optical-repair-tips.html",
+    "page188_refrigerator-refrigerator-repairs.html",
+    "page189_home-improvement-home-improvement-services.html",
+    "page190_fabric-fabric-repair-services.html",
+    "page190_local-home-repairs-local-home-repair-cost.html",
+    "page190_help-help-repair-services.html",
+    "page191_home-improvement-home-improvements-near-me.html",
+    "page190_optical-optical-repairs.html",
+    "page190_maintenance-maintenance-providers.html",
+    "page192_fabric-fabric-repairs-near-me.html",
+    "page190_refrigerator-refrigerator-repair-checklist.html",
+    "page192_local-home-repairs-local-home-repair-services.html",
+    "page192_maintenance-maintenance-near-me.html",
+    "page192_optical-optical-repair-checklist.html",
+    "page192_help-help-repairs-near-me.html",
+    "page192_refrigerator-refrigerator-home-repair.html",
+    "page193_home-repair-home-repair.html",
+    "page195_home-repair-home-repair-near-me.html",
+    "page194_fix-fix-repair.html",
+    "page194_handyman-handyman.html",
+    "page196_fix-fix-repair-near-me.html",
+    "page194_local-home-repairs-local-home-repairs-near-me.html",
+    "page194_refrigerator-refrigerator-repair-guide.html",
+    "page196_handyman-handyman-near-me.html",
+    "page158_home-home-repair-tips.html",
+    "page196_optical-optical-repair-guide.html",
+    "page194_optical-optical-home-repair.html",
+    "page158_footwear-footwear-repair-cost.html",
+    "page158_home-repair-services-home-repair-services-tips.html",
+    "page196_refrigerator-refrigerator-repair-cost.html",
+    "page197_home-repair-home-repair-tips.html",
+    "page198_fix-fix-repair-tips.html",
+    "page199_home-repair-home-repairs.html",
+    "page198_handyman-handyman-tips.html",
+    "page200_handyman-handymen.html",
+    "page198_refrigerator-refrigerator-repair-services.html",
+    "page200_fix-fix-repairs.html",
+    "page198_optical-optical-repair-cost.html",
+    "page200_optical-optical-repair-services.html",
+    "page200_refrigerator-refrigerator-repairs-near-me.html",
+    "page202_optical-optical-repairs-near-me.html",
+    "page202_handyman-handyman-checklist.html",
+    "page201_home-repair-home-repair-checklist.html",
+    "page202_fix-fix-repair-checklist.html",
+    "page202_oven-oven-repair.html",
+    "page203_home-repair-home-home-repair.html",
+    "page204_fix-fix-home-repair.html",
+    "page204_handyman-handyman-home.html",
+    "page204_oven-oven-repair-near-me.html",
+    "page204_jewelry-jewelry-repair.html",
+    "page206_oven-oven-repair-tips.html",
+    "page206_fix-fix-repair-guide.html",
+    "page206_jewelry-jewelry-repair-near-me.html",
+    "page206_handyman-handyman-guide.html",
+    "page205_home-repair-home-repair-guide.html",
+    "page207_home-repair-home-repair-cost.html",
+    "page208_handyman-handyman-cost.html",
+    "page208_jewelry-jewelry-repair-tips.html",
+    "page208_fix-fix-repair-cost.html",
+    "page209_home-repair-home-repair-services.html",
+    "page208_oven-oven-repairs.html",
+    "page210_fix-fix-repair-services.html",
+    "page210_handyman-handyman-services.html",
+    "page210_jewelry-jewelry-repairs.html",
+    "page212_oven-oven-home-repair.html",
+    "page212_jewelry-jewelry-repair-checklist.html",
+    "page212_handyman-handymen-near-me.html",
+    "page214_jewelry-jewelry-home-repair.html",
+    "page212_fix-fix-repairs-near-me.html",
+    "page210_oven-oven-repair-checklist.html",
+    "page214_DIY-diy.html",
+    "page214_oven-oven-repair-guide.html",
+    "page211_home-repair-home-repairs-near-me.html",
+    "page216_oven-oven-repair-cost.html",
+    "page216_DIY-diy-near-me.html",
+    "page218_DIY-diy-tips.html",
+    "page218_jewelry-jewelry-repair-cost.html",
+    "page216_jewelry-jewelry-repair-guide.html",
+    "page220_DIY-diys.html",
+    "page220_jewelry-jewelry-repair-services.html",
+    "page218_oven-oven-repair-services.html",
+    "page220_oven-oven-repairs-near-me.html",
+    "page222_jewelry-jewelry-repairs-near-me.html",
+    "page224_sink-sink-repair-near-me.html",
+    "page222_DIY-diy-checklist.html",
+    "page224_DIY-diy-home.html",
+    "page224_electronics-electronics-repair.html",
+    "page222_sink-sink-repair.html",
+    "page228_sink-sink-repairs.html",
+    "page228_DIY-diy-cost.html",
+    "page226_electronics-electronics-repair-near-me.html",
+    "page226_DIY-diy-guide.html",
+    "page226_sink-sink-repair-tips.html",
+    "page228_electronics-electronics-repair-tips.html",
+    "page230_DIY-diy-services.html",
+    "page230_electronics-electronics-repairs.html",
+    "page232_sink-sink-home-repair.html",
+    "page232_electronics-electronics-repair-checklist.html",
+    "page232_DIY-diys-near-me.html",
+    "page234_electronics-electronics-home-repair.html",
+    "page230_sink-sink-repair-checklist.html",
+    "page236_electronics-electronics-repair-guide.html",
+    "page234_sink-sink-repair-guide.html",
+    "page234_home-improvement-home-improvement.html",
+    "page236_home-improvement-home-improvement-near-me.html",
+    "page238_electronics-electronics-repair-cost.html",
+    "page23_hvac-furnace-repair.html",
+    "page238_home-improvement-home-improvement-tips.html",
+    "page236_sink-sink-repair-cost.html",
+    "page238_sink-sink-repair-services.html",
+    "page240_electronics-electronics-repair-services.html",
+    "page240_sink-sink-repairs-near-me.html",
+    "page240_home-improvement-home-improvements.html",
+    "page244_home-improvement-home-improvement-home.html",
+    "page242_toilet-toilet-repair.html",
+    "page242_electronics-electronics-repairs-near-me.html",
+    "page246_computer-computer-repair-near-me.html",
+    "page246_home-improvement-home-improvement-guide.html",
+    "page242_home-improvement-home-improvement-checklist.html",
+    "page244_computer-computer-repair.html",
+    "page244_toilet-toilet-repair-near-me.html",
+    "page246_toilet-toilet-repair-tips.html",
+    "page248_toilet-toilet-repairs.html",
+    "page248_computer-computer-repair-tips.html",
+    "page248_home-improvement-home-improvement-cost.html",
+    "page250_computer-computer-repairs.html",
+    "page250_toilet-toilet-repair-checklist.html",
+    "page252_computer-computer-repair-checklist.html",
+    "page250_home-improvement-home-improvement-services.html",
+    "page252_toilet-toilet-home-repair.html",
+    "page25_hvac-boiler-repair.html",
+    "page254_toilet-toilet-repair-guide.html",
+    "page256_computer-computer-repair-guide.html",
+    "page254_computer-computer-home-repair.html",
+    "page258_computer-computer-repair-cost.html",
+    "page256_toilet-toilet-repair-cost.html",
+    "page258_toilet-toilet-repair-services.html",
+    "page252_home-improvement-home-improvements-near-me.html",
+    "page262_computer-computer-repairs-near-me.html",
+    "page260_toilet-toilet-repairs-near-me.html",
+    "page262_carpet-carpet-repair.html",
+    "page264_carpet-carpet-repair-near-me.html",
+    "page260_computer-computer-repair-services.html",
+    "page264_mobile-mobile-repair.html",
+    "page266_carpet-carpet-repair-tips.html",
+    "page268_carpet-carpet-repairs.html",
+    "page270_carpet-carpet-repair-checklist.html",
+    "page268_mobile-mobile-repair-tips.html",
+    "page272_mobile-mobile-repair-checklist.html",
+    "page272_carpet-carpet-home-repair.html",
+    "page274_mobile-mobile-home-repair.html",
+    "page274_carpet-carpet-repair-guide.html",
+    "page266_mobile-mobile-repair-near-me.html",
+    "page276_mobile-mobile-repair-guide.html",
+    "page276_carpet-carpet-repair-cost.html",
+    "page270_mobile-mobile-repairs.html",
+    "page278_carpet-carpet-repair-services.html",
+    "page278_mobile-mobile-repair-cost.html",
+    "page280_carpet-carpet-repairs-near-me.html",
+    "page27_hvac-ac-repair.html",
+    "page280_mobile-mobile-repair-services.html",
+    "page286_flooring-flooring-repair-tips.html",
+    "page284_flooring-flooring-repair-near-me.html",
+    "page282_mobile-mobile-repairs-near-me.html",
+    "page284_phone-phone-repair.html",
+    "page282_flooring-flooring-repair.html",
+    "page286_phone-phone-repair-near-me.html",
+    "page290_flooring-flooring-repair-checklist.html",
+    "page292_flooring-flooring-home-repair.html",
+    "page294_flooring-flooring-repair-guide.html",
+    "page290_phone-phone-repairs.html",
+    "page288_flooring-flooring-repairs.html",
+    "page288_phone-phone-repair-tips.html",
+    "page292_phone-phone-repair-checklist.html",
+    "page296_flooring-flooring-repair-cost.html",
+    "page294_phone-phone-home-repair.html",
+    "page296_phone-phone-repair-guide.html",
+    "page29_hvac-hvac-maintenance.html",
+    "page302_phone-phone-repairs-near-me.html",
+    "page298_flooring-flooring-repair-services.html",
+    "page300_phone-phone-repair-services.html",
+    "page298_phone-phone-repair-cost.html",
+    "page300_flooring-flooring-repairs-near-me.html",
+    "page302_chimney-chimney-repair.html",
+    "page306_camera-camera-repair-near-me.html",
+    "page306_chimney-chimney-repair-tips.html",
+    "page304_camera-camera-repair.html",
+    "page308_chimney-chimney-repairs.html",
+    "page308_camera-camera-repair-tips.html",
+    "page304_chimney-chimney-repair-near-me.html",
+    "page310_chimney-chimney-repair-checklist.html",
+    "page310_camera-camera-repairs.html",
+    "page312_camera-camera-repair-checklist.html",
+    "page318_chimney-chimney-repair-services.html",
+    "page316_camera-camera-repair-guide.html",
+    "page316_chimney-chimney-repair-cost.html",
+    "page318_camera-camera-repair-cost.html",
+    "page314_chimney-chimney-repair-guide.html",
+    "page314_camera-camera-home-repair.html",
+    "page312_chimney-chimney-home-repair.html",
+    "page320_camera-camera-repair-services.html",
+    "page322_camera-camera-repairs-near-me.html",
+    "page324_garbage-garbage-repair-near-me.html",
+    "page31_hvac-heat-pump-repair.html",
+    "page322_garbage-garbage-repair.html",
+    "page320_chimney-chimney-repairs-near-me.html",
+    "page326_garbage-garbage-repair-tips.html",
+    "page328_garbage-garbage-repairs.html",
+    "page332_garbage-garbage-home-repair.html",
+    "page338_garbage-garbage-repair-services.html",
+    "page33_hvac-duct-repair.html",
+    "page336_garbage-garbage-repair-cost.html",
+    "page34_fireplace-fireplace-repair.html",
+    "page334_garbage-garbage-repair-guide.html",
+    "page330_garbage-garbage-repair-checklist.html",
+    "page38_fireplace-fireplace-repair-tips.html",
+    "page36_hvac-furnace-repair.html",
+    "page36_fireplace-fireplace-repair-near-me.html",
+    "page35_hvac-thermostat-installation.html",
+    "page37_hvac-air-filter-replacement.html",
+    "page40_fireplace-fireplace-repairs.html",
+    "page39_hvac-vent-cleaning.html",
+    "page40_hvac-ac-repair.html",
+    "page38_hvac-boiler-repair.html",
+    "page44_fireplace-fireplace-home-repair.html",
+    "page43_hvac-boiler-repair.html",
+    "page42_hvac-hvac-maintenance.html",
+    "page41_hvac-furnace-repair.html",
+    "page41_hvac-heat-recovery-ventilator.html",
+    "page42_fireplace-fireplace-repair-checklist.html",
+    "page44_hvac-heat-pump-repair.html",
+    "page45_hvac-ac-repair.html",
+    "page46_fireplace-fireplace-repair-guide.html",
+    "page48_fireplace-fireplace-repair-cost.html",
+    "page47_hvac-hvac-maintenance.html",
+    "page48_hvac-thermostat-installation.html",
+    "page46_hvac-duct-repair.html",
+    "page49_hvac-heat-pump-repair.html",
+    "page50_fireplace-fireplace-repair-services.html",
+    "page50_hvac-air-filter-replacement.html",
+    "page54_hvac-heat-recovery-ventilator.html",
+    "page53_hvac-thermostat-installation.html",
+    "page52_fireplace-fireplace-repairs-near-me.html",
+    "page51_hvac-duct-repair.html",
+    "page52_hvac-vent-cleaning.html",
+    "page53_service-plumbing-service.html",
+    "page54_pool-pool-repair.html",
+    "page55_hvac-air-filter-replacement.html",
+    "page57_hvac-vent-cleaning.html",
+    "page56_pool-pool-repair-near-me.html",
+    "page55_service-plumbing-service-near-me.html",
+    "page56_hvac-water-heater-repair.html",
+    "page57_service-plumbing-service-tips.html",
+    "page58_hvac-garage-repair.html",
+    "page59_hvac-heat-recovery-ventilator.html",
+    "page58_pool-pool-repair-tips.html",
+    "page60_hvac-security-system.html",
+    "page60_pool-pool-repairs.html",
+    "page62_pool-pool-repair-checklist.html",
+    "page61_service-plumbing-service-checklist.html",
+    "page62_hvac-energy-repair.html",
+    "page62_lighting-lighting-repair.html",
+    "page61_hvac-water-heater-repair.html",
+    "page59_service-plumbing-services.html",
+    "page63_hvac-garage-repair.html",
+    "page62_windows-windows-repair.html",
+    "page64_clothing-clothing-repair.html",
+    "page63_service-plumbing-home-service.html",
+    "page64_lighting-lighting-repair-near-me.html",
+    "page64_pool-pool-home-repair.html",
+    "page64_hvac-insulation-repair.html",
+    "page65_hvac-security-system.html",
+    "page66_clothing-clothing-repair-near-me.html",
+    "page66_lighting-lighting-repair-tips.html",
+    "page66_pool-pool-repair-guide.html",
+    "page64_windows-windows-repair-near-me.html",
+    "page65_service-plumbing-service-guide.html",
+    "page66_windows-windows-repair-tips.html",
+    "page67_hvac-energy-repair.html",
+    "page67_service-plumbing-service-cost.html",
+    "page68_pool-pool-repair-cost.html",
+    "page68_clothing-clothing-repair-tips.html",
+    "page68_lighting-lighting-repairs.html",
+    "page69_hvac-insulation-repair.html",
+    "page68_windows-windows-repairs.html",
+    "page69_service-plumbing-service-providers.html",
+    "page70_lighting-lighting-repair-checklist.html",
+    "page70_clothing-clothing-repairs.html",
+    "page70_pool-pool-repair-services.html",
+    "page70_windows-windows-repair-checklist.html",
+    "page71_service-plumbing-service-near-me.html",
+    "page72_windows-windows-home-repair.html",
+    "page74_lighting-lighting-repair-guide.html",
+    "page72_pool-pool-repairs-near-me.html",
+    "page74_walking-walking-repair.html",
+    "page74_clothing-clothing-home-repair.html",
+    "page73_contractor-contractor.html",
+    "page72_lighting-lighting-home-repair.html",
+    "page72_clothing-clothing-repair-checklist.html",
+    "page74_windows-windows-repair-guide.html",
+    "page75_contractor-contractor-near-me.html",
+    "page76_clothing-clothing-repair-guide.html",
+    "page76_walking-walking-repair-near-me.html",
+    "page76_lighting-lighting-repair-cost.html",
+    "page76_windows-windows-repair-cost.html",
+    "page78_clothing-clothing-repair-cost.html",
+    "page77_contractor-contractor-tips.html",
+    "page78_lighting-lighting-repair-services.html",
+    "page79_contractor-contractors.html",
+    "page80_clothing-clothing-repair-services.html",
+    "page78_walking-walking-repair-tips.html",
+    "page78_windows-windows-repair-services.html",
+    "page80_windows-windows-repairs-near-me.html",
+    "page80_lighting-lighting-repairs-near-me.html",
+    "page82_appliances-appliance-repair.html",
+    "page80_walking-walking-repairs.html",
+    "page81_contractor-contractor-checklist.html",
+    "page82_clothing-clothing-repairs-near-me.html",
+    "page82_doors-doors-repair.html",
+    "page84_doors-doors-repair-near-me.html",
+    "page83_contractor-contractor-home.html",
+    "page84_appliances-appliance-repair-near-me.html",
+    "page82_walking-walking-repair-checklist.html",
+    "page85_contractor-contractor-guide.html",
+    "page84_walking-walking-home-repair.html",
+    "page86_appliances-appliance-repair-tips.html",
+    "page84_fabric-fabric-repair.html",
+    "page86_doors-doors-repair-tips.html",
+    "page86_fabric-fabric-repair-near-me.html",
+    "page87_contractor-contractor-cost.html",
+    "page88_doors-doors-repairs.html",
+    "page88_appliances-appliance-repairs.html",
+    "page86_walking-walking-repair-guide.html",
+    "page88_walking-walking-repair-cost.html",
+    "page90_appliances-appliance-repair-checklist.html",
+    "page90_doors-doors-repair-checklist.html",
+    "page91_contractor-contractors-near-me.html",
+    "page89_contractor-contractor-services.html",
+    "page88_fabric-fabric-repair-tips.html",
+    "page90_fabric-fabric-repairs.html",
+    "page90_walking-walking-repair-services.html",
+    "page92_appliances-appliance-home-repair.html",
+    "page92_doors-doors-home-repair.html",
+    "page92_fabric-fabric-repair-checklist.html",
+    "page93_repair-service-repair-service.html",
+    "page94_fabric-fabric-home-repair.html",
+    "page92_walking-walking-repairs-near-me.html",
+    "page94_home-repair-home-repair.html",
+    "page94_appliances-appliance-repair-guide.html",
+    "page94_doors-doors-repair-guide.html",
+    "page95_repair-service-repair-service-near-me.html",
+    "page94_stairs-stairs-repair.html",
+    "page96_appliances-appliance-repair-cost.html",
+    "page96_fabric-fabric-repair-guide.html",
+    "page96_home-repair-home-repair-near-me.html",
+    "page96_doors-doors-repair-cost.html",
+    "page96_stairs-stairs-repair-near-me.html",
+    "page97_repair-service-repair-service-tips.html",
+    "page98_appliances-appliance-repair-services.html",
+    "page98_doors-doors-repair-services.html",
+    "page98_fabric-fabric-repair-cost.html",
+    "page98_home-repair-home-repair-tips.html",
+    "page99_repair-service-repair-services.html",
+    "page98_stairs-stairs-repair-tips.html"
+  ],
+  "stale_unknown": [],
+  "schema_types": {
+    "FAQPage": 17,
+    "Organization": 1,
+    "Article": 675
+  },
+  "failures": [
+    [
+      "page01-afford.html",
+      "FAIL",
+      "no meta; FAQPage-only"
+    ],
+    [
+      "page09-hvac-system.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page04-hvac-filter.html",
+      "FAIL",
+      "FAQPage-only"
+    ],
+    [
+      "page11-lawn.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page15-checklist.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page02-preapproval.html",
+      "FAIL",
+      "no meta; FAQPage-only"
+    ],
+    [
+      "page14-paint.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page16-pipe.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page13-safety.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page12-pests.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page07-toilet.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page10-roof-gut.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page03-leaky-faucet.html",
+      "FAIL",
+      "no meta; FAQPage-only"
+    ],
+    [
+      "page05-unclog-sink.html",
+      "FAIL",
+      "no meta; FAQPage-only"
+    ],
+    [
+      "page06-electrical.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "index.html",
+      "FAIL",
+      "bad-url 4; no BreadcrumbList"
+    ],
+    [
+      "page100_fabric-fabric-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page100_stairs-stairs-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page100_appliances-appliance-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page18-winterize.html",
+      "FAIL",
+      "bad-url 2; FAQPage-only"
+    ],
+    [
+      "page102_home-repair-home-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page102_fabric-fabric-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page100_home-repair-home-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page17-bathroom-sink.html",
+      "FAIL",
+      "no meta; bad-url 2; FAQPage-only"
+    ],
+    [
+      "page19-bed-bug-bites.html",
+      "FAIL",
+      "bad-url 2; no BreadcrumbList"
+    ],
+    [
+      "page101_repair-service-repair-service-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page102_plumbing-repair-plumbing-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page20-toddler-bed.html",
+      "FAIL",
+      "bad-url 1; no BreadcrumbList"
+    ],
+    [
+      "page19-garden-bed.html",
+      "FAIL",
+      "bad-url 1; no BreadcrumbList"
+    ],
+    [
+      "page100_doors-doors-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page21-mattress.html",
+      "FAIL",
+      "bad-url 1; no BreadcrumbList"
+    ],
+    [
+      "page102_siding-siding-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page106_siding-siding-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page104_siding-siding-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page104_home-repair-home-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page105_repair-service-repair-service-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page108_dry-cleaning-dry-cleaning-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page102_stairs-stairs-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page104_dry-cleaning-dry-cleaning.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page103_repair-service-repair-home-service.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page104_plumbing-repair-plumbing-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page106_home-repair-home-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page106_stairs-stairs-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page104_stairs-stairs-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page106_plumbing-repair-plumbing-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page107_repair-service-repair-service-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page106_dry-cleaning-dry-cleaning-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page108_home-repair-home-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page109_repair-service-repair-service-providers.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page112_siding-siding-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page108_plumbing-repair-plumbing-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page110_siding-siding-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page108_stairs-stairs-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page110_home-repair-home-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page111_repair-service-repair-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page110_dry-cleaning-dry-cleanings.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page112_plumbing-repair-plumbing-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page112_stairs-stairs-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page110_plumbing-repair-plumbing-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page108_siding-siding-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page112_home-repair-home-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page112_dry-cleaning-dry-cleaning-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page110_stairs-stairs-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page113_maintenance-maintenance.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page114_dry-cleaning-dry-cleaning-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page114_handyman-services-handyman.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page114_services-service.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page114_upholstery-upholstery-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page115_maintenance-maintenance-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page114_plumbing-repair-plumbing-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page116_siding-siding-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page116_plumbing-repair-plumbing-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page114_railing-railing-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page117_maintenance-maintenance-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page116_railing-railing-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page116_services-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page114_siding-siding-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page116_handyman-services-handyman-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page116_dry-cleaning-dry-cleaning-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page116_upholstery-upholstery-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page118_handyman-services-handyman-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page118_dry-cleaning-dry-cleaning-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page120_handyman-services-handymen.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page118_railing-railing-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page118_services-service-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page118_plumbing-repair-plumbing-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page120_siding-siding-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page120_plumbing-repair-plumbing-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page119_maintenance-maintenance-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page120_dry-cleaning-dry-cleaning-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page118_siding-siding-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page120_services-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page120_railing-railing-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page118_upholstery-upholstery-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page120_upholstery-upholstery-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page121_maintenance-maintenance-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page122_dry-cleaning-dry-cleanings-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page122_deck-deck-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page123_maintenance-maintenance-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page122_handyman-services-handyman-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page122_services-service-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page124_handyman-services-handyman-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page124_upholstery-upholstery-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page124_railing-railing-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page124_hearing-hearing-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page122_railing-railing-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page125_maintenance-maintenance-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page122_upholstery-upholstery-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page126_deck-deck-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page124_deck-deck-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page126_hearing-hearing-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page124_services-service-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page126_handyman-services-handyman-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page126_railing-railing-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page126_services-service-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page128_handyman-services-handyman-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page128_railing-railing-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page127_maintenance-maintenance-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page128_services-service-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page129_maintenance-maintenance-providers.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page126_upholstery-upholstery-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page128_hearing-hearing-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page128_upholstery-upholstery-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page128_deck-deck-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page130_handyman-services-handyman-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page130_deck-deck-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page130_hearing-hearing-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page130_services-service-providers.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page130_railing-railing-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page131_maintenance-maintenance-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page130_upholstery-upholstery-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page132_handyman-services-handymen-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page132_railing-railing-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page132_deck-deck-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page134_appliances-appliance-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page132_hearing-hearing-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page132_services-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page134_deck-deck-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page134_contractors-contractor.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page133_handyman-handyman.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page132_upholstery-upholstery-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page134_home-improvement-home-improvement.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page134_hearing-hearing-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page134_storage-storage-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page136_appliances-appliance-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page135_handyman-handyman-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page136_deck-deck-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page136_contractors-contractor-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page136_hearing-hearing-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page138_appliances-appliance-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page136_storage-storage-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page137_handyman-handyman-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page138_deck-deck-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page138_contractors-contractor-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page136_home-improvement-home-improvement-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page138_home-improvement-home-improvement-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page138_hearing-hearing-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page138_storage-storage-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page139_handyman-handymen.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page140_appliances-appliance-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page140_contractors-contractors.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page140_hearing-hearing-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page140_home-improvement-home-improvements.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page140_storage-storage-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page140_deck-deck-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page142_pest_control-pest_control-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page142_contractors-contractor-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page142_hearing-hearing-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page142_appliances-appliance-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page142_storage-storage-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page143_handyman-handyman-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page141_handyman-handyman-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page142_home-improvement-home-improvement-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page144_contractors-contractor-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page144_appliances-appliance-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page144_footwear-footwear-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page144_storage-storage-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page144_home-improvement-home-improvement-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page144_pest_control-pest_control-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page146_appliances-appliance-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page145_handyman-handyman-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page146_contractors-contractor-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page146_home-improvement-home-improvement-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page146_pest_control-pest_control-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page148_appliances-appliance-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page147_handyman-handyman-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page146_footwear-footwear-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page148_contractors-contractor-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page146_storage-storage-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page148_footwear-footwear-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page149_handyman-handyman-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page148_home-improvement-home-improvement-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page148_storage-storage-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page148_pest_control-pest_control-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page150_footwear-footwear-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page150_appliances-appliance-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page150_pest_control-pest_control-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page150_contractors-contractor-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page152_footwear-footwear-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page152_appliances-appliance-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page151_handyman-handymen-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page150_storage-storage-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page152_contractors-contractors-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page150_home-improvement-home-improvement-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page152_pest_control-pest_control-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page152_home-improvement-home-improvements-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page152_storage-storage-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page154_clothing-clothing-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page154_home-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page153_DIY-diy.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page154_footwear-footwear-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page154_home-repair-services-home-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page154_pest_control-pest_control-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page155_DIY-diy-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page156_footwear-footwear-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page156_home-repair-services-home-repair-services-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page156_home-home-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page156_clothing-clothing-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page156_pest_control-pest_control-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page154_repair-service-repair-service.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page158_clothing-clothing-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page158_pest_control-pest_control-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page158_repair-service-repair-service-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page156_repair-service-repair-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page160_home-repair-services-home-repair-services-and-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page157_DIY-diy-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page159_DIY-diys.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page161_DIY-diy-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page160_home-home-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page160_footwear-footwear-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page160_repair-service-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page160_pest_control-pest_control-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page160_clothing-clothing-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page162_clothing-clothing-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page162_dryer-dryer-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page162_footwear-footwear-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page162_home-home-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page164_home-home-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page163_DIY-diy-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page164_clothing-clothing-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page162_home-repair-services-home-repair-services-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page164_dryer-dryer-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page164_home-repair-services-home-repair-services-companies.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page162_repair-service-repair-service-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page164_repair-service-repair-home-service.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page164_watch-watch-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page165_DIY-diy-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page166_home-home-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page166_dryer-dryer-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page166_clothing-clothing-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page166_repair-service-repair-service-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page166_watch-watch-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page167_DIY-diy-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page166_home-repair-services-home-repair-services-cities.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page168_dryer-dryer-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page168_clothing-clothing-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page168_repair-service-repair-service-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page168_home-home-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page168_home-repair-services-home-repair-services-providers.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page170_clothing-clothing-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page169_DIY-diy-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page168_watch-watch-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page170_dryer-dryer-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page170_home-home-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page172_clothing-clothing-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page170_repair-service-repair-service-providers.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page171_DIY-diys-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page172_dryer-dryer-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page172_home-repair-services-home-repair-services-by-city.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page170_home-repair-services-home-repair-services-nationwide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page170_watch-watch-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page172_home-home-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page172_repair-service-repair-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page174_dryer-dryer-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page174_fabric-fabric-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page172_watch-watch-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page173_home-improvement-home-improvement.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page174_help-help-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page174_maintenance-maintenance.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page175_home-improvement-home-improvement-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page176_fabric-fabric-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page174_watch-watch-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page176_help-help-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page174_home-repair-services-home-repair-services-for-seniors.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page176_dryer-dryer-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page176_local-home-repairs-local-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page178_dryer-dryer-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page176_watch-watch-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page176_maintenance-maintenance-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page177_home-improvement-home-improvement-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page178_local-home-repairs-local-home-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page178_fabric-fabric-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page178_maintenance-maintenance-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page178_help-help-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page180_dryer-dryer-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page178_watch-watch-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page179_home-improvement-home-improvements.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page180_fabric-fabric-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page180_local-home-repairs-local-home-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page180_help-help-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page180_watch-watch-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page180_maintenance-maintenance-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page181_home-improvement-home-improvement-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page182_fabric-fabric-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page182_refrigerator-refrigerator-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page182_local-home-repairs-local-home-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page182_watch-watch-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page182_maintenance-maintenance-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page183_home-improvement-home-improvement-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page184_fabric-fabric-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page182_help-help-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page184_help-help-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page184_maintenance-maintenance-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page184_local-home-repairs-local-home-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page184_refrigerator-refrigerator-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page184_optical-optical-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page185_home-improvement-home-improvement-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page186_local-home-repairs-local-home-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page186_fabric-fabric-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page186_help-help-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page186_maintenance-maintenance-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page188_help-help-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page187_home-improvement-home-improvement-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page188_local-home-repairs-local-home-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page186_refrigerator-refrigerator-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page188_fabric-fabric-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page186_optical-optical-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page188_maintenance-maintenance-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page188_optical-optical-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page188_refrigerator-refrigerator-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page189_home-improvement-home-improvement-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page190_fabric-fabric-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page190_local-home-repairs-local-home-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page190_help-help-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page191_home-improvement-home-improvements-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page190_optical-optical-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page190_maintenance-maintenance-providers.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page192_fabric-fabric-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page190_refrigerator-refrigerator-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page192_local-home-repairs-local-home-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page192_maintenance-maintenance-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page192_optical-optical-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page192_help-help-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page192_refrigerator-refrigerator-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page193_home-repair-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page195_home-repair-home-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page194_fix-fix-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page194_handyman-handyman.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page196_fix-fix-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page194_local-home-repairs-local-home-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page194_refrigerator-refrigerator-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page196_handyman-handyman-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page158_home-home-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page196_optical-optical-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page194_optical-optical-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page158_footwear-footwear-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page158_home-repair-services-home-repair-services-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page196_refrigerator-refrigerator-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page197_home-repair-home-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page198_fix-fix-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page199_home-repair-home-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page198_handyman-handyman-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page200_handyman-handymen.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page198_refrigerator-refrigerator-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page200_fix-fix-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page198_optical-optical-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page200_optical-optical-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page200_refrigerator-refrigerator-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page202_optical-optical-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page202_handyman-handyman-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page201_home-repair-home-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page202_fix-fix-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page202_oven-oven-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page203_home-repair-home-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page204_fix-fix-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page204_handyman-handyman-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page204_oven-oven-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page204_jewelry-jewelry-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page206_oven-oven-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page206_fix-fix-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page206_jewelry-jewelry-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page206_handyman-handyman-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page205_home-repair-home-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page207_home-repair-home-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page208_handyman-handyman-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page208_jewelry-jewelry-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page208_fix-fix-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page209_home-repair-home-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page208_oven-oven-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page210_fix-fix-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page210_handyman-handyman-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page210_jewelry-jewelry-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page212_oven-oven-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page212_jewelry-jewelry-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page212_handyman-handymen-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page214_jewelry-jewelry-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page212_fix-fix-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page210_oven-oven-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page214_DIY-diy.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page214_oven-oven-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page211_home-repair-home-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page216_oven-oven-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page216_DIY-diy-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page218_DIY-diy-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page218_jewelry-jewelry-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page216_jewelry-jewelry-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page220_DIY-diys.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page220_jewelry-jewelry-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page218_oven-oven-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page220_oven-oven-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page222_jewelry-jewelry-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page224_sink-sink-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page222_DIY-diy-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page224_DIY-diy-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page224_electronics-electronics-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page222_sink-sink-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page228_sink-sink-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page228_DIY-diy-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page226_electronics-electronics-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page226_DIY-diy-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page226_sink-sink-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page228_electronics-electronics-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page230_DIY-diy-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page230_electronics-electronics-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page232_sink-sink-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page232_electronics-electronics-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page232_DIY-diys-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page234_electronics-electronics-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page230_sink-sink-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page236_electronics-electronics-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page234_sink-sink-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page234_home-improvement-home-improvement.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page236_home-improvement-home-improvement-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page238_electronics-electronics-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page23_hvac-furnace-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page238_home-improvement-home-improvement-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page236_sink-sink-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page238_sink-sink-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page240_electronics-electronics-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page240_sink-sink-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page240_home-improvement-home-improvements.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page244_home-improvement-home-improvement-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page242_toilet-toilet-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page242_electronics-electronics-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page246_computer-computer-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page246_home-improvement-home-improvement-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page242_home-improvement-home-improvement-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page244_computer-computer-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page244_toilet-toilet-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page246_toilet-toilet-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page248_toilet-toilet-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page248_computer-computer-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page248_home-improvement-home-improvement-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page250_computer-computer-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page250_toilet-toilet-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page252_computer-computer-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page250_home-improvement-home-improvement-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page252_toilet-toilet-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page25_hvac-boiler-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page254_toilet-toilet-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page256_computer-computer-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page254_computer-computer-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page258_computer-computer-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page256_toilet-toilet-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page258_toilet-toilet-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page252_home-improvement-home-improvements-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page262_computer-computer-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page260_toilet-toilet-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page262_carpet-carpet-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page264_carpet-carpet-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page260_computer-computer-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page264_mobile-mobile-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page266_carpet-carpet-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page268_carpet-carpet-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page270_carpet-carpet-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page268_mobile-mobile-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page272_mobile-mobile-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page272_carpet-carpet-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page274_mobile-mobile-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page274_carpet-carpet-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page266_mobile-mobile-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page276_mobile-mobile-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page276_carpet-carpet-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page270_mobile-mobile-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page278_carpet-carpet-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page278_mobile-mobile-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page280_carpet-carpet-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page27_hvac-ac-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page280_mobile-mobile-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page286_flooring-flooring-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page284_flooring-flooring-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page282_mobile-mobile-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page284_phone-phone-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page282_flooring-flooring-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page286_phone-phone-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page290_flooring-flooring-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page292_flooring-flooring-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page294_flooring-flooring-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page290_phone-phone-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page288_flooring-flooring-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page288_phone-phone-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page292_phone-phone-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page296_flooring-flooring-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page294_phone-phone-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page296_phone-phone-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page29_hvac-hvac-maintenance.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page302_phone-phone-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page298_flooring-flooring-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page300_phone-phone-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page298_phone-phone-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page300_flooring-flooring-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page302_chimney-chimney-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page306_camera-camera-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page306_chimney-chimney-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page304_camera-camera-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page308_chimney-chimney-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page308_camera-camera-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page304_chimney-chimney-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page310_chimney-chimney-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page310_camera-camera-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page312_camera-camera-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page318_chimney-chimney-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page316_camera-camera-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page316_chimney-chimney-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page318_camera-camera-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page314_chimney-chimney-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page314_camera-camera-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page312_chimney-chimney-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page320_camera-camera-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page322_camera-camera-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page324_garbage-garbage-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page31_hvac-heat-pump-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page322_garbage-garbage-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page320_chimney-chimney-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page326_garbage-garbage-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page328_garbage-garbage-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page332_garbage-garbage-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page338_garbage-garbage-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page33_hvac-duct-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page336_garbage-garbage-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page34_fireplace-fireplace-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page334_garbage-garbage-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page330_garbage-garbage-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page38_fireplace-fireplace-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page36_hvac-furnace-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page36_fireplace-fireplace-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page35_hvac-thermostat-installation.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page37_hvac-air-filter-replacement.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page40_fireplace-fireplace-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page39_hvac-vent-cleaning.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page40_hvac-ac-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page38_hvac-boiler-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page44_fireplace-fireplace-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page43_hvac-boiler-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page42_hvac-hvac-maintenance.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page41_hvac-furnace-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page41_hvac-heat-recovery-ventilator.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page42_fireplace-fireplace-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page44_hvac-heat-pump-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page45_hvac-ac-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page46_fireplace-fireplace-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page48_fireplace-fireplace-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page47_hvac-hvac-maintenance.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page48_hvac-thermostat-installation.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page46_hvac-duct-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page49_hvac-heat-pump-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page50_fireplace-fireplace-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page50_hvac-air-filter-replacement.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page54_hvac-heat-recovery-ventilator.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page53_hvac-thermostat-installation.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page52_fireplace-fireplace-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page51_hvac-duct-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page52_hvac-vent-cleaning.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page53_service-plumbing-service.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page54_pool-pool-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page55_hvac-air-filter-replacement.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page57_hvac-vent-cleaning.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page56_pool-pool-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page55_service-plumbing-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page56_hvac-water-heater-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page57_service-plumbing-service-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page58_hvac-garage-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page59_hvac-heat-recovery-ventilator.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page58_pool-pool-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page60_hvac-security-system.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page60_pool-pool-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page62_pool-pool-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page61_service-plumbing-service-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page62_hvac-energy-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page62_lighting-lighting-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page61_hvac-water-heater-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page59_service-plumbing-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page63_hvac-garage-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page62_windows-windows-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page64_clothing-clothing-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page63_service-plumbing-home-service.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page64_lighting-lighting-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page64_pool-pool-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page64_hvac-insulation-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page65_hvac-security-system.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page66_clothing-clothing-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page66_lighting-lighting-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page66_pool-pool-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page64_windows-windows-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page65_service-plumbing-service-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page66_windows-windows-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page67_hvac-energy-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page67_service-plumbing-service-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page68_pool-pool-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page68_clothing-clothing-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page68_lighting-lighting-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page69_hvac-insulation-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page68_windows-windows-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page69_service-plumbing-service-providers.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page70_lighting-lighting-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page70_clothing-clothing-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page70_pool-pool-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page70_windows-windows-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page71_service-plumbing-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page72_windows-windows-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page74_lighting-lighting-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page72_pool-pool-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page74_walking-walking-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page74_clothing-clothing-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page73_contractor-contractor.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page72_lighting-lighting-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page72_clothing-clothing-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page74_windows-windows-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page75_contractor-contractor-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page76_clothing-clothing-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page76_walking-walking-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page76_lighting-lighting-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page76_windows-windows-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page78_clothing-clothing-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page77_contractor-contractor-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page78_lighting-lighting-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page79_contractor-contractors.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page80_clothing-clothing-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page78_walking-walking-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page78_windows-windows-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page80_windows-windows-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page80_lighting-lighting-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page82_appliances-appliance-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page80_walking-walking-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page81_contractor-contractor-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page82_clothing-clothing-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page82_doors-doors-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page84_doors-doors-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page83_contractor-contractor-home.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page84_appliances-appliance-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page82_walking-walking-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page85_contractor-contractor-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page84_walking-walking-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page86_appliances-appliance-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page84_fabric-fabric-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page86_doors-doors-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page86_fabric-fabric-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page87_contractor-contractor-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page88_doors-doors-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page88_appliances-appliance-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page86_walking-walking-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page88_walking-walking-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page90_appliances-appliance-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page90_doors-doors-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page91_contractor-contractors-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page89_contractor-contractor-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page88_fabric-fabric-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page90_fabric-fabric-repairs.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page90_walking-walking-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page92_appliances-appliance-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page92_doors-doors-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page92_fabric-fabric-repair-checklist.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page93_repair-service-repair-service.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page94_fabric-fabric-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page92_walking-walking-repairs-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page94_home-repair-home-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page94_appliances-appliance-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page94_doors-doors-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page95_repair-service-repair-service-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page94_stairs-stairs-repair.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page96_appliances-appliance-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page96_fabric-fabric-repair-guide.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page96_home-repair-home-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page96_doors-doors-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page96_stairs-stairs-repair-near-me.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page97_repair-service-repair-service-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page98_appliances-appliance-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page98_doors-doors-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page98_fabric-fabric-repair-cost.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page98_home-repair-home-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page99_repair-service-repair-services.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ],
+    [
+      "page98_stairs-stairs-repair-tips.html",
+      "FAIL",
+      "no BreadcrumbList"
+    ]
+  ],
+  "title_dupe_count": 670
+}

@@ -1,0 +1,25 @@
+import csv, re
+from collections import Counter
+rows = list(csv.DictReader(open('_audit_5cd66aa1_fresh_202612052345.csv', encoding='utf-8-sig')))
+print('rows', len(rows))
+print('home row:', {k: rows[0][k] for k in ('path','http','title','h1','h1_count','meta_len','schema','in_si','status')})
+print('http', Counter(r['http'] for r in rows))
+print('noindex', sum(1 for r in rows if 'noindex' in r['status']))
+print('canonical nonempty', sum(1 for r in rows if r['canonical']))
+print('meta empty', sum(1 for r in rows if not r['meta']))
+print('h1 counts', Counter(r['h1_count'] for r in rows))
+print('titles >60', [(r['path'], r['title_len']) for r in rows if int(r['title_len']) > 60])
+print('meta <120', sum(1 for r in rows if r['meta'] and int(r['meta_len']) < 120))
+print('meta 120-149', sum(1 for r in rows if r['meta'] and 120 <= int(r['meta_len']) <= 149))
+print('meta 150-160', sum(1 for r in rows if r['meta'] and 150 <= int(r['meta_len']) <= 160))
+print('title <50', sum(1 for r in rows if int(r['title_len']) < 50))
+print('title 50-60', sum(1 for r in rows if 50 <= int(r['title_len']) <= 60))
+print('duplicate titles:')
+c = Counter(r['title'] for r in rows if r['title'])
+dups = {t: n for t, n in c.items() if n > 1}
+print(' groups', len(dups), 'pages', sum(dups.values()))
+for t, n in sorted(dups.items(), key=lambda x: (-x[1], x[0]))[:10]:
+    print(f'  {n}x {t[:90]}')
+print('duplicate metas:', sum(1 for r in rows if r['meta']) - len({r['meta'] for r in rows if r['meta']}))
+print('schema empty', sum(1 for r in rows if not r['schema']))
+print('in_si false:', [r['path'] for r in rows if r['in_si'] == 'False'])

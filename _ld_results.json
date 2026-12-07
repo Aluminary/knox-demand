@@ -1,0 +1,3502 @@
+[
+ {
+  "path": "/",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/about",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/browse",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/glossary",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/page01-afford",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page02-preapproval",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page03-leaky-faucet",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page04-hvac-filter",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page05-unclog-sink",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page06-electrical",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page07-toilet",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page08-electrical",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/page09-hvac-system",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page10-roof-gut",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page100_appliances-appliance-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page100_doors-doors-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page100_fabric-fabric-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page100_home-repair-home-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page100_stairs-stairs-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page101_repair-service-repair-service-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page102_fabric-fabric-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page102_home-repair-home-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page102_plumbing-repair-plumbing-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page102_siding-siding-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page102_stairs-stairs-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page103_repair-service-repair-home-service",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page104_dry-cleaning-dry-cleaning",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page104_home-repair-home-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page104_plumbing-repair-plumbing-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page104_siding-siding-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page104_stairs-stairs-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page105_repair-service-repair-service-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page106_dry-cleaning-dry-cleaning-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page106_home-repair-home-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page106_plumbing-repair-plumbing-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page106_siding-siding-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page106_stairs-stairs-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page107_repair-service-repair-service-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page108_dry-cleaning-dry-cleaning-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page108_home-repair-home-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page108_plumbing-repair-plumbing-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page108_siding-siding-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page108_stairs-stairs-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page109_repair-service-repair-service-providers",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page11-lawn",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page110_dry-cleaning-dry-cleanings",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page110_home-repair-home-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page110_plumbing-repair-plumbing-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page110_siding-siding-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page110_stairs-stairs-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page111_repair-service-repair-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page112_dry-cleaning-dry-cleaning-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page112_home-repair-home-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page112_plumbing-repair-plumbing-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page112_siding-siding-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page112_stairs-stairs-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page113_maintenance-maintenance",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page114_dry-cleaning-dry-cleaning-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page114_handyman-services-handyman",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page114_plumbing-repair-plumbing-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page114_railing-railing-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page114_services-service",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page114_siding-siding-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page114_upholstery-upholstery-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page115_maintenance-maintenance-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page116_dry-cleaning-dry-cleaning-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page116_handyman-services-handyman-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page116_plumbing-repair-plumbing-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page116_railing-railing-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page116_services-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page116_siding-siding-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page116_upholstery-upholstery-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page117_maintenance-maintenance-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page118_dry-cleaning-dry-cleaning-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page118_handyman-services-handyman-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page118_plumbing-repair-plumbing-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page118_railing-railing-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page118_services-service-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page118_siding-siding-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page118_upholstery-upholstery-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page119_maintenance-maintenance-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page12-pests",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page120_dry-cleaning-dry-cleaning-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page120_handyman-services-handymen",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page120_plumbing-repair-plumbing-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page120_railing-railing-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page120_services-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page120_siding-siding-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page120_upholstery-upholstery-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page121_maintenance-maintenance-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page122_deck-deck-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page122_dry-cleaning-dry-cleanings-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page122_handyman-services-handyman-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page122_railing-railing-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page122_services-service-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page122_upholstery-upholstery-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page123_maintenance-maintenance-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page124_deck-deck-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page124_handyman-services-handyman-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page124_hearing-hearing-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page124_railing-railing-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page124_services-service-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page124_upholstery-upholstery-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page125_maintenance-maintenance-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page126_deck-deck-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page126_handyman-services-handyman-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page126_hearing-hearing-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page126_railing-railing-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page126_services-service-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page126_upholstery-upholstery-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page127_maintenance-maintenance-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page128_deck-deck-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page128_handyman-services-handyman-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page128_hearing-hearing-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page128_railing-railing-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page128_services-service-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page128_upholstery-upholstery-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page129_maintenance-maintenance-providers",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page13-safety",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page130_deck-deck-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page130_handyman-services-handyman-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page130_hearing-hearing-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page130_railing-railing-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page130_services-service-providers",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page130_upholstery-upholstery-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page131_maintenance-maintenance-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page132_deck-deck-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page132_handyman-services-handymen-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page132_hearing-hearing-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page132_railing-railing-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page132_services-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page132_upholstery-upholstery-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page133_handyman-handyman",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page134_appliances-appliance-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page134_contractors-contractor",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page134_deck-deck-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page134_hearing-hearing-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page134_home-improvement-home-improvement",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page134_storage-storage-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page135_handyman-handyman-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page136_appliances-appliance-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page136_contractors-contractor-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page136_deck-deck-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page136_hearing-hearing-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page136_home-improvement-home-improvement-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page136_storage-storage-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page137_handyman-handyman-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page138_appliances-appliance-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page138_contractors-contractor-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page138_deck-deck-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page138_hearing-hearing-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page138_home-improvement-home-improvement-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page138_storage-storage-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page139_handyman-handymen",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page14-paint",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page140_appliances-appliance-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page140_contractors-contractors",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page140_deck-deck-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page140_hearing-hearing-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page140_home-improvement-home-improvements",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page140_storage-storage-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page141_handyman-handyman-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page142_appliances-appliance-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page142_contractors-contractor-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page142_hearing-hearing-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page142_home-improvement-home-improvement-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page142_pest_control-pest_control-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page142_storage-storage-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page143_handyman-handyman-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page144_appliances-appliance-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page144_contractors-contractor-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page144_footwear-footwear-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page144_home-improvement-home-improvement-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page144_pest_control-pest_control-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page144_storage-storage-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page145_handyman-handyman-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page146_appliances-appliance-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page146_contractors-contractor-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page146_footwear-footwear-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page146_home-improvement-home-improvement-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page146_pest_control-pest_control-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page146_storage-storage-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page147_handyman-handyman-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page148_appliances-appliance-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page148_contractors-contractor-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page148_footwear-footwear-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page148_home-improvement-home-improvement-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page148_pest_control-pest_control-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page148_storage-storage-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page149_handyman-handyman-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page15-checklist",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page150_appliances-appliance-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page150_contractors-contractor-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page150_footwear-footwear-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page150_home-improvement-home-improvement-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page150_pest_control-pest_control-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page150_storage-storage-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page151_handyman-handymen-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page152_appliances-appliance-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page152_contractors-contractors-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page152_footwear-footwear-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page152_home-improvement-home-improvements-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page152_pest_control-pest_control-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page152_storage-storage-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page153_DIY-diy",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page154_clothing-clothing-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page154_footwear-footwear-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page154_home-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page154_home-repair-services-home-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page154_pest_control-pest_control-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page154_repair-service-repair-service",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page155_DIY-diy-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page156_clothing-clothing-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page156_footwear-footwear-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page156_home-home-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page156_home-repair-services-home-repair-services-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page156_pest_control-pest_control-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page156_repair-service-repair-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page157_DIY-diy-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page158_clothing-clothing-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page158_footwear-footwear-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page158_home-home-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page158_home-repair-services-home-repair-services-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page158_pest_control-pest_control-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page158_repair-service-repair-service-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page159_DIY-diys",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page16-pipe",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page160_clothing-clothing-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page160_footwear-footwear-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page160_home-home-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page160_home-repair-services-home-repair-services-and-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page160_pest_control-pest_control-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page160_repair-service-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page161_DIY-diy-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page162_clothing-clothing-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page162_dryer-dryer-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page162_footwear-footwear-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page162_home-home-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page162_home-repair-services-home-repair-services-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page162_repair-service-repair-service-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page163_DIY-diy-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page164_clothing-clothing-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page164_dryer-dryer-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page164_home-home-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page164_home-repair-services-home-repair-services-companies",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page164_repair-service-repair-home-service",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page164_watch-watch-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page165_DIY-diy-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page166_clothing-clothing-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page166_dryer-dryer-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page166_home-home-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page166_home-repair-services-home-repair-services-cities",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page166_repair-service-repair-service-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page166_watch-watch-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page167_DIY-diy-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page168_clothing-clothing-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page168_dryer-dryer-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page168_home-home-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page168_home-repair-services-home-repair-services-providers",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page168_repair-service-repair-service-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page168_watch-watch-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page169_DIY-diy-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page17-bathroom-sink",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page170_clothing-clothing-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page170_dryer-dryer-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page170_home-home-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page170_home-repair-services-home-repair-services-nationwide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page170_repair-service-repair-service-providers",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page170_watch-watch-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page171_DIY-diys-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page172_clothing-clothing-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page172_dryer-dryer-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page172_home-home-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page172_home-repair-services-home-repair-services-by-city",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page172_repair-service-repair-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page172_watch-watch-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page173_home-improvement-home-improvement",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page174_dryer-dryer-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page174_fabric-fabric-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page174_help-help-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page174_home-repair-services-home-repair-services-for-seniors",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page174_maintenance-maintenance",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page174_watch-watch-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page175_home-improvement-home-improvement-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page176_dryer-dryer-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page176_fabric-fabric-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page176_help-help-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page176_local-home-repairs-local-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page176_maintenance-maintenance-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page176_watch-watch-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page177_home-improvement-home-improvement-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page178_dryer-dryer-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page178_fabric-fabric-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page178_help-help-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page178_local-home-repairs-local-home-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page178_maintenance-maintenance-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page178_watch-watch-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page179_home-improvement-home-improvements",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page18-winterize",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page180_dryer-dryer-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page180_fabric-fabric-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page180_help-help-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page180_local-home-repairs-local-home-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page180_maintenance-maintenance-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page180_watch-watch-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page181_home-improvement-home-improvement-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page182_fabric-fabric-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page182_help-help-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page182_local-home-repairs-local-home-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page182_maintenance-maintenance-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page182_refrigerator-refrigerator-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page182_watch-watch-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page183_home-improvement-home-improvement-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page184_fabric-fabric-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page184_help-help-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page184_local-home-repairs-local-home-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page184_maintenance-maintenance-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page184_optical-optical-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page184_refrigerator-refrigerator-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page185_home-improvement-home-improvement-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page186_fabric-fabric-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page186_help-help-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page186_local-home-repairs-local-home-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page186_maintenance-maintenance-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page186_optical-optical-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page186_refrigerator-refrigerator-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page187_home-improvement-home-improvement-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page188_fabric-fabric-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page188_help-help-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page188_local-home-repairs-local-home-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page188_maintenance-maintenance-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page188_optical-optical-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page188_refrigerator-refrigerator-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page189_home-improvement-home-improvement-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page19-bed-bug-bites",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page19-garden-bed",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page190_fabric-fabric-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page190_help-help-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page190_local-home-repairs-local-home-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page190_maintenance-maintenance-providers",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page190_optical-optical-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page190_refrigerator-refrigerator-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page191_home-improvement-home-improvements-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page192_fabric-fabric-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page192_help-help-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page192_local-home-repairs-local-home-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page192_maintenance-maintenance-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page192_optical-optical-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page192_refrigerator-refrigerator-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page193_home-repair-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page194_fix-fix-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page194_handyman-handyman",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page194_local-home-repairs-local-home-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page194_optical-optical-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page194_refrigerator-refrigerator-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page195_home-repair-home-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page196_fix-fix-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page196_handyman-handyman-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page196_optical-optical-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page196_refrigerator-refrigerator-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page197_home-repair-home-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page198_fix-fix-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page198_handyman-handyman-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page198_optical-optical-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page198_refrigerator-refrigerator-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page199_home-repair-home-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page20-toddler-bed",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page200_fix-fix-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page200_handyman-handymen",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page200_optical-optical-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page200_refrigerator-refrigerator-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page201_home-repair-home-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page202_fix-fix-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page202_handyman-handyman-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page202_optical-optical-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page202_oven-oven-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page203_home-repair-home-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page204_fix-fix-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page204_handyman-handyman-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page204_jewelry-jewelry-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page204_oven-oven-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page205_home-repair-home-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page206_fix-fix-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page206_handyman-handyman-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page206_jewelry-jewelry-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page206_oven-oven-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page207_home-repair-home-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page208_fix-fix-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page208_handyman-handyman-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page208_jewelry-jewelry-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page208_oven-oven-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page209_home-repair-home-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page21-mattress",
+  "malformed": true,
+  "soft": false
+ },
+ {
+  "path": "/page210_fix-fix-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page210_handyman-handyman-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page210_jewelry-jewelry-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page210_oven-oven-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page211_home-repair-home-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page212_fix-fix-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page212_handyman-handymen-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page212_jewelry-jewelry-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page212_oven-oven-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page214_DIY-diy",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page214_jewelry-jewelry-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page214_oven-oven-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page216_DIY-diy-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page216_jewelry-jewelry-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page216_oven-oven-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page218_DIY-diy-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page218_jewelry-jewelry-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page218_oven-oven-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page220_DIY-diys",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page220_jewelry-jewelry-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page220_oven-oven-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page222_DIY-diy-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page222_jewelry-jewelry-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page222_sink-sink-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page224_DIY-diy-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page224_electronics-electronics-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page224_sink-sink-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page226_DIY-diy-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page226_electronics-electronics-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page226_sink-sink-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page228_DIY-diy-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page228_electronics-electronics-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page228_sink-sink-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page230_DIY-diy-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page230_electronics-electronics-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page230_sink-sink-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page232_DIY-diys-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page232_electronics-electronics-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page232_sink-sink-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page234_electronics-electronics-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page234_home-improvement-home-improvement",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page234_sink-sink-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page236_electronics-electronics-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page236_home-improvement-home-improvement-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page236_sink-sink-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page238_electronics-electronics-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page238_home-improvement-home-improvement-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page238_sink-sink-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page23_hvac-furnace-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page240_electronics-electronics-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page240_home-improvement-home-improvements",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page240_sink-sink-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page242_electronics-electronics-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page242_home-improvement-home-improvement-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page242_toilet-toilet-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page244_computer-computer-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page244_home-improvement-home-improvement-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page244_toilet-toilet-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page246_computer-computer-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page246_home-improvement-home-improvement-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page246_toilet-toilet-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page248_computer-computer-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page248_home-improvement-home-improvement-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page248_toilet-toilet-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page250_computer-computer-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page250_home-improvement-home-improvement-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page250_toilet-toilet-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page252_computer-computer-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page252_home-improvement-home-improvements-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page252_toilet-toilet-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page254_computer-computer-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page254_toilet-toilet-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page256_computer-computer-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page256_toilet-toilet-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page258_computer-computer-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page258_toilet-toilet-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page25_hvac-boiler-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page260_computer-computer-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page260_toilet-toilet-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page262_carpet-carpet-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page262_computer-computer-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page264_carpet-carpet-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page264_mobile-mobile-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page266_carpet-carpet-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page266_mobile-mobile-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page268_carpet-carpet-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page268_mobile-mobile-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page270_carpet-carpet-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page270_mobile-mobile-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page272_carpet-carpet-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page272_mobile-mobile-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page274_carpet-carpet-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page274_mobile-mobile-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page276_carpet-carpet-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page276_mobile-mobile-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page278_carpet-carpet-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page278_mobile-mobile-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page27_hvac-ac-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page280_carpet-carpet-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page280_mobile-mobile-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page282_flooring-flooring-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page282_mobile-mobile-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page284_flooring-flooring-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page284_phone-phone-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page286_flooring-flooring-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page286_phone-phone-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page288_flooring-flooring-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page288_phone-phone-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page290_flooring-flooring-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page290_phone-phone-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page292_flooring-flooring-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page292_phone-phone-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page294_flooring-flooring-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page294_phone-phone-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page296_flooring-flooring-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page296_phone-phone-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page298_flooring-flooring-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page298_phone-phone-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page29_hvac-hvac-maintenance",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page300_flooring-flooring-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page300_phone-phone-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page302_chimney-chimney-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page302_phone-phone-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page304_camera-camera-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page304_chimney-chimney-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page306_camera-camera-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page306_chimney-chimney-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page308_camera-camera-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page308_chimney-chimney-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page310_camera-camera-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page310_chimney-chimney-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page312_camera-camera-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page312_chimney-chimney-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page314_camera-camera-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page314_chimney-chimney-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page316_camera-camera-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page316_chimney-chimney-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page318_camera-camera-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page318_chimney-chimney-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page31_hvac-heat-pump-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page320_camera-camera-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page320_chimney-chimney-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page322_camera-camera-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page322_garbage-garbage-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page324_garbage-garbage-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page326_garbage-garbage-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page328_garbage-garbage-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page330_garbage-garbage-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page332_garbage-garbage-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page334_garbage-garbage-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page336_garbage-garbage-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page338_garbage-garbage-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page33_hvac-duct-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page34_fireplace-fireplace-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page35_hvac-thermostat-installation",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page36_fireplace-fireplace-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page36_hvac-furnace-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page37_hvac-air-filter-replacement",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page38_fireplace-fireplace-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page38_hvac-boiler-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page39_hvac-vent-cleaning",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page40_fireplace-fireplace-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page40_hvac-ac-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page41_hvac-furnace-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page41_hvac-heat-recovery-ventilator",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page42_fireplace-fireplace-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page42_hvac-hvac-maintenance",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page43_hvac-boiler-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page44_fireplace-fireplace-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page44_hvac-heat-pump-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page45_hvac-ac-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page46_fireplace-fireplace-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page46_hvac-duct-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page47_hvac-hvac-maintenance",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page48_fireplace-fireplace-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page48_hvac-thermostat-installation",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page49_hvac-heat-pump-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page500-story-home-journey",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/page501-story-home-fixes-planting",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/page50_fireplace-fireplace-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page50_hvac-air-filter-replacement",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page51_hvac-duct-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page52_fireplace-fireplace-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page52_hvac-vent-cleaning",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page53_hvac-thermostat-installation",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page53_service-plumbing-service",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page54_hvac-heat-recovery-ventilator",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page54_pool-pool-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page55_hvac-air-filter-replacement",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page55_service-plumbing-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page56_hvac-water-heater-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page56_pool-pool-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page57_hvac-vent-cleaning",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page57_service-plumbing-service-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page58_hvac-garage-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page58_pool-pool-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page59_hvac-heat-recovery-ventilator",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page59_service-plumbing-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page60_hvac-security-system",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page60_pool-pool-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page61_hvac-water-heater-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page61_service-plumbing-service-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page62_hvac-energy-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page62_lighting-lighting-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page62_pool-pool-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page62_windows-windows-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page63_hvac-garage-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page63_service-plumbing-home-service",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page64_clothing-clothing-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page64_hvac-insulation-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page64_lighting-lighting-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page64_pool-pool-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page64_windows-windows-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page65_hvac-security-system",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page65_service-plumbing-service-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page66_clothing-clothing-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page66_lighting-lighting-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page66_pool-pool-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page66_windows-windows-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page67_hvac-energy-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page67_service-plumbing-service-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page68_clothing-clothing-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page68_lighting-lighting-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page68_pool-pool-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page68_windows-windows-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page69_hvac-insulation-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page69_service-plumbing-service-providers",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page70_clothing-clothing-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page70_lighting-lighting-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page70_pool-pool-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page70_windows-windows-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page71_service-plumbing-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page72_clothing-clothing-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page72_lighting-lighting-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page72_pool-pool-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page72_windows-windows-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page73_contractor-contractor",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page74_clothing-clothing-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page74_lighting-lighting-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page74_walking-walking-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page74_windows-windows-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page75_contractor-contractor-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page76_clothing-clothing-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page76_lighting-lighting-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page76_walking-walking-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page76_windows-windows-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page77_contractor-contractor-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page78_clothing-clothing-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page78_lighting-lighting-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page78_walking-walking-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page78_windows-windows-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page79_contractor-contractors",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page80_clothing-clothing-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page80_lighting-lighting-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page80_walking-walking-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page80_windows-windows-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page81_contractor-contractor-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page82_appliances-appliance-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page82_clothing-clothing-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page82_doors-doors-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page82_walking-walking-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page83_contractor-contractor-home",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page84_appliances-appliance-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page84_doors-doors-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page84_fabric-fabric-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page84_walking-walking-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page85_contractor-contractor-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page86_appliances-appliance-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page86_doors-doors-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page86_fabric-fabric-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page86_walking-walking-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page87_contractor-contractor-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page88_appliances-appliance-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page88_doors-doors-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page88_fabric-fabric-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page88_walking-walking-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page89_contractor-contractor-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page90_appliances-appliance-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page90_doors-doors-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page90_fabric-fabric-repairs",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page90_walking-walking-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page91_contractor-contractors-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page92_appliances-appliance-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page92_doors-doors-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page92_fabric-fabric-repair-checklist",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page92_walking-walking-repairs-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page93_repair-service-repair-service",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page94_appliances-appliance-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page94_doors-doors-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page94_fabric-fabric-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page94_home-repair-home-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page94_stairs-stairs-repair",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page95_repair-service-repair-service-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page96_appliances-appliance-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page96_doors-doors-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page96_fabric-fabric-repair-guide",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page96_home-repair-home-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page96_stairs-stairs-repair-near-me",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page97_repair-service-repair-service-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page98_appliances-appliance-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page98_doors-doors-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page98_fabric-fabric-repair-cost",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page98_home-repair-home-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page98_stairs-stairs-repair-tips",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/page99_repair-service-repair-services",
+  "malformed": false,
+  "soft": false
+ },
+ {
+  "path": "/privacy",
+  "malformed": true,
+  "soft": true
+ },
+ {
+  "path": "/search",
+  "malformed": true,
+  "soft": false
+ }
+]
