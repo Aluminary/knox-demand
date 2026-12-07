@@ -2,9 +2,9 @@
  "pages": [
   {
    "id": 0,
-   "title": "Knox Demand | Every Homeowner Question, Answered",
+   "title": "Knox Demand | Home Repair, Plumbing, HVAC &amp; More for Old Houses",
    "slug": "index.html",
-   "description": "Knox Demand answers every homeowner question — buying, maintenance, plumbing, HVAC, roofing, and more. Practical guides for Knoxville and beyond.",
+   "description": "Practical home repair guides for Knoxville homeowners. Fix leaks, HVAC, plumbing, foundation, and more with step-by-step advice from two neighbors who did it themselves.",
    "keywords": "knox home guide, knoxville home, knox county home, homeowner guide, home maintenance, real estate knoxville",
    "body_keywords": [
     "homeowner",
@@ -17,9 +17,9 @@
   },
   {
    "id": 1,
-   "title": "How Much House Can I Afford? | Knox Demand",
+   "title": "How Much House Can I Afford in Knoxville? (2026 Guide)",
    "slug": "page01-afford.html",
-   "description": "Figure out how much house you can afford using the 28/36 rule, down payment, and what lenders actually look at.",
+   "description": "Figure out what you can afford to buy in Knoxville. We give you the numbers, the debt rules, and a worksheet to work through before you call a lender.",
    "keywords": "how much house can I afford, mortgage affordability, home buying budget, 28/36 rule, mortgage pre-approval"
   },
   {
@@ -57,16 +57,16 @@
   },
   {
    "id": 3,
-   "title": "How to Fix a Leaky Kitchen Faucet | Knox Demand",
+   "title": "How to Fix a Leaky Faucet in 30 Minutes (No Plumber Needed)",
    "slug": "page03-leaky-faucet.html",
-   "description": "Step-by-step guide to fixing a leaky kitchen faucet. Identify the faucet type, turn off water, replace washer or cartridge.",
+   "description": "Practical guide to 03 leaky faucet. Written for real homeowners, not AI.",
    "keywords": "fix leaky faucet, kitchen faucet repair, replace washer, faucet cartridge, leaky faucet fix"
   },
   {
    "id": 4,
-   "title": "How to Change Your HVAC Air Filter | Knox Demand",
+   "title": "How to Change Your HVAC Air Filter (Step-by-Step)",
    "slug": "page04-hvac-filter.html",
-   "description": "Learn how to change your HVAC air filter step by step, why it matters for airflow and efficiency, and how often to do it.",
+   "description": "A plain-English guide to changing your HVAC air filter: what size you need, how often to do it, and why it matters for airflow and your energy bill.",
    "keywords": "change HVAC air filter, replace air filter, hvac maintenance, filter replacement, ac filter"
   },
   {
@@ -103,9 +103,9 @@
   },
   {
    "id": 8,
-   "title": "How to Maintain Your HVAC System | Knox Demand",
+   "title": "How Your HVAC System Actually Works (Plain English)",
    "slug": "page09-hvac-system.html",
-   "description": "How to maintain your HVAC system: change filters, clean coils, clear the condensate line, and keep your system running efficiently all year.",
+   "description": "A plain-English guide to how your furnace, AC, and thermostat work together. Learn what is normal, what is not, and when to call a pro.",
    "keywords": "hvac maintenance, hvac tune up, hvac system maintenance, furnace maintenance, ac maintenance"
   },
   {
@@ -148,30 +148,30 @@
   },
   {
    "id": 11,
-   "title": "How to Handle Pests & Animals | Knox Demand",
+   "title": "How to Handle 12 Common Home Pests | Knox Demand",
    "slug": "page12-pests.html",
-   "description": "Identify and handle common home pests: rodents, ants, wasps, mosquitoes, and wildlife — safe removal and prevention tips.",
+   "description": "Practical guide to 12 common home pests — rodents, ants, wasps, spiders, mosquitoes and more. Identify them, remove them safely, and keep them from coming back.",
    "keywords": "pest control, deal with pests, pests in house, rodents, ants, wasps, mosquitoes, wildlife"
   },
   {
    "id": 12,
-   "title": "How to Check Smoke & CO Detectors | Knox Demand",
+   "title": "Home Safety Checklist: 45 Things to Check This Weekend",
    "slug": "page13-safety.html",
-   "description": "How to test and maintain your smoke and carbon monoxide detectors, including battery replacement and when to replace the whole unit.",
+   "description": "A practical two-minute walkthrough of the things that keep your house safe: detectors, locks, shutoff valves, and emergency basics.",
    "keywords": "smoke detector, carbon monoxide detector, test detector, replace smoke detector, home safety"
   },
   {
    "id": 14,
-   "title": "How to Build a Home Maintenance Checklist | Knox Demand",
+   "title": "How to Fix Home Maintenance in 30 Minutes (No Pro Needed)",
    "slug": "page15-checklist.html",
-   "description": "Build a simple home maintenance checklist: seasonal tasks, DIY repairs, and when to call a pro.",
+   "description": "Step-by-step guide to home maintenance repair. Diagnose the problem, fix it safely, and know when to call a pro. Real steps, parts, and costs for homeowners.",
    "keywords": "home maintenance checklist, home maintenance, home care, seasonal maintenance"
   },
   {
    "id": 16,
-   "title": "How to Fix a Clogged Bathroom Sink | Knox Demand",
+   "title": "How to Fix a Bathroom Sink Leak (No Plumber Needed)",
    "slug": "page17-bathroom-sink.html",
-   "description": "How to fix a clogged bathroom sink using a plunger or drain snake. Avoid harsh chemicals and fix it yourself.",
+   "description": "A step-by-step guide to fixing a bathroom sink leak: find the source, what tools you need, and how to replace a supply line or faucet.",
    "keywords": "fix clogged bathroom sink, clogged sink, bathroom sink drain"
   },
   {
@@ -311,71 +311,88 @@
   },
   {
    "slug": "page102_siding-siding-repair.html",
-   "title": "Home Siding Repair — Knox Demand Guide"
+   "title": "How to Fix Siding in 30 Minutes (No Pro Needed)",
+   "description": "How to fix siding step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page116_siding-siding-repair-cost.html",
-   "title": "Home Siding Repair — Knox Demand Guide"
+   "title": "How Much Does Siding Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does siding repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page122_deck-deck-repair.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
+   "title": "How to Fix Deck in 30 Minutes (No Pro Needed)",
+   "description": "How to fix deck step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners in."
   },
   {
    "slug": "page124_hearing-hearing-repair.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
+   "title": "How to Fix Hearing in 30 Minutes (No Pro Needed)",
+   "description": "How to fix hearing step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page126_deck-deck-repair-tips.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
+   "title": "Deck Tips: 10 Things Homeowners Get Wrong",
+   "description": "Deck tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page128_hearing-hearing-repair-tips.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
+   "title": "Hearing Tips: 10 Things Homeowners Get Wrong",
+   "description": "Hearing tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page130_deck-deck-repair-checklist.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
+   "title": "Deck Checklist: What to Inspect Before You Start",
+   "description": "Deck checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page132_hearing-hearing-repair-checklist.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
+   "title": "Hearing Checklist: What to Inspect Before You Start",
+   "description": "Hearing checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page134_deck-deck-repair-guide.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
+   "title": "Complete Guide to Deck for Homeowners",
+   "description": "A complete, plain-English guide to deck. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page134_storage-storage-repair.html",
-   "title": "Home Storage Repair — Knox Demand Guide"
+   "title": "How to Fix Storage in 30 Minutes (No Pro Needed)",
+   "description": "How to fix storage step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page136_deck-deck-repair-cost.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
+   "title": "How Much Does Deck Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does deck repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page136_hearing-hearing-repair-guide.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
+   "title": "Complete Guide to Hearing for Homeowners",
+   "description": "A complete, plain-English guide to hearing. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page138_deck-deck-repair-services.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
+   "title": "Deck Services: What to Expect and How to Choose",
+   "description": "Deck services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "slug": "page138_hearing-hearing-repair-cost.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
+   "title": "How Much Does Hearing Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does hearing repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page140_hearing-hearing-repair-services.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
+   "title": "Hearing Services: What to Expect and How to Choose",
+   "description": "Hearing services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page142_storage-storage-repair-checklist.html",
-   "title": "Home Storage Repair — Knox Demand Guide"
+   "title": "Storage Checklist: What to Inspect Before You Start",
+   "description": "Storage checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page144_footwear-footwear-repair.html",
-   "title": "Home Footwear Repair — Knox Demand Guide"
+   "title": "How to Fix Footwear in 30 Minutes (No Pro Needed)",
+   "description": "How to fix footwear step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page146_appliances-appliance-repair-guide.html",
@@ -384,119 +401,148 @@
   },
   {
    "slug": "page148_footwear-footwear-repair-tips.html",
-   "title": "Home Footwear Repair — Knox Demand Guide"
+   "title": "Footwear Tips: 10 Things Homeowners Get Wrong",
+   "description": "Footwear tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice."
   },
   {
    "slug": "page148_storage-storage-repair-cost.html",
-   "title": "Home Storage Repair — Knox Demand Guide"
+   "title": "How Much Does Storage Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does storage repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page150_storage-storage-repair-services.html",
-   "title": "Home Storage Repair — Knox Demand Guide"
+   "title": "Storage Services: What to Expect and How to Choose",
+   "description": "Storage services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page152_footwear-footwear-repair-checklist.html",
-   "title": "Home Footwear Repair — Knox Demand Guide"
+   "title": "Footwear Checklist: What to Inspect Before You Start",
+   "description": "Footwear checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page154_clothing-clothing-repair.html",
-   "title": "Home Clothing Repair — Knox Demand Guide"
+   "title": "How to Fix Clothing in 30 Minutes (No Pro Needed)",
+   "description": "How to fix clothing step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page158_clothing-clothing-repair-tips.html",
-   "title": "Home Clothing Repair — Knox Demand Guide"
+   "title": "Clothing Tips: 10 Things Homeowners Get Wrong",
+   "description": "Clothing tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice."
   },
   {
    "slug": "page158_footwear-footwear-repair-cost.html",
-   "title": "Home Footwear Repair — Knox Demand Guide"
+   "title": "How Much Does Footwear Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does footwear repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page160_footwear-footwear-repair-services.html",
-   "title": "Home Footwear Repair — Knox Demand Guide"
+   "title": "Footwear Services: What to Expect and How to Choose",
+   "description": "Footwear services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page162_clothing-clothing-repair-checklist.html",
-   "title": "Home Clothing Repair — Knox Demand Guide"
+   "title": "Clothing Checklist: What to Inspect Before You Start",
+   "description": "Clothing checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page162_dryer-dryer-repair.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
+   "title": "How to Fix Dryer in 30 Minutes (No Pro Needed)",
+   "description": "How to fix dryer step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners in."
   },
   {
    "slug": "page164_watch-watch-repair.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
+   "title": "How to Repair a Watch | Knox Demand",
+   "description": "Watch not keeping time, stopped, or screen issues? Check the battery, strap, and settings, and know when a watchmaker or module replacement is needed."
   },
   {
    "slug": "page166_dryer-dryer-repair-tips.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
+   "title": "Dryer Tips: 10 Things Homeowners Get Wrong",
+   "description": "Dryer tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page168_clothing-clothing-repair-cost.html",
-   "title": "Home Clothing Repair — Knox Demand Guide"
+   "title": "How Much Does Clothing Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does clothing repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page168_watch-watch-repair-tips.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
+   "title": "Watch Tips: 10 Things Homeowners Get Wrong",
+   "description": "Watch tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page170_clothing-clothing-repair-services.html",
-   "title": "Home Clothing Repair — Knox Demand Guide"
+   "title": "Clothing Services: What to Expect and How to Choose",
+   "description": "Clothing services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page170_dryer-dryer-repair-checklist.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
+   "title": "Dryer Checklist: What to Inspect Before You Start",
+   "description": "Dryer checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page172_watch-watch-repair-checklist.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
+   "title": "Watch Checklist: What to Inspect Before You Start",
+   "description": "Watch checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page174_dryer-dryer-repair-guide.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
+   "title": "Complete Guide to Dryer for Homeowners",
+   "description": "A complete, plain-English guide to dryer. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page176_dryer-dryer-repair-cost.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
+   "title": "How Much Does Dryer Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does dryer repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page176_watch-watch-repair-guide.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
+   "title": "Complete Guide to Watch for Homeowners",
+   "description": "A complete, plain-English guide to watch. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page178_dryer-dryer-repair-services.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
+   "title": "Dryer Services: What to Expect and How to Choose",
+   "description": "Dryer services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "slug": "page178_watch-watch-repair-cost.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
+   "title": "How Much Does Watch Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does watch repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page180_watch-watch-repair-services.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
+   "title": "Watch Services: What to Expect and How to Choose",
+   "description": "Watch services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "slug": "page182_refrigerator-refrigerator-repair.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
+   "title": "How to Fix Refrigerator in 30 Minutes (No Pro Needed)",
+   "description": "How to fix refrigerator step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for."
   },
   {
    "slug": "page184_optical-optical-repair.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
+   "title": "How to Fix Optical in 30 Minutes (No Pro Needed)",
+   "description": "How to fix optical step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page186_refrigerator-refrigerator-repair-tips.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
+   "title": "Refrigerator Tips: 10 Things Homeowners Get Wrong",
+   "description": "Refrigerator tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice."
   },
   {
    "slug": "page188_optical-optical-repair-tips.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
+   "title": "Optical Tips: 10 Things Homeowners Get Wrong",
+   "description": "Optical tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page190_refrigerator-refrigerator-repair-checklist.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
+   "title": "Refrigerator Checklist: What to Inspect Before You Start",
+   "description": "Refrigerator checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners.."
   },
   {
    "slug": "page192_optical-optical-repair-checklist.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
+   "title": "Optical Checklist: What to Inspect Before You Start",
+   "description": "Optical checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page194_refrigerator-refrigerator-repair-guide.html",
@@ -505,267 +551,333 @@
   },
   {
    "slug": "page196_optical-optical-repair-guide.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
+   "title": "Complete Guide to Optical for Homeowners",
+   "description": "A complete, plain-English guide to optical. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page196_refrigerator-refrigerator-repair-cost.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
+   "title": "How Much Does Refrigerator Repair Cost in 2026? (Real...",
+   "description": "How much does refrigerator repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY."
   },
   {
    "slug": "page198_optical-optical-repair-cost.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
+   "title": "How Much Does Optical Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does optical repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page198_refrigerator-refrigerator-repair-services.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
+   "title": "Refrigerator Services: What to Expect and How to Choose",
+   "description": "Refrigerator services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page200_optical-optical-repair-services.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
+   "title": "Optical Services: What to Expect and How to Choose",
+   "description": "Optical services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page202_oven-oven-repair.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
+   "title": "How to Repair an Oven | Knox Demand",
+   "description": "Oven not heating, uneven bakes, or a broken door? Check power, elements, igniter, and temperature settings, and know when to call a pro."
   },
   {
    "slug": "page204_jewelry-jewelry-repair.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
+   "title": "How to Fix Jewelry in 30 Minutes (No Pro Needed)",
+   "description": "How to fix jewelry step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page206_oven-oven-repair-tips.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
+   "title": "Oven Tips: 10 Things Homeowners Get Wrong",
+   "description": "Oven tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page208_jewelry-jewelry-repair-tips.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
+   "title": "Jewelry Tips: 10 Things Homeowners Get Wrong",
+   "description": "Jewelry tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page210_oven-oven-repair-checklist.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
+   "title": "Oven Checklist: What to Inspect Before You Start",
+   "description": "Oven checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page212_jewelry-jewelry-repair-checklist.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
+   "title": "Jewelry Checklist: What to Inspect Before You Start",
+   "description": "Jewelry checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page214_oven-oven-repair-guide.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
+   "title": "Complete Guide to Oven for Homeowners",
+   "description": "A complete, plain-English guide to oven. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page216_jewelry-jewelry-repair-guide.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
+   "title": "Complete Guide to Jewelry for Homeowners",
+   "description": "A complete, plain-English guide to jewelry. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page216_oven-oven-repair-cost.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
+   "title": "How Much Does Oven Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does oven repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page218_jewelry-jewelry-repair-cost.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
+   "title": "How Much Does Jewelry Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does jewelry repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page218_oven-oven-repair-services.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
+   "title": "Oven Services: What to Expect and How to Choose",
+   "description": "Oven services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "slug": "page220_jewelry-jewelry-repair-services.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
+   "title": "Jewelry Services: What to Expect and How to Choose",
+   "description": "Jewelry services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page222_sink-sink-repair.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
+   "title": "How to Repair a Sink Faucet | Knox Demand",
+   "description": "Dripping, leaking, or loose sink faucet? Work through the cartridge, O-rings, and connections, and know when to replace the whole faucet."
   },
   {
    "slug": "page226_sink-sink-repair-tips.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
+   "title": "Sink Tips: 10 Things Homeowners Get Wrong",
+   "description": "Sink tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page230_sink-sink-repair-checklist.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
+   "title": "Sink Checklist: What to Inspect Before You Start",
+   "description": "Sink checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page234_sink-sink-repair-guide.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
+   "title": "Complete Guide to Sink for Homeowners",
+   "description": "A complete, plain-English guide to sink. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page236_sink-sink-repair-cost.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
+   "title": "How Much Does Sink Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does sink repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page238_sink-sink-repair-services.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
+   "title": "Sink Services: What to Expect and How to Choose",
+   "description": "Sink services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "slug": "page242_toilet-toilet-repair.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
+   "title": "How to Repair a Toilet | Knox Demand",
+   "description": "Running toilet, weak flush, or leaks? Work through the flapper, fill valve, chain, and base — plus when a pro is the right call."
   },
   {
    "slug": "page244_computer-computer-repair.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
+   "title": "How to Fix Computer in 30 Minutes (No Pro Needed)",
+   "description": "How to fix computer step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page246_toilet-toilet-repair-tips.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
+   "title": "Toilet Tips: 10 Things Homeowners Get Wrong",
+   "description": "Toilet tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page248_computer-computer-repair-tips.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
+   "title": "Computer Tips: 10 Things Homeowners Get Wrong",
+   "description": "Computer tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice."
   },
   {
    "slug": "page250_toilet-toilet-repair-checklist.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
+   "title": "Toilet Checklist: What to Inspect Before You Start",
+   "description": "Toilet checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page252_computer-computer-repair-checklist.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
+   "title": "Computer Checklist: What to Inspect Before You Start",
+   "description": "Computer checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page254_toilet-toilet-repair-guide.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
+   "title": "Complete Guide to Toilet for Homeowners",
+   "description": "A complete, plain-English guide to toilet. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page256_computer-computer-repair-guide.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
+   "title": "Complete Guide to Computer for Homeowners",
+   "description": "A complete, plain-English guide to computer. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page256_toilet-toilet-repair-cost.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
+   "title": "How Much Does Toilet Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does toilet repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page258_computer-computer-repair-cost.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
+   "title": "How Much Does Computer Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does computer repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page258_toilet-toilet-repair-services.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
+   "title": "Toilet Services: What to Expect and How to Choose",
+   "description": "Toilet services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page260_computer-computer-repair-services.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
+   "title": "Computer Services: What to Expect and How to Choose",
+   "description": "Computer services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page264_mobile-mobile-repair.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
+   "title": "How to Fix Mobile in 30 Minutes (No Pro Needed)",
+   "description": "How to fix mobile step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page268_mobile-mobile-repair-tips.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
+   "title": "Mobile Tips: 10 Things Homeowners Get Wrong",
+   "description": "Mobile tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page272_mobile-mobile-repair-checklist.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
+   "title": "Mobile Checklist: What to Inspect Before You Start",
+   "description": "Mobile checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page276_mobile-mobile-repair-guide.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
+   "title": "Complete Guide to Mobile for Homeowners",
+   "description": "A complete, plain-English guide to mobile. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page278_mobile-mobile-repair-cost.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
+   "title": "How Much Does Mobile Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does mobile repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page280_mobile-mobile-repair-services.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
+   "title": "Mobile Services: What to Expect and How to Choose",
+   "description": "Mobile services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page284_phone-phone-repair.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
+   "title": "How to Repair a Phone | Knox Demand",
+   "description": "Cracked screen, dead battery, or charging issues? Try the safe fixes first, and know when to back up and take it to a repair shop."
   },
   {
    "slug": "page288_phone-phone-repair-tips.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
+   "title": "Phone Tips: 10 Things Homeowners Get Wrong",
+   "description": "Phone tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page292_phone-phone-repair-checklist.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
+   "title": "Phone Checklist: What to Inspect Before You Start",
+   "description": "Phone checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page296_phone-phone-repair-guide.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
+   "title": "Complete Guide to Phone for Homeowners",
+   "description": "A complete, plain-English guide to phone. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page298_phone-phone-repair-cost.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
+   "title": "How Much Does Phone Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does phone repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page300_phone-phone-repair-services.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
+   "title": "Phone Services: What to Expect and How to Choose",
+   "description": "Phone services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "slug": "page302_chimney-chimney-repair.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
+   "title": "How to Repair a Chimney | Knox Demand",
+   "description": "Chimney smoking, weak draft, or a blocked flue? Check the cap, liner, and creosote, and know when a sweep or mason is required."
   },
   {
    "slug": "page304_camera-camera-repair.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
+   "title": "How to Repair a Security Camera | Knox Demand",
+   "description": "Camera offline, blurry, or not recording? Check power, wifi, SD card, and settings first, and know when a camera or DVR job needs a pro."
   },
   {
    "slug": "page306_chimney-chimney-repair-tips.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
+   "title": "Chimney Tips: 10 Things Homeowners Get Wrong",
+   "description": "Chimney tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page308_camera-camera-repair-tips.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
+   "title": "Camera Tips: 10 Things Homeowners Get Wrong",
+   "description": "Camera tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page310_chimney-chimney-repair-checklist.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
+   "title": "Chimney Checklist: What to Inspect Before You Start",
+   "description": "Chimney checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page312_camera-camera-repair-checklist.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
+   "title": "Camera Checklist: What to Inspect Before You Start",
+   "description": "Camera checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page314_chimney-chimney-repair-guide.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
+   "title": "Complete Guide to Chimney for Homeowners",
+   "description": "A complete, plain-English guide to chimney. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page316_camera-camera-repair-guide.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
+   "title": "Complete Guide to Camera for Homeowners",
+   "description": "A complete, plain-English guide to camera. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page316_chimney-chimney-repair-cost.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
+   "title": "How Much Does Chimney Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does chimney repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page318_camera-camera-repair-cost.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
+   "title": "How Much Does Camera Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does camera repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page318_chimney-chimney-repair-services.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
+   "title": "Chimney Services: What to Expect and How to Choose",
+   "description": "Chimney services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page31_hvac-heat-pump-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "How to Repair a Heat Pump | Knox Demand",
+   "description": "Heat pump not heating or cooling, icing, or odd sounds? Check airflow, thermostat, and defrost behavior, and know when to call a tech."
   },
   {
    "slug": "page320_camera-camera-repair-services.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
+   "title": "Camera Services: What to Expect and How to Choose",
+   "description": "Camera services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page322_garbage-garbage-repair.html",
-   "title": "Home Garbage Repair — Knox Demand Guide"
+   "title": "How to Fix Garbage in 30 Minutes (No Pro Needed)",
+   "description": "How to fix garbage step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page326_garbage-garbage-repair-tips.html",
-   "title": "Home Garbage Repair — Knox Demand Guide"
+   "title": "Garbage Tips: 10 Things Homeowners Get Wrong",
+   "description": "Garbage tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page330_garbage-garbage-repair-checklist.html",
-   "title": "Home Garbage Repair — Knox Demand Guide"
+   "title": "Garbage Checklist: What to Inspect Before You Start",
+   "description": "Garbage checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page334_garbage-garbage-repair-guide.html",
-   "title": "Home Garbage Repair — Knox Demand Guide"
+   "title": "Complete Guide to Garbage for Homeowners",
+   "description": "A complete, plain-English guide to garbage. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page336_garbage-garbage-repair-cost.html",
-   "title": "Home Garbage Repair — Knox Demand Guide"
+   "title": "How Much Does Garbage Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does garbage repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page338_garbage-garbage-repair-services.html",
-   "title": "Home Garbage Repair — Knox Demand Guide"
+   "title": "Garbage Services: What to Expect and How to Choose",
+   "description": "Garbage services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page33_hvac-duct-repair.html",
@@ -774,31 +886,38 @@
   },
   {
    "slug": "page34_fireplace-fireplace-repair.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
+   "title": "How to Fix Fireplace in 30 Minutes (No Pro Needed)",
+   "description": "How to fix fireplace step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for."
   },
   {
    "slug": "page35_hvac-thermostat-installation.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "Hvac Thermostat Installation — Knox Demand Home Guide",
+   "description": "Hvac Thermostat Installation explained for homeowners: how it works, common problems, how to fix them, typical costs, and when to call a pro. Practical."
   },
   {
    "slug": "page36_hvac-furnace-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "How to Repair a Furnace | Knox Demand",
+   "description": "No heat, strange noise, or repeated igniter failures? Work through the safe checks, and know when a gas furnace job needs a licensed tech."
   },
   {
    "slug": "page37_hvac-air-filter-replacement.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "Hvac Air Filter Replacement — Knox Demand Home Guide",
+   "description": "Hvac Air Filter Replacement explained for homeowners: how it works, common problems, how to fix them, typical costs, and when to call a pro. Practical."
   },
   {
    "slug": "page38_fireplace-fireplace-repair-tips.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
+   "title": "Fireplace Tips: 10 Things Homeowners Get Wrong",
+   "description": "Fireplace tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice."
   },
   {
    "slug": "page39_hvac-vent-cleaning.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "Hvac Vent Cleaning — Knox Demand Home Guide",
+   "description": "Hvac Vent Cleaning explained for homeowners: how it works, common problems, how to fix them, typical costs, and when to call a pro. Practical guidance."
   },
   {
    "slug": "page40_hvac-ac-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "How to Repair an Air Conditioner | Knox Demand",
+   "description": "AC not cooling, icing, or strange noises? Check airflow, filters, and refrigerant signs, and know when a sealed-system tech is required."
   },
   {
    "slug": "page41_hvac-heat-recovery-ventilator.html",
@@ -807,43 +926,53 @@
   },
   {
    "slug": "page42_fireplace-fireplace-repair-checklist.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
+   "title": "Fireplace Checklist: What to Inspect Before You Start",
+   "description": "Fireplace checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners.."
   },
   {
    "slug": "page46_fireplace-fireplace-repair-guide.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
+   "title": "Complete Guide to Fireplace for Homeowners",
+   "description": "A complete, plain-English guide to fireplace. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page48_fireplace-fireplace-repair-cost.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
+   "title": "How Much Does Fireplace Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does fireplace repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY."
   },
   {
    "slug": "page50_fireplace-fireplace-repair-services.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
+   "title": "Fireplace Services: What to Expect and How to Choose",
+   "description": "Fireplace services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page54_pool-pool-repair.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
+   "title": "How to Repair a Pool | Knox Demand",
+   "description": "Pool not circulating, leaking, or losing pressure? Check the pump, filter, valves, and water level, and know when a pool tech is needed."
   },
   {
    "slug": "page56_hvac-water-heater-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "How to Fix Hvac Water Heater in 30 Minutes (No Pro Needed)",
+   "description": "How to fix hvac water heater step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for."
   },
   {
    "slug": "page57_service-plumbing-service-tips.html",
-   "title": "Home Service — Knox Demand Guide"
+   "title": "Service Plumbing Tips: 10 Things Homeowners Get Wrong",
+   "description": "Service Plumbing tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice."
   },
   {
    "slug": "page58_hvac-garage-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
+   "title": "How to Fix Hvac Garage in 30 Minutes (No Pro Needed)",
+   "description": "How to fix hvac garage step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for."
   },
   {
    "slug": "page58_pool-pool-repair-tips.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
+   "title": "Pool Tips: 10 Things Homeowners Get Wrong",
+   "description": "Pool tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page59_service-plumbing-services.html",
-   "title": "Home Service — Knox Demand Guide"
+   "title": "Service Plumbing Services: What to Expect and How to Choose",
+   "description": "Service Plumbing services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit.."
   },
   {
    "slug": "page60_hvac-security-system.html",
@@ -852,7 +981,8 @@
   },
   {
    "slug": "page61_service-plumbing-service-checklist.html",
-   "title": "Home Service — Knox Demand Guide"
+   "title": "Service Plumbing Checklist: What to Inspect Before You Start",
+   "description": "Service Plumbing checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners."
   },
   {
    "slug": "page62_hvac-energy-repair.html",
@@ -861,103 +991,128 @@
   },
   {
    "slug": "page62_lighting-lighting-repair.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
+   "title": "How to Fix Lighting in 30 Minutes (No Pro Needed)",
+   "description": "How to fix lighting step by step. Diagnose the problem, do the repair safely, and know when to call a pro. Real tools, parts, and cost tips for homeowners."
   },
   {
    "slug": "page62_pool-pool-repair-checklist.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
+   "title": "Pool Checklist: What to Inspect Before You Start",
+   "description": "Pool checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page62_windows-windows-repair.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
+   "title": "How to Repair Windows | Knox Demand",
+   "description": "Drafty, sticking, or fogged windows? Check seals, hinges, and tracks, and know when glass or frame work needs a pro."
   },
   {
    "slug": "page65_service-plumbing-service-guide.html",
-   "title": "Home Service — Knox Demand Guide"
+   "title": "Complete Guide to Service Plumbing for Homeowners",
+   "description": "A complete, plain-English guide to service plumbing. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed."
   },
   {
    "slug": "page66_lighting-lighting-repair-tips.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
+   "title": "Lighting Tips: 10 Things Homeowners Get Wrong",
+   "description": "Lighting tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice."
   },
   {
    "slug": "page66_pool-pool-repair-guide.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
+   "title": "Complete Guide to Pool for Homeowners",
+   "description": "A complete, plain-English guide to pool. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page66_windows-windows-repair-tips.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
+   "title": "Windows Tips: 10 Things Homeowners Get Wrong",
+   "description": "Windows tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page67_service-plumbing-service-cost.html",
-   "title": "Home Service — Knox Demand Guide"
+   "title": "How Much Does Service Plumbing Repair Cost in 2026?...",
+   "description": "How much does service plumbing repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY."
   },
   {
    "slug": "page68_pool-pool-repair-cost.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
+   "title": "How Much Does Pool Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does pool repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page69_service-plumbing-service-providers.html",
-   "title": "Home Service — Knox Demand Guide"
+   "title": "Service Plumbing Service Providers — Knox Demand Home Guide",
+   "description": "Service Plumbing Service Providers explained for homeowners: how it works, common problems, how to fix them, typical costs, and when to call a pro.."
   },
   {
    "slug": "page70_lighting-lighting-repair-checklist.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
+   "title": "Lighting Checklist: What to Inspect Before You Start",
+   "description": "Lighting checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page70_pool-pool-repair-services.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
+   "title": "Pool Services: What to Expect and How to Choose",
+   "description": "Pool services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "slug": "page70_windows-windows-repair-checklist.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
+   "title": "Windows Checklist: What to Inspect Before You Start",
+   "description": "Windows checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page74_lighting-lighting-repair-guide.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
+   "title": "Complete Guide to Lighting for Homeowners",
+   "description": "A complete, plain-English guide to lighting. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page74_windows-windows-repair-guide.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
+   "title": "Complete Guide to Windows for Homeowners",
+   "description": "A complete, plain-English guide to windows. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page76_lighting-lighting-repair-cost.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
+   "title": "How Much Does Lighting Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does lighting repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page76_windows-windows-repair-cost.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
+   "title": "How Much Does Windows Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does windows repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page78_lighting-lighting-repair-services.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
+   "title": "Lighting Services: What to Expect and How to Choose",
+   "description": "Lighting services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page78_windows-windows-repair-services.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
+   "title": "Windows Services: What to Expect and How to Choose",
+   "description": "Windows services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical."
   },
   {
    "slug": "page82_doors-doors-repair.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
+   "title": "How to Repair a Door | Knox Demand",
+   "description": "Squeaky, sticky, or misaligned door? Adjust hinges, tighten screws, clear the path, and fix the strike plate — plus when a door needs replacing."
   },
   {
    "slug": "page86_doors-doors-repair-tips.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
+   "title": "Doors Tips: 10 Things Homeowners Get Wrong",
+   "description": "Doors tips that actually help. Avoid the common mistakes homeowners make, spot problems early, and save money with practical, plain-English advice.."
   },
   {
    "slug": "page90_doors-doors-repair-checklist.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
+   "title": "Doors Checklist: What to Inspect Before You Start",
+   "description": "Doors checklist. Inspect these key items before you start the job or hire someone. A practical, easy-to-follow list for Knoxville homeowners. Practical."
   },
   {
    "slug": "page94_doors-doors-repair-guide.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
+   "title": "Complete Guide to Doors for Homeowners",
+   "description": "A complete, plain-English guide to doors. Learn how it works, common problems, how to fix them, typical costs, and when to call a licensed professional."
   },
   {
    "slug": "page96_doors-doors-repair-cost.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
+   "title": "How Much Does Doors Repair Cost in 2026? (Real Ranges)",
+   "description": "How much does doors repair cost in 2026? Real price ranges, what drives the total, and simple tips to avoid overpaying when you hire a pro or DIY.."
   },
   {
    "slug": "page98_doors-doors-repair-services.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
+   "title": "Doors Services: What to Expect and How to Choose",
+   "description": "Doors services explained: what is included, how to choose a trustworthy provider, and exactly what to expect from a professional visit. Practical guidance."
   },
   {
    "id": 29,
