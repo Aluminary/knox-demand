@@ -159,7 +159,7 @@ PAGES.append({
     "file": "page100_home-repair-home-repairs.html",
     "url": "page100_home-repair-home-repairs.html",
     "title": "Home Repair: How to Plan a Job You Can Finish | Knox Demand",
-    "desc": "A simple plan for any home repair: define the problem, set a budget, gather tools, sequence the work, and know when to call a pro. A practical plan.",
+    "desc": "A simple plan for any home repair: define the problem, set a budget, gather tools, sequence the work, and know when to call a pro. A practical, hands-on plan.",
     "h1": "Home Repair: How to Plan a Job You Can Finish",
     "crumb": "Planning",
     "img": "img-home-repair.jpg",
