@@ -1282,6 +1282,14 @@
    "description": "Search the Knox Demand across all homeowner questions, guides, and maintenance tips.",
    "keywords": [],
    "body_keywords": []
+  },
+  {
+   "id": 42,
+   "title": "How to Repair a Boiler | Knox Demand",
+   "slug": "page27_hvac-boiler-repair.html",
+   "description": "No heat, pressure drops, or a boiler that keeps shutting down? Work through the safe checks, and know when a boiler job needs a pro.",
+   "keywords": [],
+   "body_keywords": []
   }
  ]
 }
