@@ -1,18 +1,19 @@
 <!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Search | Knox Demand</title>
-<meta name="description" content="Search 696 Knox Demand home repair guides and site pages by symptom, room, system, or term — from leaky faucets and furnace noises to mortgage pre-approval." />
-<meta property="og:title" content="Search | Knox Demand">
-<meta property="og:description" content="Search 696 home repair guides and site pages for Knoxville homeowners by symptom, room, system, or term.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://3cae537a.knox-demand.pages.dev/search.html">
-<meta property="og:image" content="https://3cae537a.knox-demand.pages.dev/img-home.png">
-<meta name="robots" content="index, follow" />
-<meta name="author" content="Knox Demand">
-<link rel="stylesheet" href="site.css" />
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Search Knox Demand Home Repair Guides</title>
+<meta content="Search Knox Demand's Knoxville home repair guides by problem, room, or job. Find step-by-step fixes, cost ranges, and tips from real homeowner scenarios." name="description"/>
+<meta content="Search | Knox Demand" property="og:title"/>
+<meta content="Search 696 home repair guides and site pages for Knoxville homeowners by symptom, room, system, or term." property="og:description"/>
+<meta content="website" property="og:type"/>
+<meta content="https://knox-demand.pages.dev/search" property="og:url"/>
+<meta content="https://3cae537a.knox-demand.pages.dev/img-home.png" property="og:image"/>
+<meta content="index, follow" name="robots"/>
+<meta content="Knox Demand" name="author"/>
+<link href="qa.css" rel="stylesheet"/>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -27,126 +28,137 @@
   }
 }
 </script>
-</head>
-<body>
-
+<link href="https://knox-demand.pages.dev/search" rel="canonical"/><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://knox-demand.pages.dev/#organization",
+  "name": "Knox Demand",
+  "url": "https://knox-demand.pages.dev/",
+  "description": "Practical home repair and maintenance guides for Knoxville homeowners.",
+  "areaServed": {
+    "@type": "City",
+    "name": "Knoxville"
+  },
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Knoxville",
+    "addressRegion": "TN",
+    "addressCountry": "US"
+  },
+  "logo": "https://knox-demand.pages.dev/logo.png"
+}</script></head>
+<body><a class="skip-link" href="#main-content">Skip to content</a>
 <header class="site-header">
-  <div class="header-inner">
-    <a href="index.html" class="brand">
-      <span class="brand-mark">🏠</span>
-      <span class="brand-text">
-        <strong>Knox Demand</strong>
-        <span>Homeowner guides</span>
-      </span>
-    </a>
-    <nav class="nav-main" aria-label="Main">
-      <a href="index.html">Home</a>
-      <a href="browse.html">Browse</a>
-      <a href="search.html" aria-current="page">Search</a>
-      <a href="glossary.html">Glossary</a>
-      <a href="business.html">For Business</a>
-    </nav>
-    <div class="header-cta">
-      <a href="business.html" class="btn-business">Work with me</a>
-    </div>
-  </div>
+<div class="header-inner">
+<a class="brand" href="index.html">
+<span class="brand-mark">🏠</span>
+<span class="brand-text">
+<strong>Knox Demand</strong>
+<span>Homeowner guides</span>
+</span>
+</a>
+<nav aria-label="Main" class="nav-main">
+<a href="index.html">Home</a>
+<a href="browse.html">Browse</a>
+<a aria-current="page" href="search.html">Search</a>
+<a href="glossary.html">Glossary</a>
+<a href="business.html">For Business</a>
+</nav>
+<div class="header-cta">
+<a class="btn-business" href="business.html">Work with me</a>
+</div>
+</div>
 </header>
-
-<main>
-  <section class="search-hero">
-    <div class="container">
-      <p class="eyebrow" style="color:#ffb08a">Search the library</p>
-      <h1>Find the guide that matches what you are seeing.</h1>
-      <p>Search by symptom, room, system, or term. Try “leaky faucet,” “furnace short cycling,” “water stain on ceiling,” or “mortgage pre-approval.”</p>
-
-      <form class="search-box-new" id="search-form" role="search">
-        <input id="q" type="search" placeholder="Search 696 guides — e.g. leaky faucet, breaker, roof leak..." autocomplete="off" aria-label="Search guides" />
-        <button type="submit">Search</button>
-      </form>
-      <p class="search-hints">Press <strong>/</strong> anywhere to focus search. Try a symptom, a room, or a brand.</p>
-    </div>
-  </section>
-
-  <section class="popular-searches" aria-label="Popular searches">
-    <h2>Popular starting points</h2>
-    <div class="popular-chips" id="popular-chips">
-      <a href="#" data-query="leaky faucet">leaky faucet</a>
-      <a href="#" data-query="furnace short cycling">furnace short cycling</a>
-      <a href="#" data-query="water heater">water heater</a>
-      <a href="#" data-query="roof leak">roof leak</a>
-      <a href="#" data-query="broken outlet">broken outlet</a>
-      <a href="#" data-query="mortgage pre-approval">mortgage pre-approval</a>
-      <a href="#" data-query="toilet running">toilet running</a>
-      <a href="#" data-query="gutter">gutter</a>
-    </div>
-  </section>
-
-  <section class="results-wrap" aria-live="polite">
-    <div class="results-summary" id="results-summary"></div>
-    <div class="results" id="results"></div>
-    <div class="empty-state" id="empty-state" style="display:none">
-      <h3>No guides matched that search.</h3>
-      <p>Try a broader word, a symptom instead of a product name, or a different room. You can also browse the full library or look up the term in the glossary.</p>
-      <div class="suggestions" id="suggestions">
-        <button type="button" data-query="leak">leak</button>
-        <button type="button" data-query="repair">repair</button>
-        <button type="button" data-query="HVAC">HVAC</button>
-        <button type="button" data-query="plumbing">plumbing</button>
-        <button type="button" data-query="electrical">electrical</button>
-        <button type="button" data-query="roof">roof</button>
-      </div>
-      <p style="margin-top:22px"><a href="browse.html" style="font-weight:900">Browse all 696 guides →</a> &nbsp; <a href="glossary.html" style="font-weight:900">Open the glossary →</a></p>
-    </div>
-  </section>
+<main id="main-content">
+<section class="search-hero">
+<div class="container">
+<p class="eyebrow" style="color:#ffb08a">Search the library</p>
+<h1>Find the guide that matches what you are seeing.</h1>
+<p>Search by symptom, room, system, or term. Try “leaky faucet,” “furnace short cycling,” “water stain on ceiling,” or “mortgage pre-approval.”</p>
+<form class="search-box-new" id="search-form" role="search">
+<input aria-label="Search guides" autocomplete="off" id="q" placeholder="Search 696 guides — e.g. leaky faucet, breaker, roof leak..." type="search"/>
+<button type="submit">Search</button>
+</form>
+<p class="search-hints">Press <strong>/</strong> anywhere to focus search. Try a symptom, a room, or a brand.</p>
+</div>
+</section>
+<section aria-label="Popular searches" class="popular-searches">
+<h2>Popular starting points</h2>
+<div class="popular-chips" id="popular-chips">
+<a data-query="leaky faucet" href="#">leaky faucet</a>
+<a data-query="furnace short cycling" href="#">furnace short cycling</a>
+<a data-query="water heater" href="#">water heater</a>
+<a data-query="roof leak" href="#">roof leak</a>
+<a data-query="broken outlet" href="#">broken outlet</a>
+<a data-query="mortgage pre-approval" href="#">mortgage pre-approval</a>
+<a data-query="toilet running" href="#">toilet running</a>
+<a data-query="gutter" href="#">gutter</a>
+</div>
+</section>
+<section aria-live="polite" class="results-wrap">
+<div class="results-summary" id="results-summary"></div>
+<div class="results" id="results"></div>
+<div class="empty-state" id="empty-state" style="display:none">
+<h3>No guides matched that search.</h3>
+<p>Try a broader word, a symptom instead of a product name, or a different room. You can also browse the full library or look up the term in the glossary.</p>
+<div class="suggestions" id="suggestions">
+<button data-query="leak" type="button">leak</button>
+<button data-query="repair" type="button">repair</button>
+<button data-query="HVAC" type="button">HVAC</button>
+<button data-query="plumbing" type="button">plumbing</button>
+<button data-query="electrical" type="button">electrical</button>
+<button data-query="roof" type="button">roof</button>
+</div>
+<p style="margin-top:22px"><a href="browse.html" style="font-weight:900">Browse all 696 guides →</a>   <a href="glossary.html" style="font-weight:900">Open the glossary →</a></p>
+</div>
+</section>
 </main>
-
-<footer class="site-footer">
-  <div class="footer-grid">
-    <div class="footer-brand-content">
-      <a href="index.html" class="brand">
-        <span class="brand-mark">🏠</span>
-        <span class="brand-text">
-          <strong>Knox Demand</strong>
-          <span>Homeowner guides</span>
-        </span>
-      </a>
-      <p>Practical home repair and maintenance guides for Knoxville homeowners. Free to read, written for real houses and real budgets.</p>
-    </div>
-    <div class="footer-col">
-      <h4>Guides</h4>
-      <ul>
-        <li><a href="browse.html">Browse all guides</a></li>
-        <li><a href="search.html">Search guides</a></li>
-        <li><a href="glossary.html">Glossary</a></li>
-        <li><a href="page01-afford.html">Buying &amp; selling</a></li>
-        <li><a href="page09-hvac-system.html">HVAC &amp; climate</a></li>
-      </ul>
-    </div>
-    <div class="footer-col">
-      <h4>Knox Demand</h4>
-      <ul>
-        <li><a href="about.html">About us</a></li>
-        <li><a href="contact.html">Contact</a></li>
-        <li><a href="privacy.html">Privacy policy</a></li>
-        <li><a href="terms.html">Terms of service</a></li>
-        <li><a href="business.html">For Business</a></li>
-      </ul>
-    </div>
-    <div class="footer-col footer-newsletter">
-      <h4>Stay updated</h4>
-      <p>Get a short note when a new guide is posted.</p>
-      <form class="newsletter-form" onsubmit="alert('Thanks — this demo form does not collect emails yet.'); return false;">
-        <input type="email" placeholder="Your email" aria-label="Your email" />
-        <button type="submit">Subscribe</button>
-      </form>
-    </div>
-  </div>
-  <div class="footer-bottom">
-    <span>© 2026 Knox Demand. All rights reserved.</span>
-    <span>Made in Knoxville, TN · <a href="business.html" style="color:#9fb0bd">For Business</a></span>
-  </div>
-</footer>
-
+<div class="related"><h2>Related guides</h2><ul><li><a href="/terms">Terms of Use</a></li><li><a href="/page214_DIY-diy">Diy</a></li><li><a href="/contact">Contact Knox Demand</a></li><li><a href="/browse">Browse All Guides</a></li><li><a href="/privacy">Privacy Policy</a></li><li><a href="/page73_contractor-contractor">Contractor</a></li></ul></div><footer class="site-footer">
+<div class="footer-grid">
+<div class="footer-brand-content">
+<a class="brand" href="index.html">
+<span class="brand-mark">🏠</span>
+<span class="brand-text">
+<strong>Knox Demand</strong>
+<span>Homeowner guides</span>
+</span>
+</a>
+<p>Practical home repair and maintenance guides for Knoxville homeowners. Free to read, written for real houses and real budgets.</p>
+</div>
+<div class="footer-col">
+<h4>Guides</h4>
+<ul>
+<li><a href="browse.html">Browse all guides</a></li>
+<li><a href="search.html">Search guides</a></li>
+<li><a href="glossary.html">Glossary</a></li>
+<li><a href="page01-afford.html">Buying &amp; selling</a></li>
+<li><a href="page09-hvac-system.html">HVAC &amp; climate</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h4>Knox Demand</h4>
+<ul>
+<li><a href="about.html">About us</a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><a href="privacy.html">Privacy policy</a></li>
+<li><a href="terms.html">Terms of service</a></li>
+<li><a href="business.html">For Business</a></li>
+</ul>
+</div>
+<div class="footer-col footer-newsletter">
+<h4>Stay updated</h4>
+<p>Get a short note when a new guide is posted.</p>
+<form class="newsletter-form" onsubmit="alert('Thanks — this demo form does not collect emails yet.'); return false;">
+<input aria-label="Your email" placeholder="Your email" type="email"/>
+<button type="submit">Subscribe</button>
+</form>
+</div>
+</div>
+<div class="footer-bottom">
+<span>© 2026 Knox Demand. All rights reserved.</span>
+<span>Made in Knoxville, TN · <a href="business.html" style="color:#9fb0bd">For Business</a></span>
+</div>
+<p class="updated">Last updated December 7, 2026.</p></footer>
 <script>
 (function(){
   var input = document.getElementById('q');

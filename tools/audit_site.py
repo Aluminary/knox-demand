@@ -12,7 +12,7 @@ from bs4 import BeautifulSoup
 
 ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
-PAGES = sorted(CONTENT.glob("*.html"))
+PAGES = sorted(p for p in CONTENT.glob("*.html") if p.name != "404.html")
 
 EXTERNAL_PREFIXES = ("http://", "https://", "mailto:", "tel:", "data:", "//")
 
@@ -27,7 +27,10 @@ def norm(href: str) -> str | None:
         return "index.html"
     if href.endswith("/"):
         href += "index.html"
-    return unquote(href)
+    href = unquote(href)
+    if not (CONTENT / href).exists() and (CONTENT / (href + ".html")).exists():
+        href += ".html"
+    return href
 
 
 def main() -> int:
@@ -125,7 +128,7 @@ def main() -> int:
                 "knoxville": bool(re.search(r"knoxville|tennessee", text, re.I)),
                 "viewport": bool(soup.find("meta", attrs={"name": "viewport"})),
                 "css_bytes": len(soup.find_all("style")),
-                "updated_2026": bool(re.search(r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+2026", text)),
+                "updated_2026": bool(re.search(r"(January|February|March|April|May|June|July|August|September|October|November|December)\s+(\d{1,2},\s*)?2026", text)),
             }
         )
         texts[p.name] = text

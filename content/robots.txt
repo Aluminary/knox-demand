@@ -2,9 +2,7 @@ User-agent: *
 Allow: /
 Disallow: /search-index.json
 Disallow: /templates/
-Disallow: /generate_pages.py
-Disallow: /keywords.txt
+Disallow: /_redirects
+Disallow: /qa.css.bak
 
-Sitemap: https://3cae537a.knox-demand.pages.dev/sitemap.xml
-
-
+Sitemap: https://knox-demand.pages.dev/sitemap.xml
