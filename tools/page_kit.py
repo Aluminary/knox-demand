@@ -95,7 +95,7 @@ def render(p):
 <meta property="og:type" content="article">
 <meta property="og:image" content="{p['img']}">
 <meta name="image" content="{p['img']}">
-<link rel="canonical" href="https://3cae537a.knox-demand.pages.dev/{p['url']}">
+<link rel="canonical" href="https://knox-demand.pages.dev/{p['url']}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>{CSS}</style>

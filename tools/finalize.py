@@ -52,7 +52,7 @@ json.dump(d, open(f"{ROOT}/search-index.json", "w", encoding="utf-8"), indent=1,
 out = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">']
 for u in live:
     pri = "1.0" if u == "/" else ("0.9" if u in ("/browse.html", "/search.html") else "0.7")
-    out.append(f"  <url>\n    <loc>https://3cae537a.knox-demand.pages.dev{u}</loc>\n    <lastmod>2026-12-06</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{pri}</priority>\n  </url>")
+    out.append(f"  <url>\n    <loc>https://knox-demand.pages.dev{u}</loc>\n    <lastmod>2026-12-07</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>{pri}</priority>\n  </url>")
 out.append("</urlset>")
 open(f"{ROOT}/sitemap.xml", "w", encoding="utf-8").write("\n".join(out) + "\n")
 
