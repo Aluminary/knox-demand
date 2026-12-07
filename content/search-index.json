@@ -281,10 +281,6 @@
    ]
   },
   {
-   "slug": "page100_doors-doors-repairs-near-me.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page100_home-repair-home-repairs.html",
    "title": "Home Repair: How to Plan a Job You Can Finish | Knox Demand",
    "id": 28,
@@ -318,19 +314,11 @@
    "title": "Home Siding Repair — Knox Demand Guide"
   },
   {
-   "slug": "page104_siding-siding-repair-near-me.html",
-   "title": "Home Siding Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page116_siding-siding-repair-cost.html",
    "title": "Home Siding Repair — Knox Demand Guide"
   },
   {
    "slug": "page122_deck-deck-repair.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page124_deck-deck-repair-near-me.html",
    "title": "Home Deck Repair — Knox Demand Guide"
   },
   {
@@ -340,10 +328,6 @@
   {
    "slug": "page126_deck-deck-repair-tips.html",
    "title": "Home Deck Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page126_hearing-hearing-repair-near-me.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
   },
   {
    "slug": "page128_hearing-hearing-repair-tips.html",
@@ -374,10 +358,6 @@
    "title": "Home Hearing Repair — Knox Demand Guide"
   },
   {
-   "slug": "page136_storage-storage-repair-near-me.html",
-   "title": "Home Storage Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page138_deck-deck-repair-services.html",
    "title": "Home Deck Repair — Knox Demand Guide"
   },
@@ -386,15 +366,7 @@
    "title": "Home Hearing Repair — Knox Demand Guide"
   },
   {
-   "slug": "page140_deck-deck-repairs-near-me.html",
-   "title": "Home Deck Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page140_hearing-hearing-repair-services.html",
-   "title": "Home Hearing Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page142_hearing-hearing-repairs-near-me.html",
    "title": "Home Hearing Repair — Knox Demand Guide"
   },
   {
@@ -409,10 +381,6 @@
    "slug": "page146_appliances-appliance-repair-guide.html",
    "title": "How to Repair Common Home Appliances | Knox Demand",
    "description": "The checks that save an appliance service call: power, supplies, filters, and error codes for washers, fridges, dryers, and ovens — plus repair vs replace."
-  },
-  {
-   "slug": "page146_footwear-footwear-repair-near-me.html",
-   "title": "Home Footwear Repair — Knox Demand Guide"
   },
   {
    "slug": "page148_footwear-footwear-repair-tips.html",
@@ -431,15 +399,7 @@
    "title": "Home Footwear Repair — Knox Demand Guide"
   },
   {
-   "slug": "page152_storage-storage-repairs-near-me.html",
-   "title": "Home Storage Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page154_clothing-clothing-repair.html",
-   "title": "Home Clothing Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page156_clothing-clothing-repair-near-me.html",
    "title": "Home Clothing Repair — Knox Demand Guide"
   },
   {
@@ -463,24 +423,12 @@
    "title": "Home Dryer Repair — Knox Demand Guide"
   },
   {
-   "slug": "page162_footwear-footwear-repairs-near-me.html",
-   "title": "Home Footwear Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page164_dryer-dryer-repair-near-me.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page164_watch-watch-repair.html",
    "title": "Home Watch Repair — Knox Demand Guide"
   },
   {
    "slug": "page166_dryer-dryer-repair-tips.html",
    "title": "Home Dryer Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page166_watch-watch-repair-near-me.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
   },
   {
    "slug": "page168_clothing-clothing-repair-cost.html",
@@ -497,10 +445,6 @@
   {
    "slug": "page170_dryer-dryer-repair-checklist.html",
    "title": "Home Dryer Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page172_clothing-clothing-repairs-near-me.html",
-   "title": "Home Clothing Repair — Knox Demand Guide"
   },
   {
    "slug": "page172_watch-watch-repair-checklist.html",
@@ -527,10 +471,6 @@
    "title": "Home Watch Repair — Knox Demand Guide"
   },
   {
-   "slug": "page180_dryer-dryer-repairs-near-me.html",
-   "title": "Home Dryer Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page180_watch-watch-repair-services.html",
    "title": "Home Watch Repair — Knox Demand Guide"
   },
@@ -539,19 +479,7 @@
    "title": "Home Refrigerator Repair — Knox Demand Guide"
   },
   {
-   "slug": "page182_watch-watch-repairs-near-me.html",
-   "title": "Home Watch Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page184_optical-optical-repair.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page184_refrigerator-refrigerator-repair-near-me.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page186_optical-optical-repair-near-me.html",
    "title": "Home Optical Repair — Knox Demand Guide"
   },
   {
@@ -596,27 +524,11 @@
    "title": "Home Optical Repair — Knox Demand Guide"
   },
   {
-   "slug": "page200_refrigerator-refrigerator-repairs-near-me.html",
-   "title": "Home Refrigerator Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page202_optical-optical-repairs-near-me.html",
-   "title": "Home Optical Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page202_oven-oven-repair.html",
    "title": "Home Oven Repair — Knox Demand Guide"
   },
   {
    "slug": "page204_jewelry-jewelry-repair.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page204_oven-oven-repair-near-me.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page206_jewelry-jewelry-repair-near-me.html",
    "title": "Home Jewelry Repair — Knox Demand Guide"
   },
   {
@@ -660,19 +572,7 @@
    "title": "Home Jewelry Repair — Knox Demand Guide"
   },
   {
-   "slug": "page220_oven-oven-repairs-near-me.html",
-   "title": "Home Oven Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page222_jewelry-jewelry-repairs-near-me.html",
-   "title": "Home Jewelry Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page222_sink-sink-repair.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page224_sink-sink-repair-near-me.html",
    "title": "Home Sink Repair — Knox Demand Guide"
   },
   {
@@ -696,27 +596,11 @@
    "title": "Home Sink Repair — Knox Demand Guide"
   },
   {
-   "slug": "page23_hvac-furnace-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page240_sink-sink-repairs-near-me.html",
-   "title": "Home Sink Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page242_toilet-toilet-repair.html",
    "title": "Home Toilet Repair — Knox Demand Guide"
   },
   {
    "slug": "page244_computer-computer-repair.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page244_toilet-toilet-repair-near-me.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page246_computer-computer-repair-near-me.html",
    "title": "Home Computer Repair — Knox Demand Guide"
   },
   {
@@ -756,27 +640,11 @@
    "title": "Home Toilet Repair — Knox Demand Guide"
   },
   {
-   "slug": "page25_hvac-boiler-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page260_computer-computer-repair-services.html",
    "title": "Home Computer Repair — Knox Demand Guide"
   },
   {
-   "slug": "page260_toilet-toilet-repairs-near-me.html",
-   "title": "Home Toilet Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page262_computer-computer-repairs-near-me.html",
-   "title": "Home Computer Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page264_mobile-mobile-repair.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page266_mobile-mobile-repair-near-me.html",
    "title": "Home Mobile Repair — Knox Demand Guide"
   },
   {
@@ -796,23 +664,11 @@
    "title": "Home Mobile Repair — Knox Demand Guide"
   },
   {
-   "slug": "page27_hvac-ac-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page280_mobile-mobile-repair-services.html",
    "title": "Home Mobile Repair — Knox Demand Guide"
   },
   {
-   "slug": "page282_mobile-mobile-repairs-near-me.html",
-   "title": "Home Mobile Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page284_phone-phone-repair.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page286_phone-phone-repair-near-me.html",
    "title": "Home Phone Repair — Knox Demand Guide"
   },
   {
@@ -840,19 +696,7 @@
    "title": "Home Chimney Repair — Knox Demand Guide"
   },
   {
-   "slug": "page302_phone-phone-repairs-near-me.html",
-   "title": "Home Phone Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page304_camera-camera-repair.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page304_chimney-chimney-repair-near-me.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page306_camera-camera-repair-near-me.html",
    "title": "Home Camera Repair — Knox Demand Guide"
   },
   {
@@ -900,19 +744,7 @@
    "title": "Home Camera Repair — Knox Demand Guide"
   },
   {
-   "slug": "page320_chimney-chimney-repairs-near-me.html",
-   "title": "Home Chimney Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page322_camera-camera-repairs-near-me.html",
-   "title": "Home Camera Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page322_garbage-garbage-repair.html",
-   "title": "Home Garbage Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page324_garbage-garbage-repair-near-me.html",
    "title": "Home Garbage Repair — Knox Demand Guide"
   },
   {
@@ -949,10 +781,6 @@
    "title": "Home Hvac Repair — Knox Demand Guide"
   },
   {
-   "slug": "page36_fireplace-fireplace-repair-near-me.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page36_hvac-furnace-repair.html",
    "title": "Home Hvac Repair — Knox Demand Guide"
   },
@@ -963,10 +791,6 @@
   {
    "slug": "page38_fireplace-fireplace-repair-tips.html",
    "title": "Home Fireplace Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page38_hvac-boiler-repair.html",
-   "title": "Home Hvac Repair — Knox Demand Guide"
   },
   {
    "slug": "page39_hvac-vent-cleaning.html",
@@ -998,10 +822,6 @@
    "title": "Home Fireplace Repair — Knox Demand Guide"
   },
   {
-   "slug": "page52_fireplace-fireplace-repairs-near-me.html",
-   "title": "Home Fireplace Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page53_service-plumbing-service.html",
    "title": "Home Service — Knox Demand Guide"
   },
@@ -1010,16 +830,8 @@
    "title": "Home Pool Repair — Knox Demand Guide"
   },
   {
-   "slug": "page55_service-plumbing-service-near-me.html",
-   "title": "Home Service — Knox Demand Guide"
-  },
-  {
    "slug": "page56_hvac-water-heater-repair.html",
    "title": "Home Hvac Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page56_pool-pool-repair-near-me.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
   },
   {
    "slug": "page57_service-plumbing-service-tips.html",
@@ -1068,14 +880,6 @@
    "title": "Home Service — Knox Demand Guide"
   },
   {
-   "slug": "page64_lighting-lighting-repair-near-me.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page64_windows-windows-repair-near-me.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page65_service-plumbing-service-guide.html",
    "title": "Home Service — Knox Demand Guide"
   },
@@ -1116,10 +920,6 @@
    "title": "Home Windows Repair — Knox Demand Guide"
   },
   {
-   "slug": "page72_pool-pool-repairs-near-me.html",
-   "title": "Home Pool Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page74_lighting-lighting-repair-guide.html",
    "title": "Home Lighting Repair — Knox Demand Guide"
   },
@@ -1144,19 +944,7 @@
    "title": "Home Windows Repair — Knox Demand Guide"
   },
   {
-   "slug": "page80_lighting-lighting-repairs-near-me.html",
-   "title": "Home Lighting Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page80_windows-windows-repairs-near-me.html",
-   "title": "Home Windows Repair — Knox Demand Guide"
-  },
-  {
    "slug": "page82_doors-doors-repair.html",
-   "title": "Home Doors Repair — Knox Demand Guide"
-  },
-  {
-   "slug": "page84_doors-doors-repair-near-me.html",
    "title": "Home Doors Repair — Knox Demand Guide"
   },
   {
@@ -1248,22 +1036,6 @@
    "title": "Contact | Knox Demand",
    "slug": "contact.html",
    "description": "Contact Knox Demand with questions, corrections, or repair estimates for Knoxville homeowners.",
-   "keywords": [],
-   "body_keywords": []
-  },
-  {
-   "id": 38,
-   "title": "How to Paint a Room | Knox Demand",
-   "slug": "page14-paint.html",
-   "description": "Prep, patches, primer, cut-in, and rolling a room without lap marks — plus how much paint to buy and the mistakes that show later.",
-   "keywords": [],
-   "body_keywords": []
-  },
-  {
-   "id": 39,
-   "title": "How to Repair Flooring | Knox Demand",
-   "slug": "page282_flooring-flooring-repair.html",
-   "description": "Fix squeaks, loose boards, small plank replacements, and worn areas by material — plus when a subfloor or pro is the real fix.",
    "keywords": [],
    "body_keywords": []
   },
