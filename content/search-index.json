@@ -1266,6 +1266,22 @@
    "description": "Fix squeaks, loose boards, small plank replacements, and worn areas by material — plus when a subfloor or pro is the real fix.",
    "keywords": [],
    "body_keywords": []
+  },
+  {
+   "id": 40,
+   "title": "Browse All Guides | Knox Demand",
+   "slug": "browse.html",
+   "description": "Browse every Knox Demand home repair, maintenance, and bedroom guide for Knoxville homeowners. Filter by keyword to find the fix you need.",
+   "keywords": [],
+   "body_keywords": []
+  },
+  {
+   "id": 41,
+   "title": "Search — Knox Demand",
+   "slug": "search.html",
+   "description": "Search the Knox Demand across all homeowner questions, guides, and maintenance tips.",
+   "keywords": [],
+   "body_keywords": []
   }
  ]
 }
