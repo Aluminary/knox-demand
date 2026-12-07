@@ -124,7 +124,7 @@ def render(p):
 <div class="related"><h2>Keep reading</h2><ul>{related}</ul></div>
 <div class="cta"><h3>{p['cta_title']}</h3><p>{p['cta_text']}</p><a href="browse.html">See more home guides</a></div>
 </main>
-<footer>Knox Demand — practical home repair and home maintenance guides for Knoxville homeowners. Last updated December 2026.</footer>
+<footer>Knox Demand: practical home repair and home maintenance guides for Knoxville homeowners. Last updated December 2026.</footer>
 </body>
 </html>
 """
