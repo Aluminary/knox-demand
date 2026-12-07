@@ -640,3 +640,7 @@
 /page90_doors-doors-repair-checklist.html /page82_doors-doors-repair.html 301
 /page86_doors-doors-repair-tips.html /page82_doors-doors-repair.html 301
 /page94_doors-doors-repair-guide.html /page82_doors-doors-repair.html 301
+
+/plumbing service variants -> canonical
+/page67_service-plumbing-service-cost.html /page59_service-plumbing-services.html 301
+/page69_service-plumbing-service-providers.html /page59_service-plumbing-services.html 301
