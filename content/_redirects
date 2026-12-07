@@ -511,3 +511,5 @@
 /page182_watch-watch-repairs-near-me.html /page164_watch-watch-repair.html 301
 /page64_windows-windows-repair-near-me.html /page62_windows-windows-repair.html 301
 /page80_windows-windows-repairs-near-me.html /page62_windows-windows-repair.html 301
+
+# merge-duplicates: same job, different URL -> canonical
