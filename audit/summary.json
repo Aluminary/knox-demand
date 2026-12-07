@@ -4,13 +4,13 @@
   "pages_to_merge": 219,
   "pages_after_merge": 481,
   "flags": {
-    "thin": 394,
+    "no_image": 2,
+    "thin": 393,
     "merge": 219,
-    "orphan": 676,
-    "no_image": 1
+    "orphan": 219
   },
-  "orphans": 676,
-  "thin_under_300": 394,
-  "no_image": 1,
+  "orphans": 219,
+  "thin_under_300": 393,
+  "no_image": 2,
   "live_urls": 700
 }
