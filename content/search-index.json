@@ -4,7 +4,7 @@
  "pages": [
   {
    "id": 0,
-   "title": "About Knox Demand | Knoxville Homeowner Guides",
+   "title": "About Knox Demand | Honest Home Repair Guides for Knoxville",
    "slug": "about.html",
    "description": "Knox Demand publishes practical home repair and maintenance guides for Knoxville homeowners, written from field experience and current product guidance.",
    "category": "Site page",
@@ -127,7 +127,7 @@
   },
   {
    "id": 3,
-   "title": "Contact Knox Demand | Knoxville Home Repair Help",
+   "title": "Contact Knox Demand | Home Repair Help for Knoxville Homes",
    "slug": "contact.html",
    "description": "Questions about a Knox Demand guide or a repair project? Contact the Knox Demand team for feedback, corrections, or homeowner questions.",
    "category": "Site page",
@@ -168,7 +168,7 @@
   },
   {
    "id": 4,
-   "title": "Knox Demand Home Repair Glossary: Plain-English Definitions",
+   "title": "Knox Demand Home Repair Glossary: Plain-English Terms",
    "slug": "glossary.html",
    "description": "Plain-English definitions of common home repair, HVAC, plumbing, and safety terms so you can read a quote, invoice, or manual with confidence.",
    "category": "Site page",
@@ -332,7 +332,7 @@
   },
   {
    "id": 8,
-   "title": "How to Fix a Leaky Faucet: Types, Parts, and Repair Costs",
+   "title": "How to Fix a Leaky Faucet — A Complete Guide for Homeowners",
    "slug": "page03-leaky-faucet.html",
    "description": "Find where a faucet leaks, identify compression, cartridge, or ceramic models, and replace the worn part. Includes tools, costs, and when to call a plumber.",
    "category": "Plumbing",
@@ -742,7 +742,7 @@
   },
   {
    "id": 25,
-   "title": "How to Repair Siding: Panels, Seams, and Rotted Wood",
+   "title": "How to Repair Siding — A Complete Guide for Homeowners",
    "slug": "page102_siding-siding-repair.html",
    "description": "Repair vinyl, fiber cement, and wood siding: find rot behind the panel, replace a damaged piece, seal seams, and match the finish before water gets in.",
    "category": "Electrical",
@@ -947,7 +947,7 @@
   },
   {
    "id": 45,
-   "title": "How to Hire a Repair Service: Scope, Quotes, and Red Flags",
+   "title": "How to Hire a Repair Service: Scope, Quotes, Red Flags",
    "slug": "page109_repair-service-repair-service-providers.html",
    "description": "A practical guide to hiring a repair service: define the job, ask for a written quote, check insurance and licenses, and avoid scope creep on the invoice.",
    "category": "Home Repair",
@@ -1029,7 +1029,7 @@
   },
   {
    "id": 49,
-   "title": "Plumbing Repair Checklist: What to Inspect Before You Start",
+   "title": "Plumbing Repair Checklist: What to Check Before You",
    "slug": "page110_plumbing-repair-plumbing-repair-checklist.html",
    "description": "A plumbing repair checklist to run before any job: main and fixture shutoffs, supply lines, drains, water heater, toilets, vents, and what to fix or call.",
    "category": "HVAC & Climate",
@@ -1316,7 +1316,7 @@
   },
   {
    "id": 69,
-   "title": "How Much Does Plumbing Repair Cost in 2026? (Local Ranges)",
+   "title": "How Much Does Plumbing Repair Cost in 2026? | Knox Demand",
    "slug": "page116_plumbing-repair-plumbing-repair-cost.html",
    "description": "Plumbing repair costs in 2026 by job, from faucets and drains to water heaters and repipes, plus what moves a quote and how to compare plumbers in Knoxville.",
    "category": "Plumbing",
@@ -1398,7 +1398,7 @@
   },
   {
    "id": 92,
-   "title": "How to Repair a Deck: Fix Rot, Boards, and Railings",
+   "title": "How to Repair a Deck — A Complete Guide for Homeowners",
    "slug": "page122_deck-deck-repair.html",
    "description": "Deck repair starts with the cause: loose fasteners, soft wood, or a failed ledger. Fix boards, railings, and stairs, and know when a structural fix needs a pro.",
    "category": "Roofing & Weather",
@@ -1480,7 +1480,7 @@
   },
   {
    "id": 101,
-   "title": "How to Repair a Hearing Aid: Safe Checks and Limits",
+   "title": "How to Repair a Hearing Aid — A Complete Guide in Knoxville",
    "slug": "page124_hearing-hearing-repair.html",
    "description": "A practical hearing aid repair guide: cleaning, wax, tubing, batteries, moisture, cost ranges, and the problems that need a professional in Knoxville.",
    "category": "Home Repair",
@@ -1972,7 +1972,7 @@
   },
   {
    "id": 140,
-   "title": "How to Repair Storage Shelves and Wall Systems Safely",
+   "title": "How to Repair Storage — A Complete Guide for Homeowners",
    "slug": "page134_storage-storage-repair.html",
    "description": "Fix sagging shelves, loose anchors, and failing cabinet hardware by wall type, with weight limits, anchor choices, and Knoxville repair costs that make sense.",
    "category": "Home Repair",
@@ -2382,7 +2382,7 @@
   },
   {
    "id": 173,
-   "title": "How to Repair Shoes and Boots: Soles, Heels, and Seams",
+   "title": "How to Repair Shoes and Boots — A Complete Guide in Knoxvill",
    "slug": "page144_footwear-footwear-repair.html",
    "description": "Repair soles, heels, seams, and straps on shoes and boots, or know when a cobbler is the better call. Practical fixes, cost ranges, and care that lasts.",
    "category": "Home Repair",
@@ -2710,7 +2710,7 @@
   },
   {
    "id": 207,
-   "title": "How to Repair Clothing: Zippers, Seams, and Buttons",
+   "title": "How to Repair Clothing — A Complete Guide for Homeowners",
    "slug": "page154_clothing-clothing-repair.html",
    "description": "A practical clothing repair guide: fix a broken zipper, reattach a button, restitch a seam, and stop a hem from pulling apart before the garment needs a tailor.",
    "category": "Home Repair",
@@ -2915,7 +2915,7 @@
   },
   {
    "id": 237,
-   "title": "How to Repair a Clothes Dryer: No Heat and Poor Drying",
+   "title": "How to Repair a Clothes Dryer — A Complete Guide in Knoxvill",
    "slug": "page162_dryer-dryer-repair.html",
    "description": "Most dryer no-heat and poor-drying problems are airflow, power, or a failed thermal fuse. Check the vent, test the parts, and know when to stop. Costs included.",
    "category": "HVAC & Climate",
@@ -3284,7 +3284,7 @@
   },
   {
    "id": 320,
-   "title": "How to Repair Eyeglasses: Hinges, Nose Pads, and Lenses",
+   "title": "How to Repair Eyeglasses — A Complete Guide for Homeowners",
    "slug": "page184_optical-optical-repair.html",
    "description": "A practical eyeglasses repair guide: adjust loose hinges and tight frames, replace worn nose pads, clean lenses, and know when a cracked lens needs an optician.",
    "category": "Home Repair",
@@ -3612,7 +3612,7 @@
   },
   {
    "id": 378,
-   "title": "How to Repair an Oven: Heat, Ignition, and Control Issues",
+   "title": "How to Repair an Oven — A Complete Guide for Homeowners",
    "slug": "page202_oven-oven-repair.html",
    "description": "An oven that will not heat, heats unevenly, or loses control has common causes you can test safely. Fix elements, igniters, and sensors, with cost ranges.",
    "category": "HVAC & Climate",
@@ -3653,7 +3653,7 @@
   },
   {
    "id": 382,
-   "title": "How to Repair Jewelry: Loose Stones, Clasps, and Sizing",
+   "title": "How to Repair Jewelry — A Complete Guide for Homeowners",
    "slug": "page204_jewelry-jewelry-repair.html",
    "description": "A practical jewelry repair guide: clean and inspect the piece, reset loose stones, replace a worn clasp, and learn when sizing or stone work needs a jeweler.",
    "category": "Home Repair",
@@ -3817,7 +3817,7 @@
   },
   {
    "id": 419,
-   "title": "How to Repair a Sink Faucet: Drips, Leaks, and Weak Spray",
+   "title": "How to Repair a Sink Faucet — A Complete Guide in Knoxville",
    "slug": "page222_sink-sink-repair.html",
    "description": "A dripping or leaking faucet is often a worn cartridge, washer, or seal. Shut off the water, identify the type, and replace the part with cost ranges.",
    "category": "Plumbing",
@@ -3981,7 +3981,7 @@
   },
   {
    "id": 431,
-   "title": "Sink Repair Checklist: What to Inspect Before You Start",
+   "title": "Sink Repair Checklist: What to Check Before You Start in",
    "slug": "page230_sink-sink-repair-checklist.html",
    "description": "Check a kitchen or bathroom sink before you repair it: supply lines, drain trap, faucet base, stopper, disposal, and the shutoffs, plus what needs a plumber.",
    "category": "Plumbing",
@@ -4063,7 +4063,7 @@
   },
   {
    "id": 450,
-   "title": "How to Repair a Toilet: Flappers, Fill Valves, and Wax Rings",
+   "title": "How to Repair a Toilet — A Complete Guide for Homeowners",
    "slug": "page242_toilet-toilet-repair.html",
    "description": "A running toilet, a weak flush, or water at the base usually points to the flapper, fill valve, or wax ring. Check those parts and know when to call a plumber.",
    "category": "Plumbing",
@@ -4104,7 +4104,7 @@
   },
   {
    "id": 451,
-   "title": "How to Repair a Computer at Home: Safe Fixes and Limits",
+   "title": "How to Repair a Computer — A Complete Guide for Homeowners",
    "slug": "page244_computer-computer-repair.html",
    "description": "Back up first, then try what is safe: power, memory, storage, heat, and software. Know when a board or power supply job needs a shop, with real cost ranges.",
    "category": "Home Repair",
@@ -4227,7 +4227,7 @@
   },
   {
    "id": 462,
-   "title": "Toilet Checklist: What to Inspect Before You Start",
+   "title": "Toilet Checklist: What to Check Before You Start in",
    "slug": "page250_toilet-toilet-repair-checklist.html",
    "description": "Before any toilet repair, check the tank and base: flapper, chain, fill valve, water level, supply connections, tank bolts, base leaks, and how it flushes.",
    "category": "Plumbing",
@@ -4473,7 +4473,7 @@
   },
   {
    "id": 478,
-   "title": "How to Repair a Phone: Battery, Screen, and Charging Ports",
+   "title": "How to Repair a Mobile Device — A Complete Guide in Knoxvill",
    "slug": "page264_mobile-mobile-repair.html",
    "description": "A phone that will not charge, will not hold a charge, or has a dead screen usually starts with the battery, the port, or the cable. Costs and limits included.",
    "category": "Home Repair",
@@ -4555,7 +4555,7 @@
   },
   {
    "id": 494,
-   "title": "How to Repair a Boiler: Pressure, Ignition, and No Heat",
+   "title": "How to Repair a Boiler — A Complete Guide for Homeowners",
    "slug": "page27_hvac-boiler-repair.html",
    "description": "A boiler that will not heat, loses pressure, or keeps shutting down usually starts with pressure, ignition, or a fault code. Safe checks and costs included.",
    "category": "Home Repair",
@@ -4596,7 +4596,7 @@
   },
   {
    "id": 497,
-   "title": "How to Repair Flooring: Materials, Steps, and Costs",
+   "title": "How to Repair Flooring — A Complete Guide for Homeowners",
    "slug": "page282_flooring-flooring-repair.html",
    "description": "Fix squeaks, loose boards, damaged planks, and worn tile by material, with real Knoxville cost ranges and clear rules for when to call a flooring pro.",
    "category": "Interior & Structure",
@@ -4760,7 +4760,7 @@
   },
   {
    "id": 518,
-   "title": "How to Repair a Chimney: Draft, Creosote, and Liner Work",
+   "title": "How to Repair a Chimney — A Complete Guide for Homeowners",
    "slug": "page302_chimney-chimney-repair.html",
    "description": "Smoke in the room, weak draft, or a cracked liner points to a specific chimney problem. Sweep, inspect, and repair with safety limits and costs before you burn.",
    "category": "Roofing & Weather",
@@ -4801,7 +4801,7 @@
   },
   {
    "id": 520,
-   "title": "How to Repair a Security Camera: Power, Network, and Lens",
+   "title": "How to Repair a Security Camera — A Complete Guide",
    "slug": "page304_camera-camera-repair.html",
    "description": "Camera offline, blurry, or not recording? Check power, wifi, the SD card, and settings in that order, with cost ranges and the jobs that need a technician.",
    "category": "Safety & Security",
@@ -4924,7 +4924,7 @@
   },
   {
    "id": 536,
-   "title": "Heat Pump Repair: Warm Air, Ice, and No Heat Fixes",
+   "title": "How to Repair a Heat Pump — A Complete Guide for Homeowners",
    "slug": "page31_hvac-heat-pump-repair.html",
    "description": "A heat pump that blows warm air in winter, forms ice, or stops cooling has a few likely causes. Check filters, defrost, and controls, with cost ranges.",
    "category": "HVAC & Climate",
@@ -4965,7 +4965,7 @@
   },
   {
    "id": 540,
-   "title": "Garbage Disposal Repair: Fix Leaks, Clicks, and Slow Drains",
+   "title": "How to Repair a Garbage Disposal | Home Repair Guide",
    "slug": "page322_garbage-garbage-repair.html",
    "description": "Fix a disposal that leaks, hums, clicks, or will not drain. Clear a jam, fix the flange and mount, check drain lines, with cost ranges and pro limits.",
    "category": "Plumbing",
@@ -5088,7 +5088,7 @@
   },
   {
    "id": 550,
-   "title": "How to Repair a Fireplace: Fix Draft, Firebox, and Liner",
+   "title": "How to Repair a Fireplace — A Complete Guide for Homeowners",
    "slug": "page34_fireplace-fireplace-repair.html",
    "description": "A fireplace guide: diagnose smoke, weak draft, and heat loss, inspect the damper and cap, and know when a cracked firebox or liner needs a chimney pro.",
    "category": "Home Repair",
@@ -5129,7 +5129,7 @@
   },
   {
    "id": 551,
-   "title": "How to Install a Thermostat: A Knoxville Homeowner Guide",
+   "title": "How to Install a Thermostat — A Complete Guide in Knoxville",
    "slug": "page35_hvac-thermostat-installation.html",
    "description": "Turn off power, match the old thermostat wires, and install a new thermostat safely at home. Costs, C-wire needs, and when to call a pro in Knoxville.",
    "category": "HVAC & Climate",
@@ -5252,7 +5252,7 @@
   },
   {
    "id": 559,
-   "title": "How to Repair an Air Conditioner: A Homeowner's Guide",
+   "title": "How to Repair an Air Conditioner | Home Repair Guide",
    "slug": "page40_hvac-ac-repair.html",
    "description": "Most AC problems are airflow, a dirty filter, a bad thermostat, or a refrigerant fault. Check the simple causes first, then know what needs a technician.",
    "category": "HVAC & Climate",
@@ -5539,7 +5539,7 @@
   },
   {
    "id": 574,
-   "title": "How Small Repairs Changed My Knoxville Home in One Year",
+   "title": "The Story of My Home: How Small Repairs Added Up to a",
    "slug": "page500-story-home-journey.html",
    "description": "One Knoxville homeowner's year of small repairs, from a leaking faucet to a sticking door, with what it cost, what went wrong, and how the house changed.",
    "category": "Plumbing",
@@ -5785,7 +5785,7 @@
   },
   {
    "id": 584,
-   "title": "How to Repair a Pool: Pumps, Leaks, and Heater Problems",
+   "title": "How to Repair a Pool — A Complete Guide for Homeowners",
    "slug": "page54_pool-pool-repair.html",
    "description": "A pool that loses water, pressure, or heat usually needs the pump, filter, valves, and fittings checked first. Costs, diagnosis, and repair limits included.",
    "category": "HVAC & Climate",
@@ -5826,7 +5826,7 @@
   },
   {
    "id": 587,
-   "title": "How to Repair a Water Heater: Diagnosis and Repair Costs",
+   "title": "How to Repair a Water Heater — A Complete Guide in Knoxville",
    "slug": "page56_hvac-water-heater-repair.html",
    "description": "No hot water, a leak, or rumbling noise usually points to power, a failed element, sediment, or a valve. Check the simple causes and know when to call a pro.",
    "category": "Plumbing",
@@ -5867,7 +5867,7 @@
   },
   {
    "id": 591,
-   "title": "How to Repair a Garage Door: Tracks, Springs, and Openers",
+   "title": "How to Repair a Garage Door — A Complete Guide in Knoxville",
    "slug": "page58_hvac-garage-repair.html",
    "description": "A garage door guide: check the opener, sensors, tracks, rollers, and springs, fix the safe parts yourself, and know when a technician should take over.",
    "category": "Exterior",
@@ -5908,7 +5908,7 @@
   },
   {
    "id": 594,
-   "title": "Plumbing Services: What to Expect and How to Choose",
+   "title": "Plumbing Services: What to Expect | Home Repair Guide",
    "slug": "page59_service-plumbing-services.html",
    "description": "What Knoxville plumbing services cover, how to check a license, ask for a written scope, and price common jobs before you book a plumber in Tennessee.",
    "category": "Plumbing",
@@ -6113,7 +6113,7 @@
   },
   {
    "id": 600,
-   "title": "How to Repair Lighting: Fixtures, Switches, and Bulbs",
+   "title": "How to Repair Lighting — A Complete Guide for Homeowners",
    "slug": "page62_lighting-lighting-repair.html",
    "description": "A practical lighting repair guide: fix a flickering fixture, replace bulbs or tubes, reset a breaker, and know when a switch or wiring job needs an electrician.",
    "category": "Electrical",
@@ -6441,7 +6441,7 @@
   },
   {
    "id": 656,
-   "title": "How to Repair a Door: Hinge, Latch, and Swelling Fixes",
+   "title": "How to Repair a Door — A Complete Guide for Homeowners",
    "slug": "page82_doors-doors-repair.html",
    "description": "Fix a squeaky, sagging, or sticking door by cause: hinge adjustment, strike plate work, swelling, and weatherstripping, with cost ranges and DIY limits.",
    "category": "Exterior",
@@ -6523,7 +6523,7 @@
   },
   {
    "id": 702,
-   "title": "Privacy Policy Knox Demand Home Repair Guides",
+   "title": "Privacy Policy | How Knox Demand Handles Your Data",
    "slug": "privacy.html",
    "description": "How Knox Demand collects, uses, and protects information on its home repair guides, including analytics, cookies, and your choices.",
    "category": "Site page",
@@ -6564,7 +6564,7 @@
   },
   {
    "id": 703,
-   "title": "Search Knox Demand Home Repair Guides",
+   "title": "Search Knox Demand's Home Repair Guides for Knoxville",
    "slug": "search.html",
    "description": "Search Knox Demand's Knoxville home repair guides by problem, room, or job. Find step-by-step fixes, cost ranges, and tips from real homeowner scenarios.",
    "category": "Site page",
@@ -6605,7 +6605,7 @@
   },
   {
    "id": 704,
-   "title": "Terms of Use Knox Demand Home Repair Guides",
+   "title": "Terms of Use for Knox Demand's Home Repair Guides (2026)",
    "slug": "terms.html",
    "description": "Terms of use for Knox Demand's home repair guides, including intended use, safety limits, disclaimers, and content permissions.",
    "category": "Site page",
@@ -6654,7 +6654,7 @@
   },
   {
    "id": 706,
-   "title": "Plumbing Repair: Fix Leaks, Clogs, and Drains at Home",
+   "title": "How to Fix Plumbing Repair in 30 Minutes (No Pro Needed)",
    "slug": "page16-pipe.html",
    "description": "Shut off the water, find the leak, and fix the fitting or fixture yourself. Steps for clogs, running toilets, and drips, plus what needs a licensed plumber.",
    "keywords": [],
@@ -6662,7 +6662,7 @@
   },
   {
    "id": 707,
-   "title": "Clothing Repair Guide: Fix Buttons, Seams, and Hems at Home",
+   "title": "Clothing Repair: A Complete Guide for Knoxville Homeowners",
    "slug": "page76_clothing-clothing-repair-guide.html",
    "description": "A practical guide to fixing clothes at home: sew on a button, close a seam, re-hem a pair of pants, and know when a tailor is the better call for the garment.",
    "keywords": [],
@@ -6670,7 +6670,7 @@
   },
   {
    "id": 708,
-   "title": "Appliance Repair Tips: 10 Mistakes Homeowners Make",
+   "title": "Appliance Tips: 10 Things Homeowners Get Wrong in Knoxville",
    "slug": "page86_appliances-appliance-repair-tips.html",
    "description": "Appliance repair mistakes that waste money, from buying parts before diagnosis to ignoring water near an electrical circuit. What to check and when to stop.",
    "keywords": [],
@@ -6678,7 +6678,7 @@
   },
   {
    "id": 709,
-   "title": "Fabric Tips: 10 Mistakes That Cost Homeowners Money",
+   "title": "Fabric Tips: 10 Things Homeowners Get Wrong in Knoxville",
    "slug": "page88_fabric-fabric-repair-tips.html",
    "description": "Ten fabric mistakes that turn a small tear or stain into a costly repair, with the safe first step for each and the point to stop before you make it worse.",
    "keywords": [],
@@ -6686,7 +6686,7 @@
   },
   {
    "id": 710,
-   "title": "Appliance Checklist: What to Inspect Before You Start",
+   "title": "Appliance Checklist: What to Check Before You Start in",
    "slug": "page90_appliances-appliance-repair-checklist.html",
    "description": "Check a washer, dryer, refrigerator, dishwasher, or oven before you pay a technician. What to inspect, the tools to bring, and the signs that mean stop.",
    "keywords": [],
@@ -6694,7 +6694,7 @@
   },
   {
    "id": 711,
-   "title": "Fabric Checklist: What to Inspect Before You Start",
+   "title": "Fabric Checklist: What to Check Before You Start in",
    "slug": "page92_fabric-fabric-repair-checklist.html",
    "description": "A ten-point inspection for fabric repairs: fiber, damage, colorfastness, seams, tools, and what to record before you stitch, patch, or call a professional.",
    "keywords": [],
@@ -6718,7 +6718,7 @@
   },
   {
    "id": 714,
-   "title": "Repair Service Tips: 10 Mistakes That Cost You Money",
+   "title": "Repair Service Tips in Knoxville for Knoxville Homes",
    "slug": "page97_repair-service-repair-service-tips.html",
    "description": "Ten repair service mistakes that cost homeowners real money, from skipping the written quote to ignoring the warranty. What to ask and when to walk away.",
    "keywords": [],
@@ -6726,7 +6726,7 @@
   },
   {
    "id": 715,
-   "title": "Appliance Services: What to Expect and How to Choose",
+   "title": "Local Appliance Services: What to Expect and How to Choose",
    "slug": "page98_appliances-appliance-repair-services.html",
    "description": "In-home, drop-off, and mail-in appliance repair compared. What a visit includes, how pricing is built, and the questions that separate good work from risky.",
    "keywords": [],
@@ -6742,7 +6742,7 @@
   },
   {
    "id": 717,
-   "title": "Repair Service Services: What to Expect and How to Choose",
+   "title": "Repair Service Services in Knoxville: What to Expect and",
    "slug": "page99_repair-service-repair-services.html",
    "description": "What repair services cover, how in-home and pick-up work differs, how quotes and warranties are built, and how to spot a risky provider before you book.",
    "keywords": [],
