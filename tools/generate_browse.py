@@ -1,5 +1,5 @@
 """Rebuild browse.html as a real index of every live page (not redirected)."""
-import os, re, html
+import os, re, html, json
 
 root = "content"
 skip = set()
@@ -7,6 +7,8 @@ for line in open(f"{root}/_redirects", encoding="utf-8"):
     line = line.strip()
     if line and not line.startswith("#"):
         skip.add(line.split()[0].lstrip("/"))
+
+site_pages = {"index.html", "browse.html", "search.html", "contact.html", "terms.html", "glossary.html", "404.html", "about.html", "privacy.html", "business.html"}
 
 def read(p):
     try:
@@ -26,7 +28,7 @@ def desc_of(h):
 
 pages = []
 for f in sorted(os.listdir(root)):
-    if not f.endswith(".html") or f in skip:
+    if not f.endswith(".html") or f in skip or f in site_pages:
         continue
     h = read(os.path.join(root, f))
     url = "/" if f == "index.html" else "/" + f
@@ -40,13 +42,40 @@ for url, title, desc, f in pages:
         f'<span class="d">{html.escape(d)}</span></a>'
     )
 
+schema = json.dumps({
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://knox-demand.pages.dev/#organization",
+            "name": "Knox Demand",
+            "url": "https://knox-demand.pages.dev/",
+            "description": "Practical home repair and home maintenance guides for Knoxville homeowners."
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://knox-demand.pages.dev/"},
+                {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://knox-demand.pages.dev/browse.html"}
+            ]
+        }
+    ]
+}, indent=2)
+
 doc = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Browse All Guides | Knox Demand</title>
-<meta name="description" content="Browse every Knox Demand home repair, maintenance, and bedroom guide for Knoxville homeowners. Filter by keyword to find the fix you need.">
+<title>Browse Every Home Repair and Maintenance Guide | Knox Demand</title>
+<meta name="description" content="Browse every Knox Demand guide to home repair, maintenance, and outdoor care for Knoxville homeowners. Filter by symptom, room, or tool to find the right fix.">
+<meta property="og:title" content="Browse Every Home Repair and Maintenance Guide | Knox Demand">
+<meta property="og:description" content="Browse every Knox Demand guide to home repair, maintenance, and outdoor care for Knoxville homeowners. Filter by symptom, room, or tool to find the right fix.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="img-fireplace.jpg">
+<meta name="image" content="img-fireplace.jpg">
+<link rel="canonical" href="https://knox-demand.pages.dev/browse.html">
+<meta property="og:url" content="https://knox-demand.pages.dev/browse.html">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -69,6 +98,9 @@ input[type=search]{{width:100%;max-width:420px;padding:12px 14px;font-size:16px;
 .card .d{{display:block;font-size:14px;color:var(--muted)}}
 footer{{max-width:1100px;margin:0 auto;padding:0 20px 48px;color:var(--muted);font-size:13px;border-top:1px solid var(--border)}}
 </style>
+<script type="application/ld+json">
+{schema}
+</script>
 </head>
 <body>
 <header class="site-header"><div class="inner">
@@ -87,7 +119,8 @@ footer{{max-width:1100px;margin:0 auto;padding:0 20px 48px;color:var(--muted);fo
 {''.join(cards)}
 </div>
 </main>
-<footer>Knox Demand — practical home repair and maintenance guides for Knoxville homeowners.</footer>
+<footer>Knox Demand: practical home repair and maintenance guides for Knoxville homeowners.</footer>
+<p id="count" style="color:var(--muted);font-size:14px;margin:-14px 0 18px">{len(pages)} shown</p>
 <script>
 const q = document.getElementById('q');
 const cards = Array.from(document.querySelectorAll('.card'));
@@ -102,7 +135,6 @@ q.addEventListener('input', () => {{
   document.getElementById('count').textContent = n + ' shown';
 }});
 </script>
-<p id="count" style="color:var(--muted);font-size:14px;margin:-14px 0 18px">{len(pages)} shown</p>
 </body>
 </html>
 """

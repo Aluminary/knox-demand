@@ -102,6 +102,28 @@ def render(p):
 <script type="application/ld+json">
 {faqs_json(p['faqs'])}
 </script>
+<script type="application/ld+json">
+{json.dumps({
+    "@context": "https://schema.org",
+    "@graph": [
+        {
+            "@type": "Organization",
+            "@id": "https://knox-demand.pages.dev/#organization",
+            "name": "Knox Demand",
+            "url": "https://knox-demand.pages.dev/",
+            "description": "Practical home repair and home maintenance guides for Knoxville, Tennessee homeowners."
+        },
+        {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": "https://knox-demand.pages.dev/index.html"},
+                {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://knox-demand.pages.dev/browse.html"},
+                {"@type": "ListItem", "position": 3, "name": p["crumb"], "item": "https://knox-demand.pages.dev/" + p["url"]}
+            ]
+        }
+    ]
+})}
+</script>
 </head>
 <body>
 <header class="site-header"><div class="inner">

@@ -62,12 +62,15 @@ def main() -> int:
             raw = s.string or s.get_text() or ""
             try:
                 data = json.loads(raw)
-                if isinstance(data, dict):
-                    schema_types.append(data.get("@type", "Unknown"))
-                elif isinstance(data, list):
-                    for d in data:
-                        if isinstance(d, dict):
-                            schema_types.append(d.get("@type", "Unknown"))
+                if isinstance(data, dict) and isinstance(data.get("@graph"), list):
+                    entries = data["@graph"]
+                elif isinstance(data, dict):
+                    entries = [data]
+                else:
+                    entries = data
+                for entry in entries if isinstance(entries, list) else []:
+                    if isinstance(entry, dict):
+                        schema_types.append(entry.get("@type", "Unknown"))
             except Exception:
                 schema_bad += 1
         imgs = soup.find_all("img")
@@ -123,7 +126,7 @@ def main() -> int:
                 "broken_links": len(missing_local),
                 "broken_link_list": ";".join(missing_local[:5]),
                 "cta": bool(soup.find(class_="cta")),
-                "faq": bool(soup.find(class_="faq") or "Frequently asked questions" in text),
+                "faq": bool(soup.find(class_="faq") or soup.select(".faq-q") or re.search(r"frequently asked questions|common questions", text, re.I)),
                 "related": bool(soup.find(class_="related")),
                 "knoxville": bool(re.search(r"knoxville|tennessee", text, re.I)),
                 "viewport": bool(soup.find("meta", attrs={"name": "viewport"})),
