@@ -1,0 +1,25 @@
+pages: 506
+missing title: 0 (0.0%)
+missing desc: 0
+missing H1: 0
+multi H1: 0
+heading jumps: 9
+missing canonical: 0 (0.0%)
+old/other host canonical: 0
+og:url missing: 0
+bad JSON-LD blocks: 0
+title outside 50-60: 109
+title <50: 109; >60: 0
+desc <150: 96; >160: 0
+truncated desc: 0
+images: 513; no alt: 0; no dims: 0; lazy: 13
+broken local links: 0 across 0 pages
+no CTA: 9; no FAQ: 335; no related: 133
+no Knoxville/TN mention: 1
+no 2026 date: 0
+avg words: 673; median: 418
+schema types: [('Organization', 506), ('FAQPage', 498), ('BreadcrumbList', 150), ('ProfessionalService', 1), ('WebPage', 1), ('Article', 1), ('SearchPage', 1)]
+orphan pages (no inbound internal link): 0
+orphans sample: 
+duplicate titles: 0 (0 extras)
+duplicate descriptions: 0

@@ -1,0 +1,25 @@
+pages: 504
+missing title: 0 (0.0%)
+missing desc: 0
+missing H1: 0
+multi H1: 0
+heading jumps: 0
+missing canonical: 1 (0.2%)
+old/other host canonical: 6
+og:url missing: 43
+bad JSON-LD blocks: 0
+title outside 50-60: 0
+title <50: 0; >60: 0
+desc <150: 0; >160: 0
+truncated desc: 0
+images: 511; no alt: 0; no dims: 0; lazy: 13
+broken local links: 2 across 2 pages
+no CTA: 0; no FAQ: 320; no related: 131
+no Knoxville/TN mention: 1
+no 2026 date: 1
+avg words: 765; median: 420
+schema types: [('FAQPage', 496), ('BreadcrumbList', 480), ('Organization', 461), ('Unknown', 24), ('ProfessionalService', 1), ('WebPage', 1), ('Article', 1), ('SearchPage', 1)]
+orphan pages (no inbound internal link): 102
+orphans sample: page108_stairs-stairs-repair-cost.html, page121_maintenance-maintenance-checklist.html, page126_hearing-hearing-repair-near-me.html, page132_deck-deck-home-repair.html, page134_hearing-hearing-home-repair.html, page141_handyman-handyman-checklist.html, page142_home-improvement-home-improvement-checklist.html, page146_footwear-footwear-repair-near-me.html, page147_handyman-handyman-cost.html, page148_home-improvement-home-improvement-cost.html, page156_home-home-repair-near-me.html, page157_DIY-diy-tips.html, page165_DIY-diy-guide.html, page166_watch-watch-repair-near-me.html, page168_watch-watch-repair-tips.html
+duplicate titles: 0 (0 extras)
+duplicate descriptions: 0

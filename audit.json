@@ -1,0 +1,13 @@
+{
+  "audit_json_path": "C:/Users/Nathans first comput/knox/audit.json",
+  "claims_found": 0,
+  "pages_processed": [
+    "404.html",
+    "about.html",
+    "index.html",
+    "page01-afford.html",
+    "page03-leaky-faucet.html",
+    "page04-hvac-filter.html"
+  ],
+  "sources_added": 0
+}

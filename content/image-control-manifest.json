@@ -1,0 +1,57 @@
+{
+  "processed_pages": [
+    {
+      "page": "page01-afford",
+      "images": [
+        {
+          "src": "img-home.png",
+          "type": "hero",
+          "variant": "img-home.png-1920x1080.jpg"
+        }
+      ]
+    },
+    {
+      "page": "page03-leaky-faucet",
+      "images": [
+        {
+          "src": "img-plumbing-repair.jpg",
+          "type": "hero",
+          "variant": "img-plumbing-repair.jpg-1920x1080.jpg"
+        }
+      ]
+    },
+    {
+      "page": "page04-hvac-filter",
+      "images": [
+        {
+          "src": "img-hvac.png",
+          "type": "hero",
+          "variant": "img-hvac.png-1920x1080.jpg"
+        }
+      ]
+    },
+    {
+      "page": "page07-toilet",
+      "images": [
+        {
+          "src": "img-toilet.jpg",
+          "type": "hero",
+          "variant": "img-toilet.jpg-1920x1080.jpg"
+        }
+      ]
+    },
+    {
+      "page": "page09-hvac-system",
+      "images": [
+        {
+          "src": "img-hvac.png",
+          "type": "hero",
+          "variant": "img-hvac.png-1920x1080.jpg"
+        }
+      ]
+    }
+  ],
+  "total_variants_created": 5,
+  "total_variants_reused": 0,
+  "html_updates": {}
+}

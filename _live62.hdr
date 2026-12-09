@@ -1,0 +1,29 @@
+HTTP/1.1 308 Permanent Redirect
+Date: Tue, 08 Dec 2026 02:30:10 GMT
+Content-Length: 0
+Connection: keep-alive
+Location: /page62_hvac-energy-repair
+Access-Control-Allow-Origin: *
+referrer-policy: strict-origin-when-cross-origin
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=pZnUHuOybdL0nRtz2etBniZ%2FVtT0asztpzxFHXBw6W%2Fflc7gDIUztcWNssWmS5KnQ0%2FuRTUL6X8W%2F16R%2F12zqesBO0N1dEgx8X9PrLWyJgSZxTWlKQslWx8FVXeCi3gP01F9%2Fe9vvAtjoHL8FVJ6Sdi7H0s%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Server: cloudflare
+CF-RAY: a66858bd9d37fb27-BNA
+alt-svc: h3=":443"; ma=86400
+
+HTTP/1.1 200 OK
+Date: Tue, 08 Dec 2026 02:30:10 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: keep-alive
+Access-Control-Allow-Origin: *
+Cache-Control: public, max-age=0, must-revalidate
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+referrer-policy: strict-origin-when-cross-origin
+x-content-type-options: nosniff
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=fmgGY6syFGZuZsvHDPl6JG9WA3xp7qRQO7XuWQiTGc%2BtkL9Zx0ocRFrHw1%2FEDJi3nwKoqeW8Cc26oEG%2BgOcWn2UhPMqMfkx292AXZLbCy5hd2YdjuQ%2BaRt5eSI4yEmP7HE%2BBVw5mx%2FXqI3XVEiN8%2B01%2BNfQ%3D"}]}
+Content-Encoding: br
+Server: cloudflare
+CF-RAY: a66858bddd64fb27-BNA
+alt-svc: h3=":443"; ma=86400
+
