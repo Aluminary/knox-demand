@@ -1,0 +1,68 @@
+{
+  "affordability": [
+    {"title": "How can I figure out if I can afford to buy a home and take out a mortgage?", "url": "https://www.consumerfinance.gov/ask-cfpb/how-can-i-figure-out-if-i-can-afford-to-buy-a-home-and-take-out-a-mortgage-en-118/", "topic": "affordability"},
+    {"title": "What is a debt-to-income ratio?", "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-debt-to-income-ratio-en-1791/", "topic": "affordability"},
+    {"title": "Debt-to-income calculator tool (PDF)", "url": "https://files.consumerfinance.gov/f/documents/cfpb_your-money-your-goals_debt_income_calc_tool_2018-11_ADA.pdf", "topic": "affordability"},
+    {"title": "Decide how much you want to spend on a home", "url": "https://www.consumerfinance.gov/owning-a-home/prepare/decide-how-much-you-want-spend/", "topic": "affordability"},
+    {"title": "Shopping for a mortgage", "url": "https://www.consumerfinance.gov/consumer-tools/mortgages/shopping-for-a-mortgage/", "topic": "affordability"},
+    {"title": "What's the difference between a prequalification letter and a preapproval letter?", "url": "https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-prequalification-letter-and-a-preapproval-letter-en-127/", "topic": "preapproval"},
+    {"title": "Get a preapproval letter", "url": "https://www.consumerfinance.gov/owning-a-home/explore/get-a-preapproval-letter/", "topic": "preapproval"},
+    {"title": "Working with a Lender (Fannie Mae)", "url": "https://fm.fanniemae.com/media/5051/display", "topic": "preapproval"},
+    {"title": "How Do I Get Pre-Approved for a Mortgage? (Freddie Mac)", "url": "https://myhome.freddiemac.com/blog/homebuying/how-do-i-get-pre-approved-mortgage", "topic": "preapproval"},
+    {"title": "Applying for a home loan (Freddie Mac)", "url": "https://myhome.freddiemac.com/buying/applying-for-a-home-loan", "topic": "preapproval"},
+    {"title": "Buying a Home (HUD)", "url": "https://www.hud.gov/helping-americans/buying-a-home", "topic": "affordability"},
+    {"title": "Looking for the Best Mortgage? (HUD PDF)", "url": "https://www.hud.gov/sites/documents/booklet.pdf", "topic": "affordability"},
+    {"title": "100 Q&A About Buying a New Home (HUD User PDF)", "url": "https://www.huduser.gov/portal/sites/default/files/pdf/100-Q-A-About-Buying-a-New-Home.pdf", "topic": "affordability"},
+    {"title": "The HUD Home Buying Guide (PDF)", "url": "https://www.govinfo.gov/content/pkg/GOVPUB-HH-PURL-gpo66887/pdf/GOVPUB-HH-PURL-gpo66887.pdf", "topic": "affordability"},
+    {"title": "AnnualCreditReport.com", "url": "https://www.annualcreditreport.com/", "topic": "preapproval"},
+    {"title": "12 CFR 1003.2 Definitions (CFPB regulation)", "url": "https://www.consumerfinance.gov/rules-policy/regulations/1003/2/", "topic": "preapproval"}
+  ],
+  "plumbing": [
+    {"title": "Fixing a Leaky Faucet (This Old House)", "url": "https://www.thisoldhouse.com/plumbing/fixing-a-leaky-faucet", "topic": "plumbing"},
+    {"title": "How to Repair a Leaky Kitchen Faucet (This Old House)", "url": "https://www.thisoldhouse.com/kitchens/how-to-repair-a-leaky-faucet", "topic": "plumbing"},
+    {"title": "How to Stop Kitchen Faucet Leaks (This Old House)", "url": "https://www.thisoldhouse.com/kitchens/how-to-stop-kitchen-faucet-leaks", "topic": "plumbing"},
+    {"title": "Fixing Running Toilets and Dripping Faucets (This Old House)", "url": "https://www.thisoldhouse.com/plumbing/fixing-running-toilets-and-dripping-faucets", "topic": "plumbing"},
+    {"title": "How to Repair a Dripping Single-Handled Faucet (This Old House)", "url": "https://www.thisoldhouse.com/plumbing/how-to-repair-a-dripping-single-handled-faucet", "topic": "plumbing"},
+    {"title": "How to Fix a Running Toilet (Family Handyman)", "url": "https://www.familyhandyman.com/project/how-to-fix-a-running-toilet/", "topic": "plumbing"},
+    {"title": "Parts of a Toilet (Family Handyman)", "url": "https://www.familyhandyman.com/project/parts-of-a-toilet/", "topic": "plumbing"},
+    {"title": "Toilet Keeps Running? (Family Handyman)", "url": "https://www.familyhandyman.com/project/how-to-stop-a-running-toilet/", "topic": "plumbing"},
+    {"title": "How to Care for Your Septic System (EPA)", "url": "https://www.epa.gov/septic/how-care-your-septic-system", "topic": "plumbing"},
+    {"title": "Preventing Waterborne Germs at Home (CDC)", "url": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html", "topic": "plumbing"}
+  ],
+  "hvac": [
+    {"title": "Guide to Air Cleaners in the Home (EPA)", "url": "https://www.epa.gov/indoor-air-quality-iaq/guide-air-cleaners-home", "topic": "hvac"},
+    {"title": "High-MERV Filters (PNNL Building America)", "url": "https://basc.pnnl.gov/resource-guides/high-merv-filters", "topic": "hvac"},
+    {"title": "Air-Source Heat Pumps (ENERGY STAR)", "url": "https://www.energystar.gov/products/air_source_heat_pumps", "topic": "hvac"},
+    {"title": "How Does a Heat Pump Work? (ENERGY STAR)", "url": "https://www.energystar.gov/products/ask-the-experts/how-does-heat-pump-work", "topic": "hvac"},
+    {"title": "Ductless Heating & Cooling (ENERGY STAR)", "url": "https://www.energystar.gov/products/ductless_heating_cooling", "topic": "hvac"},
+    {"title": "Clean Heating and Cooling (ENERGY STAR)", "url": "https://www.energystar.gov/products/energy_star_home_upgrade/clean_heating_cooling", "topic": "hvac"},
+    {"title": "Pump Up Your Savings with Heat Pumps (DOE)", "url": "https://www.energy.gov/articles/pump-your-savings-heat-pumps", "topic": "hvac"},
+    {"title": "Energy Saver Guide (DOE PDF)", "url": "https://www.energy.gov/sites/prod/files/2022-08/energy-saver-guide-2022.pdf", "topic": "hvac"},
+    {"title": "Preventing Waterborne Germs at Home (CDC)", "url": "https://www.cdc.gov/drinking-water/prevention/preventing-waterborne-germs-at-home.html", "topic": "hvac"},
+    {"title": "Reopening Buildings Guidance (CDC)", "url": "https://www.cdc.gov/control-legionella/php/guidance/building-water-system.html", "topic": "hvac"}
+  ],
+  "electrical": [
+    {"title": "Home Electrical Safety Checklist (CPSC PDF)", "url": "https://www.cpsc.gov/s3fs-public/pdfs/513.pdf", "topic": "electrical"},
+    {"title": "What Is a GFCI? (CPSC Fact Sheet PDF)", "url": "https://www.cpsc.gov/s3fs-public/099_0.pdf", "topic": "electrical"},
+    {"title": "Guide to Home Wiring Hazards (CPSC PDF)", "url": "https://www.cpsc.gov/s3fs-public/518.pdf", "topic": "electrical"},
+    {"title": "Preventing Home Fires: AFCIs (CPSC PDF)", "url": "https://www.cpsc.gov/s3fs-public/5133.pdf", "topic": "electrical"},
+    {"title": "Electrical Safety (CPSC)", "url": "https://www.cpsc.gov/safety-education/safety-guides/home/electrical-safety", "topic": "electrical"},
+    {"title": "Electrical publications (OSHA)", "url": "https://www.osha.gov/publications/bytopic/electrical", "topic": "electrical"},
+    {"title": "Electrical Panel Safety (OSHA Fast Facts PDF)", "url": "https://www.ocwr.gov/wp-content/uploads/2018/08/fastfacts_electrical-panel.pdf", "topic": "electrical"},
+    {"title": "Electrical Panels (OSHA Fast Facts)", "url": "https://www.ocwr.gov/publications/fast-facts/electrical-panels/", "topic": "electrical"},
+    {"title": "Cal/OSHA Guide to Electrical Safety (PDF)", "url": "https://www.dir.ca.gov/dosh/dosh_publications/Electrical_Safety.pdf", "topic": "electrical"},
+    {"title": "Electrical Safety (OSHA)", "url": "https://www.osha.gov/electrical", "topic": "electrical"}
+  ],
+  "roof": [
+    {"title": "How to Patch a Roof Leak (This Old House)", "url": "https://www.thisoldhouse.com/roofing/fix-roof-leak", "topic": "roof"},
+    {"title": "How To Find and Fix a Roof Leak (This Old House)", "url": "https://www.thisoldhouse.com/roofing/how-to-find-a-roof-leak", "topic": "roof"},
+    {"title": "Common Roof Problems and How To Fix Them (This Old House)", "url": "https://www.thisoldhouse.com/roofing/common-roof-problems-and-how-to-fix-them", "topic": "roof"},
+    {"title": "Roofing How-To Archive (This Old House)", "url": "https://www.thisoldhouse.com/roofing/how-to", "topic": "roof"},
+    {"title": "12 Tips for Finding and Fixing Leaks in Your Roof (Family Handyman)", "url": "https://www.familyhandyman.com/list/roof-repair-how-to-find-and-fix-roof-leaks/", "topic": "roof"},
+    {"title": "10 Roof Problems and What to Do About Them (Family Handyman)", "url": "https://www.familyhandyman.com/list/roof-problems", "topic": "roof"},
+    {"title": "Roof Flashing: Replace Plumbing Vent Flashing (Family Handyman)", "url": "https://www.familyhandyman.com/project/roof-flashing-replace-plumbing-vent-flashing/", "topic": "roof"},
+    {"title": "Protect Your Property from Severe Winds (FEMA PDF)", "url": "https://www.fema.gov/sites/default/files/documents/fema_severe-wind-protect_2023.pdf", "topic": "roof"},
+    {"title": "Mitigation for Homeowners (FEMA)", "url": "https://www.fema.gov/fact-sheet/mitigation-homeowners-0", "topic": "roof"},
+    {"title": "Mold (EPA)", "url": "https://www.epa.gov/mold", "topic": "roof"}
+  ]
+}

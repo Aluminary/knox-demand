@@ -1,0 +1,22 @@
+{
+  "mode": "apply",
+  "pages": [
+    {
+      "file": "page01-afford.html",
+      "edits": [
+        "rewritten one paragraph"
+      ],
+      "lint_before": [],
+      "lint_after": []
+    },
+    {
+      "file": "page05-unclog-sink.html",
+      "edits": [
+        "rewritten one paragraph"
+      ],
+      "lint_before": [],
+      "lint_after": []
+    }
+  ],
+  "edits": 2
+}

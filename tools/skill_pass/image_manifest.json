@@ -1,0 +1,995 @@
+{
+  "generated_by": "image-control",
+  "images": [
+    {
+      "page": "page01-afford.html",
+      "src": "pg0001.jpg",
+      "variant": "pg0001-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 41113,
+      "variant_bytes": 214845,
+      "source_sha256": "c59fee424816a60f",
+      "variant_sha256": "7d8fca0eb73f8249",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page01-afford.html",
+      "src": "pg0002.jpg",
+      "variant": "pg0002-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 56593,
+      "variant_bytes": 87439,
+      "source_sha256": "577d1384cba2b15a",
+      "variant_sha256": "12ddef509603c2d1",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page01-afford.html",
+      "src": "img-diy-tools.jpg",
+      "variant": "img-diy-tools-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 93288,
+      "variant_bytes": 84006,
+      "source_sha256": "e49038c3dedd745f",
+      "variant_sha256": "4275cbb50d1f1d22",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "pg0003.jpg",
+      "variant": "pg0003-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 94769,
+      "variant_bytes": 431462,
+      "source_sha256": "d1220d211f9e782e",
+      "variant_sha256": "96135f7191c5daf0",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "img-plumbing.jpg",
+      "variant": "img-plumbing-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 368834,
+      "variant_bytes": 269095,
+      "source_sha256": "b7087b760b9cc098",
+      "variant_sha256": "a28739c2b07f8b58",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "img-toilet.jpg",
+      "variant": "img-toilet-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 141713,
+      "variant_bytes": 120784,
+      "source_sha256": "7600b1e965079390",
+      "variant_sha256": "8d635ce7db1eb2af",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "img-kitchen-sink.jpg",
+      "variant": "img-kitchen-sink-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 118293,
+      "variant_bytes": 104754,
+      "source_sha256": "acf7cb22add6c699",
+      "variant_sha256": "57a1111e700cfbec",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "img-garbage-disposal.jpg",
+      "variant": "img-garbage-disposal-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 239537,
+      "variant_bytes": 181125,
+      "source_sha256": "4232d892085e11a9",
+      "variant_sha256": "5ff219e2b3815601",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "img-water-heater.jpg",
+      "variant": "img-water-heater-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 163154,
+      "variant_bytes": 49040,
+      "source_sha256": "85a6eb494f3e6735",
+      "variant_sha256": "1dcf58a7449d3f2f",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "img-boiler.jpg",
+      "variant": "img-boiler-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 159158,
+      "variant_bytes": 131337,
+      "source_sha256": "bf06f04378d0458a",
+      "variant_sha256": "77a3fa7ba08a70b8",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "pg0100.jpg",
+      "variant": "pg0100-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 44721,
+      "variant_bytes": 68628,
+      "source_sha256": "d8a8246e95d2266f",
+      "variant_sha256": "cce1e15d09bdeceb",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "src": "pg0059.jpg",
+      "variant": "pg0059-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 20214,
+      "variant_bytes": 34321,
+      "source_sha256": "089a549e19eb7947",
+      "variant_sha256": "b619ff11a9a9df09",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "pg0004.jpg",
+      "variant": "pg0004-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 32953,
+      "variant_bytes": 162083,
+      "source_sha256": "780cf62629743737",
+      "variant_sha256": "08bafb3e126bd9ea",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "img-air-conditioner.jpg",
+      "variant": "img-air-conditioner-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 148097,
+      "variant_bytes": 122030,
+      "source_sha256": "07474f9cf850b2f2",
+      "variant_sha256": "c8b185b049f8d594",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "img-air-filter.jpg",
+      "variant": "img-air-filter-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 539743,
+      "variant_bytes": 80066,
+      "source_sha256": "3a268e4e0133ab84",
+      "variant_sha256": "215b525ded9a69fa",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "img-furnace.jpg",
+      "variant": "img-furnace-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 199270,
+      "variant_bytes": 155100,
+      "source_sha256": "ff49caf0356a0245",
+      "variant_sha256": "90fdbbc52b376f0d",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "img-thermostat.jpg",
+      "variant": "img-thermostat-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 44927,
+      "variant_bytes": 44943,
+      "source_sha256": "8f2d6a3cfe35aa52",
+      "variant_sha256": "94a8164e09551331",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "img-heat-pump.jpg",
+      "variant": "img-heat-pump-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 175286,
+      "variant_bytes": 54107,
+      "source_sha256": "9ac0c1f7a958e7fb",
+      "variant_sha256": "74ca2fd056f0d43a",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "img-garage-heater.jpg",
+      "variant": "img-garage-heater-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 362453,
+      "variant_bytes": 70989,
+      "source_sha256": "2f466964aa54be56",
+      "variant_sha256": "cb77b560682ac84f",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "src": "img-ventilation.jpg",
+      "variant": "img-ventilation-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 298643,
+      "variant_bytes": 69127,
+      "source_sha256": "9af5f2f9c800f6d4",
+      "variant_sha256": "95525129fbafac86",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "pg0005.jpg",
+      "variant": "pg0005-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 34836,
+      "variant_bytes": 177312,
+      "source_sha256": "98e2d6056f758730",
+      "variant_sha256": "de1de4665464b2a1",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "img-plumbing.jpg",
+      "variant": "img-plumbing-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 368834,
+      "variant_bytes": 269095,
+      "source_sha256": "b7087b760b9cc098",
+      "variant_sha256": "a28739c2b07f8b58",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "img-toilet.jpg",
+      "variant": "img-toilet-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 141713,
+      "variant_bytes": 120784,
+      "source_sha256": "7600b1e965079390",
+      "variant_sha256": "8d635ce7db1eb2af",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "img-kitchen-sink.jpg",
+      "variant": "img-kitchen-sink-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 118293,
+      "variant_bytes": 104754,
+      "source_sha256": "acf7cb22add6c699",
+      "variant_sha256": "57a1111e700cfbec",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "img-garbage-disposal.jpg",
+      "variant": "img-garbage-disposal-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 239537,
+      "variant_bytes": 181125,
+      "source_sha256": "4232d892085e11a9",
+      "variant_sha256": "5ff219e2b3815601",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "img-water-heater.jpg",
+      "variant": "img-water-heater-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 163154,
+      "variant_bytes": 49040,
+      "source_sha256": "85a6eb494f3e6735",
+      "variant_sha256": "1dcf58a7449d3f2f",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "img-boiler.jpg",
+      "variant": "img-boiler-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 159158,
+      "variant_bytes": 131337,
+      "source_sha256": "bf06f04378d0458a",
+      "variant_sha256": "77a3fa7ba08a70b8",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "src": "pg0003.jpg",
+      "variant": "pg0003-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 94769,
+      "variant_bytes": 133726,
+      "source_sha256": "d1220d211f9e782e",
+      "variant_sha256": "a6e6be4215aa4e59",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page06-electrical.html",
+      "src": "pg0006.jpg",
+      "variant": "pg0006-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 55105,
+      "variant_bytes": 265503,
+      "source_sha256": "2945d7f443ebb167",
+      "variant_sha256": "3327159daf214453",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page06-electrical.html",
+      "src": "img-light-fixture.jpg",
+      "variant": "img-light-fixture-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 196515,
+      "variant_bytes": 149185,
+      "source_sha256": "dd81eaebe62f655c",
+      "variant_sha256": "23cd688258ddc363",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page06-electrical.html",
+      "src": "img-diy-tools.jpg",
+      "variant": "img-diy-tools-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 93288,
+      "variant_bytes": 84006,
+      "source_sha256": "e49038c3dedd745f",
+      "variant_sha256": "4275cbb50d1f1d22",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page06-electrical.html",
+      "src": "img-handyman-tools.jpg",
+      "variant": "img-handyman-tools-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 108604,
+      "variant_bytes": 95363,
+      "source_sha256": "00f6bcc86a5fb4b2",
+      "variant_sha256": "e7406d8a719400ce",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page06-electrical.html",
+      "src": "pg0117.jpg",
+      "variant": "pg0117-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 42984,
+      "variant_bytes": 66836,
+      "source_sha256": "f69103ad84275b42",
+      "variant_sha256": "d666166e6628836f",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page06-electrical.html",
+      "src": "pg0102.jpg",
+      "variant": "pg0102-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 21825,
+      "variant_bytes": 37341,
+      "source_sha256": "fd9ed97443543587",
+      "variant_sha256": "e958703d9d2900f5",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page06-electrical.html",
+      "src": "pg0008.jpg",
+      "variant": "pg0008-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 33901,
+      "variant_bytes": 51273,
+      "source_sha256": "f5be224acc20084f",
+      "variant_sha256": "4db6fcaad9eba435",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page07-toilet.html",
+      "src": "pg0007.jpg",
+      "variant": "pg0007-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 43839,
+      "variant_bytes": 225941,
+      "source_sha256": "278ea70684a893a3",
+      "variant_sha256": "83a6db063f4542d4",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "pg0008.jpg",
+      "variant": "pg0008-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 33901,
+      "variant_bytes": 158886,
+      "source_sha256": "f5be224acc20084f",
+      "variant_sha256": "9435b3b97b3635fb",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "img-light-fixture.jpg",
+      "variant": "img-light-fixture-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 196515,
+      "variant_bytes": 149185,
+      "source_sha256": "dd81eaebe62f655c",
+      "variant_sha256": "23cd688258ddc363",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "img-diy-tools.jpg",
+      "variant": "img-diy-tools-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 93288,
+      "variant_bytes": 84006,
+      "source_sha256": "e49038c3dedd745f",
+      "variant_sha256": "4275cbb50d1f1d22",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "img-handyman-tools.jpg",
+      "variant": "img-handyman-tools-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 108604,
+      "variant_bytes": 95363,
+      "source_sha256": "00f6bcc86a5fb4b2",
+      "variant_sha256": "e7406d8a719400ce",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "pg0090.jpg",
+      "variant": "pg0090-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 83962,
+      "variant_bytes": 124080,
+      "source_sha256": "5d38278242b232b5",
+      "variant_sha256": "12d833bee1257f7a",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "pg0112.jpg",
+      "variant": "pg0112-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 27081,
+      "variant_bytes": 49151,
+      "source_sha256": "35858ff665298149",
+      "variant_sha256": "cca4a9b09552cbad",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "pg0107.jpg",
+      "variant": "pg0107-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 63706,
+      "variant_bytes": 92809,
+      "source_sha256": "8f75a96ba803e433",
+      "variant_sha256": "82a1072fa70f811f",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page09-hvac-system.html",
+      "src": "pg0009.jpg",
+      "variant": "pg0009-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 43168,
+      "variant_bytes": 215196,
+      "source_sha256": "b5430e94ca768231",
+      "variant_sha256": "6e413955c6210a3e",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page09-hvac-system.html",
+      "src": "img-air-conditioner.jpg",
+      "variant": "img-air-conditioner-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 148097,
+      "variant_bytes": 122030,
+      "source_sha256": "07474f9cf850b2f2",
+      "variant_sha256": "c8b185b049f8d594",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page09-hvac-system.html",
+      "src": "img-air-filter.jpg",
+      "variant": "img-air-filter-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 539743,
+      "variant_bytes": 80066,
+      "source_sha256": "3a268e4e0133ab84",
+      "variant_sha256": "215b525ded9a69fa",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page09-hvac-system.html",
+      "src": "img-furnace.jpg",
+      "variant": "img-furnace-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 199270,
+      "variant_bytes": 155100,
+      "source_sha256": "ff49caf0356a0245",
+      "variant_sha256": "90fdbbc52b376f0d",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page09-hvac-system.html",
+      "src": "img-thermostat.jpg",
+      "variant": "img-thermostat-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 44927,
+      "variant_bytes": 44943,
+      "source_sha256": "8f2d6a3cfe35aa52",
+      "variant_sha256": "94a8164e09551331",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page09-hvac-system.html",
+      "src": "img-heat-pump.jpg",
+      "variant": "img-heat-pump-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 175286,
+      "variant_bytes": 54107,
+      "source_sha256": "9ac0c1f7a958e7fb",
+      "variant_sha256": "74ca2fd056f0d43a",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "pg0010.jpg",
+      "variant": "pg0010-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 58237,
+      "variant_bytes": 285727,
+      "source_sha256": "8053d4767e2b67c4",
+      "variant_sha256": "b6a66940f2c9e374",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "img-chimney.jpg",
+      "variant": "img-chimney-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 543126,
+      "variant_bytes": 101768,
+      "source_sha256": "d86b3fe56e272d8a",
+      "variant_sha256": "8dcd50723215f89b",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "img-siding.jpg",
+      "variant": "img-siding-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 196605,
+      "variant_bytes": 158292,
+      "source_sha256": "f1d956a02d46afb3",
+      "variant_sha256": "daa85896978abcc3",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "img-window.jpg",
+      "variant": "img-window-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 322498,
+      "variant_bytes": 94165,
+      "source_sha256": "32427d0745018f8d",
+      "variant_sha256": "332b65fe230556e2",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "img-fireplace.jpg",
+      "variant": "img-fireplace-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 182310,
+      "variant_bytes": 141640,
+      "source_sha256": "d983216658d2425b",
+      "variant_sha256": "d5aaf1ffdea697a1",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "pg0212.jpg",
+      "variant": "pg0212-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 49359,
+      "variant_bytes": 74585,
+      "source_sha256": "8bac1650619604c7",
+      "variant_sha256": "16c2afa153820279",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "pg0676.jpg",
+      "variant": "pg0676-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 25976,
+      "variant_bytes": 40775,
+      "source_sha256": "4d1055c91df2f015",
+      "variant_sha256": "bb4006f99757729d",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "pg0680.jpg",
+      "variant": "pg0680-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 26421,
+      "variant_bytes": 38844,
+      "source_sha256": "ffdb5dfdd2127de0",
+      "variant_sha256": "df0e623e8f632862",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "pg0672.jpg",
+      "variant": "pg0672-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 72060,
+      "variant_bytes": 106200,
+      "source_sha256": "75c592970953772f",
+      "variant_sha256": "990dc1c72cf01071",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "src": "pg0668.jpg",
+      "variant": "pg0668-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 122930,
+      "variant_bytes": 177171,
+      "source_sha256": "319f73950f2c299b",
+      "variant_sha256": "eec231380ddcf76e",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "pg0002.jpg",
+      "variant": "pg0002-1920x1080.jpg",
+      "kind": "hero",
+      "target": [
+        1920,
+        1080
+      ],
+      "source_bytes": 56593,
+      "variant_bytes": 286963,
+      "source_sha256": "577d1384cba2b15a",
+      "variant_sha256": "1d5288f7b907eeda",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "pg0001.jpg",
+      "variant": "pg0001-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 41113,
+      "variant_bytes": 66422,
+      "source_sha256": "c59fee424816a60f",
+      "variant_sha256": "91e50fce76e21549",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "img-diy-tools.jpg",
+      "variant": "img-diy-tools-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 93288,
+      "variant_bytes": 84006,
+      "source_sha256": "e49038c3dedd745f",
+      "variant_sha256": "4275cbb50d1f1d22",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "img-handyman-tools.jpg",
+      "variant": "img-handyman-tools-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 108604,
+      "variant_bytes": 95363,
+      "source_sha256": "00f6bcc86a5fb4b2",
+      "variant_sha256": "e7406d8a719400ce",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "img-home-repair.jpg",
+      "variant": "img-home-repair-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 75730,
+      "variant_bytes": 68044,
+      "source_sha256": "28b0acaecd8f1f35",
+      "variant_sha256": "e47ef2586f3347ba",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "img-home-improvement.jpg",
+      "variant": "img-home-improvement-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 192718,
+      "variant_bytes": 149513,
+      "source_sha256": "8fa98301b278e8f4",
+      "variant_sha256": "215f23c0b3611b13",
+      "license": "unspecified (no license metadata in asset)"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "img-contractor.jpg",
+      "variant": "img-contractor-800x600.jpg",
+      "kind": "step",
+      "target": [
+        800,
+        600
+      ],
+      "source_bytes": 115739,
+      "variant_bytes": 98325,
+      "source_sha256": "ac6ff5e40fd42fd4",
+      "variant_sha256": "c7897bedc1e9d569",
+      "license": "unspecified (no license metadata in asset)"
+    }
+  ]
+}

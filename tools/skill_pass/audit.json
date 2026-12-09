@@ -1,0 +1,427 @@
+{
+  "generated_at": "2026-12-09T12:25:50.807140+00:00",
+  "site": "Knox Demand",
+  "mode": "apply",
+  "pages": [
+    {
+      "file": "page01-afford.html",
+      "title_length": 60,
+      "description_length": 156,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 3,
+      "internal_links": 9,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "y it with a real number Take a person making $6,000 gross per month: 28% of that is $1,680. If t",
+        "aking $6,000 gross per month: 28% of that is $1,680. If they have $400 in car and student loan p",
+        "r month: 28% of that is $1,680. If they have $400 in car and student loan payments, their back",
+        "dent loan payments, their back-end ratio is ($1,680 + $400) / $6,000 = 34.7%, which is within th",
+        "payments, their back-end ratio is ($1,680 + $400) / $6,000 = 34.7%, which is within the 36% c",
+        "s, their back-end ratio is ($1,680 + $400) / $6,000 = 34.7%, which is within the 36% ceiling. Bu",
+        "ithin the 36% ceiling. But if they also want $200 a month for savings and $300 for utilities,",
+        "they also want $200 a month for savings and $300 for utilities, the house payment has to come",
+        "the house payment has to come down to about $1,080, or about $150,000 at a 6.5% rate on a 30-yea",
+        "t has to come down to about $1,080, or about $150,000 at a 6.5% rate on a 30-year loan. That is th",
+        "c home repair cost? Simple repairs often run $50–300 in parts/labor; bigger jobs vary widely.",
+        "und:var(--accent); color:#fff; border-radius:50%; font-size:13px; font-weight:700; display:fl",
+        "\"text\": \"The simplest starting point is the 28% rule: your total monthly housing payment (pr",
+        "nterest, taxes, insurance) should not exceed 28% of your gross monthly income. Lenders will a",
+        "cludes all monthly debt. A common ceiling is 36% of gross income; some loan programs allow up",
+        "gross income; some loan programs allow up to 43% or 50% with strong credit and steady income.",
+        "ncome; some loan programs allow up to 43% or 50% with strong credit and steady income.\" } },",
+        "er before you fall in love with a house. The 28% rule, explained in plain terms Take your gro",
+        "nsurance (PMI) if your down payment is under 20%. Ask what the taxes are in that specific Kno",
+        "to the housing number. If that total is over 36% of your gross income, you have less room tha"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page02-preapproval.html",
+      "title_length": 59,
+      "description_length": 159,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 7,
+      "internal_links": 17,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "Typical cost Pre-approval application Often $0; some lenders charge an application fee Cred",
+        "rge an application fee Credit report Usually $0–30, often rolled into lender fees Appraisal",
+        "ppraisal (later, not for the letter) Roughly $400–700 in most markets Lender/origination and o",
+        "dding:12px;margin:0 0 22px;} .hero img{width:100%;height:auto;display:block;border-radius:8px;",
+        "round:var(--accent);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;",
+        ":center;justify-content:center;} table{width:100%;border-collapse:collapse;margin:0 0 18px;fon",
+        "/origination and other closing costs Often 0–1% of the loan, plus third-party fees How long",
+        "r\": { \"@type\": \"Answer\", \"text\": \"Usually 60–130 days, depending on the lender. Ask for the expira",
+        "points. Shopping several lenders within a 14–45 day window is often counted as one inquiry for s",
+        "iness days. The letter is often valid for 60–130 days. Closing usually takes 30–45 days from an ac",
+        "id for 60–130 days. Closing usually takes 30–45 days from an accepted offer. Mistakes that can si",
+        "does a pre-approval letter last? Usually 60–130 days, depending on the lender. Ask for the expira",
+        "e? (2026 Guide) How to Fix a Leaky Faucet in 30 Minutes (No Plumber Needed) How to Change Your HVAC",
+        "(Step-by-Step) How to Fix Plumbing Repair in 30 Minutes (No Pro Needed) How to Fix a Dead Outlet or"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page03-leaky-faucet.html",
+      "title_length": 59,
+      "description_length": 156,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "Question"
+      ],
+      "images": 9,
+      "internal_links": 19,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "at moves the price Diagnostic and inspection $75 to $200 Whether the visit includes the repai",
+        "s the price Diagnostic and inspection $75 to $200 Whether the visit includes the repair Replac",
+        "isit includes the repair Replace a cartridge $100 to $350 Access, part, and whether the handle",
+        "ludes the repair Replace a cartridge $100 to $350 Access, part, and whether the handle must co",
+        "ndle must come off Replace a washer and seat $100 to $300 Faucet type and whether the seat is",
+        "t come off Replace a washer and seat $100 to $300 Faucet type and whether the seat is damaged",
+        "seat is damaged Replace an O-ring or packing $75 to $250 Access and whether the stem must com",
+        "damaged Replace an O-ring or packing $75 to $250 Access and whether the stem must come out Re",
+        "the stem must come out Replace a valve seat $150 to $450 Faucet type and whether a new seat i",
+        "m must come out Replace a valve seat $150 to $450 Faucet type and whether a new seat is availa",
+        "lable Replace a supply line or shutoff valve $150 to $500 Access, line type, and whether the v",
+        "place a supply line or shutoff valve $150 to $500 Access, line type, and whether the valve mus",
+        "must be replaced Replace the handle or trim $100 to $400 Brand and whether the finish matches",
+        "replaced Replace the handle or trim $100 to $400 Brand and whether the finish matches Replace",
+        "r the finish matches Replace the faucet body $200 to $600 Removal, supply lines, and whether t",
+        "nish matches Replace the faucet body $200 to $600 Removal, supply lines, and whether the rough",
+        "gh-in changes Replace a single-handle faucet $300 to $800 Faucet price, installation, and disp",
+        "anges Replace a single-handle faucet $300 to $800 Faucet price, installation, and disposal Rep",
+        "on, and disposal Replace a two-handle faucet $300 to $900 Faucet price and whether both sides",
+        "disposal Replace a two-handle faucet $300 to $900 Faucet price and whether both sides need wor"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page04-hvac-filter.html",
+      "title_length": 54,
+      "description_length": 159,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 8,
+      "internal_links": 11,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "breaking a sweat. It takes 10 minutes, costs $10 for a pack of filters, and prevents many of",
+        "le filter that you check monthly costs about $10 per month and saves you the trouble of washi",
+        "und:var(--accent); color:#fff; border-radius:50%; font-size:13px; font-weight:700; display:fl",
+        "o reach the thermostat setting. That can add 5% to 15% to your cooling bill in summer.\" } }",
+        "h the thermostat setting. That can add 5% to 15% to your cooling bill in summer.\" } } ] } { \"",
+        "o reach the thermostat setting. That can add 5% to 15% to your cooling bill in summer. Sourc",
+        "h the thermostat setting. That can add 5% to 15% to your cooling bill in summer. Sources and",
+        "wer\", \"text\":\"Most homes need a change every 90 days. If you have pets, allergies, or run the AC",
+        "he AC hard in Knoxville summers, every 30 to 60 days is the safer range.\" } }, { \"@type\":\"Questio",
+        "m running without breaking a sweat. It takes 10 minutes, costs $10 for a pack of filters, and preven",
+        "should you change it? The generic answer is 90 days. The practical answer is: check it every mon",
+        "it every two weeks and change it every 30 to 60 days. Here is the quick rule of thumb: No pets, n",
+        "quick rule of thumb: No pets, no allergies: 90 days. One pet, light AC use: 60 days. Two or more",
+        "o allergies: 90 days. One pet, light AC use: 60 days. Two or more pets, heavy AC use: 30 to 45 da",
+        "days. Two or more pets, heavy AC use: 30 to 45 days. Smokers in the house: 30 days or less. What",
+        "AC use: 30 to 45 days. Smokers in the house: 30 days or less. What size filter do you need? This",
+        "trouble. In Knoxville, change it every 30 to 60 days during the cooling season, and check it mont",
+        "(Plain English) How to Fix Furnace Repair in 30 Minutes (No Pro Needed) How to Fix Boiler Repair in",
+        "(No Pro Needed) How to Fix Boiler Repair in 30 Minutes (No Pro Needed) How to Fix Ac Repair in 30 M",
+        "utes (No Pro Needed) How to Fix Ac Repair in 30 Minutes (No Pro Needed) How to Fix Hvac Heat Pump in"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page05-unclog-sink.html",
+      "title_length": 54,
+      "description_length": 154,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 8,
+      "internal_links": 19,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "Step Typical cost Plunger and hand cleaning $0–25 Drain snake $25–60 or a tool you may alre",
+        "Plunger and hand cleaning $0–25 Drain snake $25–60 or a tool you may already own Plumber vis",
+        "or a tool you may already own Plumber visit $150–350 depending on the job Mistakes that make",
+        "dding:12px;margin:0 0 22px;} .hero img{width:100%;height:auto;display:block;border-radius:8px;",
+        "round:var(--accent);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;",
+        ":center;justify-content:center;} table{width:100%;border-collapse:collapse;margin:0 0 18px;fon",
+        "binet Floods · How to Fix Plumbing Repair in 30 Minutes (No Pro Needed) Keep it flowing Browse more",
+        "Related guides How to Fix a Leaky Faucet in 30 Minutes (No Plumber Needed) How to Fix a Bathroom Si",
+        "Leak (No Plumber Needed) How to Fix Sink in 30 Minutes (No Pro Needed) Local Sink Repair Repair Ser"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page06-electrical.html",
+      "title_length": 60,
+      "description_length": 152,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 7,
+      "internal_links": 28,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "Typical cost Reset a GFCI or tripped breaker $0–25 if you are comfortable doing it Replace a",
+        "ble doing it Replace a receptacle, installed $150–300 Fault tracing $100–250 New circuit or pa",
+        "receptacle, installed $150–300 Fault tracing $100–250 New circuit or panel work $500 and up Wh",
+        "t tracing $100–250 New circuit or panel work $500 and up When to call a licensed electrician B",
+        "dding:12px;margin:0 0 22px;} .hero img{width:100%;height:auto;display:block;border-radius:8px;",
+        "round:var(--accent);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;",
+        ":center;justify-content:center;} table{width:100%;border-collapse:collapse;margin:0 0 18px;fon",
+        "ntenance topics How to Fix a Deck at Home in 30 Minutes (No Pro Needed) Local Watch Repair Services",
+        "ipped Circuit Breaker How to Fix Lighting in 30 Minutes (No Pro Needed) Local Lighting Repair Repair"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page07-toilet.html",
+      "title_length": 55,
+      "description_length": 156,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 1,
+      "internal_links": 20,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "Job or part Typical cost Flapper replacement $10-$25 Fill valve replacement $15-$60 Supply li",
+        "or part Typical cost Flapper replacement $10-$25 Fill valve replacement $15-$60 Supply line r",
+        "r replacement $10-$25 Fill valve replacement $15-$60 Supply line replacement $10-$30 Chain or",
+        "placement $10-$25 Fill valve replacement $15-$60 Supply line replacement $10-$30 Chain or flu",
+        "replacement $15-$60 Supply line replacement $10-$30 Chain or flush valve repair $5-$50 Wax r",
+        "lacement $15-$60 Supply line replacement $10-$30 Chain or flush valve repair $5-$50 Wax ring",
+        "lacement $10-$30 Chain or flush valve repair $5-$50 Wax ring replacement, installed $150-$40",
+        "ement $10-$30 Chain or flush valve repair $5-$50 Wax ring replacement, installed $150-$400 To",
+        "epair $5-$50 Wax ring replacement, installed $150-$400 Toilet replacement, installed $250-$600",
+        "$5-$50 Wax ring replacement, installed $150-$400 Toilet replacement, installed $250-$600 Plum",
+        "lled $150-$400 Toilet replacement, installed $250-$600 Plumber service call $75-$200 Emergency",
+        "$150-$400 Toilet replacement, installed $250-$600 Plumber service call $75-$200 Emergency repa",
+        "nt, installed $250-$600 Plumber service call $75-$200 Emergency repair, after hours $200-$600",
+        "installed $250-$600 Plumber service call $75-$200 Emergency repair, after hours $200-$600 Thes",
+        "call $75-$200 Emergency repair, after hours $200-$600 These are typical ranges for a standard",
+        "$75-$200 Emergency repair, after hours $200-$600 These are typical ranges for a standard toil",
+        "dding:12px;margin:0 0 22px;} .hero img{width:100%;height:auto;display:block;border-radius:8px;",
+        "round:var(--accent);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;",
+        ":center;justify-content:center;} table{width:100%;border-collapse:collapse;margin:0 0 18px;fon",
+        "How to Fix a Toilet in 30 Minutes: A Quick Triage Guide :root{--bg:#ffffff;--f"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page08-electrical.html",
+      "title_length": 50,
+      "description_length": 156,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 7,
+      "internal_links": 18,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "ts Job Typical cost Reset a breaker yourself $0 Replace a breaker $150–400 installed Fault f",
+        "eset a breaker yourself $0 Replace a breaker $150–400 installed Fault finding $100–250 New cir",
+        "e a breaker $150–400 installed Fault finding $100–250 New circuit or panel work $500 and up Wh",
+        "t finding $100–250 New circuit or panel work $500 and up When to call an electrician The break",
+        "dding:12px;margin:0 0 22px;} .hero img{width:100%;height:auto;display:block;border-radius:8px;",
+        "round:var(--accent);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;",
+        ":center;justify-content:center;} table{width:100%;border-collapse:collapse;margin:0 0 18px;fon",
+        "t or Tripping Breaker How to Fix Lighting in 30 Minutes (No Pro Needed) Local Lighting Repair Repair"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page09-hvac-system.html",
+      "title_length": 60,
+      "description_length": 160,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 6,
+      "internal_links": 11,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "und:var(--accent); color:#fff; border-radius:50%; font-size:13px; font-weight:700; display:fl",
+        "every degree below 75, you can expect about 3% higher cooling cost. Programmable thermostat",
+        "ling cost. Programmable thermostats can save 10% to 15% on cooling bills when you set them ba",
+        "st. Programmable thermostats can save 10% to 15% on cooling bills when you set them back 7 to",
+        "tedAnswer\":{ \"@type\":\"Answer\", \"text\":\"Every 90 days for a normal home without pets. With pets or",
+        "ut pets. With pets or allergies, every 30 to 60 days. In Knoxville, we run AC from May through Se",
+        "s again. A typical cooling cycle lasts 10 to 15 minutes in our area. If it runs for 30 minutes or mo",
+        "10 to 15 minutes in our area. If it runs for 30 minutes or more, you have a problem. If it runs for",
+        "you have a problem. If it runs for only 3 or 4 minutes, you might be oversized (a common issue in h",
+        "ong. For AC, a full cycle in summer is 10 to 15 minutes. If you hear the compressor run for 30 minut",
+        "minutes. If you hear the compressor run for 30 minutes or more without the fan turning off, you hav",
+        "ar the compressor turn on and off every 3 or 4 minutes, you might be oversized. What to do when som",
+        "often should I change my HVAC filter? Every 90 days for a normal home without pets. With pets or",
+        "(Step-by-Step) How to Fix Furnace Repair in 30 Minutes (No Pro Needed) How to Fix Boiler Repair in",
+        "(No Pro Needed) How to Fix Boiler Repair in 30 Minutes (No Pro Needed) How to Fix Ac Repair in 30 M",
+        "utes (No Pro Needed) How to Fix Ac Repair in 30 Minutes (No Pro Needed) How to Fix Hvac Heat Pump in",
+        "(No Pro Needed) How to Fix Hvac Heat Pump in 30 Minutes (No Pro Needed) How to Fix HVAC Ducts and Ai"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    },
+    {
+      "file": "page10-roof-gut.html",
+      "title_length": 60,
+      "description_length": 153,
+      "h1": 1,
+      "schema_types": [
+        "Answer",
+        "BreadcrumbList",
+        "City",
+        "FAQPage",
+        "ListItem",
+        "Organization",
+        "PostalAddress",
+        "Question"
+      ],
+      "images": 10,
+      "internal_links": 18,
+      "external_links_before": 10,
+      "sources_before": 1,
+      "claims": [
+        "at it costs Job Typical cost Gutter cleaning $100–250 Minor leak repair $350–1,900 Flashing re",
+        "t Gutter cleaning $100–250 Minor leak repair $350–1,900 Flashing repair $300–1,000 Shingle rep",
+        "Minor leak repair $350–1,900 Flashing repair $300–1,000 Shingle repair (per square) $300–500+",
+        "epair $300–1,000 Shingle repair (per square) $300–500+ When to call a roofer An active leak in",
+        "dding:12px;margin:0 0 22px;} .hero img{width:100%;height:auto;display:block;border-radius:8px;",
+        "round:var(--accent);color:#fff;border-radius:50%;font-size:13px;font-weight:700;display:flex;",
+        ":center;justify-content:center;} table{width:100%;border-collapse:collapse;margin:0 0 18px;fon",
+        "al in Knoxville How to Fix a Leaky Faucet in 30 Minutes (No Plumber Needed) How to Change Your HVAC",
+        "(Step-by-Step) How to Fix Plumbing Repair in 30 Minutes (No Pro Needed) How to Fix a Dead Outlet or"
+      ],
+      "issues": [],
+      "sources_after": 10,
+      "actions": [
+        "Sources section already present; refreshed date only"
+      ]
+    }
+  ],
+  "summary": {
+    "pages_audited": 10,
+    "pages_with_sources_added": 10,
+    "issues_total": 0,
+    "claims_found": 146
+  }
+}
