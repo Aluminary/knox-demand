@@ -415,6 +415,22 @@ def build(page, h1, topic):
     return parts
 
 
+TOPIC_FACTS = {
+    "fire": "Cooking is a leading cause of home fires, and grease fires spread fast if you use water. A working smoke alarm and a clear escape route change the outcome more than anything else you can do.",
+    "gas": "Gas is odorized so you can smell it, but a leak can build quickly in an enclosed space. Never assume a small smell is harmless, and never create a spark near it.",
+    "electric": "Shock risk rises fast when water, damaged cords, or overloaded circuits are involved. A circuit that trips repeatedly is often a signal, not an annoyance to reset endlessly.",
+    "water": "Water near electricity is the dangerous combination in flooding. The priority is always to keep people clear of electrical contact before cleanup.",
+    "food": "Bacteria can multiply in the 'danger zone' between 40F and 140F. Time and temperature, not appearance, decide whether food is safe.",
+    "water_storage": "Contaminants are not always visible or smellable. Stored water needs clean containers and rotation, and official guidance should govern any boil-water or treatment decision.",
+    "cyber": "Default device passwords are a common entry point. Updates and two-factor authentication close many of the easiest attacks.",
+    "structural": "Structural problems often show small signs before a big failure. A new crack, sticking door, or sagging is a reason to get assessed, not to prop it yourself.",
+    "chemical": "Some household mixtures create toxic gas (for example, bleach with ammonia or acids). Label directions and ventilation matter more than intuition.",
+    "pest": "Most pest encounters are not dangerous, but severe allergic reactions and pesticide misuse are. Avoid bare-handed handling and follow labels.",
+    "pool": "Drowning can be silent, and electrical hazards near water add another risk. Supervision, barriers, and not touching wet electrical equipment are the core protections.",
+    "generic": "When in doubt, call for help early. Delaying to attempt a risky fix is a common way a manageable situation becomes an emergency.",
+}
+
+
 def make_section(page, h1, topic):
     m = MODULES[topic]()
     # Each module returns a tuple: (urgent_html_or_None, h3_do, ol_do, h3_worst, worst_html, h3_qa, qa_html..., scenario_html_or_None)
@@ -435,11 +451,13 @@ def make_section(page, h1, topic):
         head += q
     if tail:
         head += tail
+    fact = TOPIC_FACTS.get(topic, TOPIC_FACTS["generic"])
     return (
         '<section class="safety">\n'
         "<h2>If this goes wrong: emergency steps</h2>\n"
         '<p class="lead">Safety guidance for this topic. If anyone is in immediate danger, call emergency services and follow their instructions.</p>\n'
         + head +
+        f'\n<p class="fact"><strong>Why it matters:</strong> {fact}</p>\n'
         "\n</section>"
     )
 

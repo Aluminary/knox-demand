@@ -476,3 +476,6 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 .safety .scenario{font-size:14.5px;color:#46525e;margin:18px 0 0;padding-top:14px;border-top:1px dashed #d5dce2}
 .safety .scenario strong{color:var(--ink)}
 @media(max-width:600px){.safety{padding:20px 18px;margin:32px 0 4px}}
+
+.safety .fact{font-size:14px;color:#46525e;margin:18px 0 0;padding:12px 16px;background:#eef3f7;border-radius:8px;line-height:1.6}
+.safety .fact strong{color:var(--ink)}
