@@ -7,3 +7,7 @@ tools/image_apply.py
 node_modules/
 _legacy/
 content/image_fix_backup/
+audit_site.log
+tools/fix_backslashes*.py
+tools/hero_fix_final.py
+tools/page_profiles.json
