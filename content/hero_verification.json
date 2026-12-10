@@ -1,0 +1,3540 @@
+{
+  "pages": [
+    {
+      "page": "404.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-diy-tools-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "about.html",
+      "page_topic": "handyman",
+      "hero": "hero-image.svg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "browse.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "business.html",
+      "page_topic": "generic",
+      "hero": "logo.png",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "contact.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "glossary.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "index.html",
+      "page_topic": "handyman",
+      "hero": "hero-image.svg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page01-afford.html",
+      "page_topic": "generic",
+      "hero": "pg0001-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page02-preapproval.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page03-leaky-faucet.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page04-hvac-filter.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page05-unclog-sink.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page06-electrical.html",
+      "page_topic": "electrical",
+      "hero": "heroes/img-electrical-1920x1080.jpg",
+      "hero_topic": "electrical",
+      "match": true
+    },
+    {
+      "page": "page07-toilet.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page08-electrical.html",
+      "page_topic": "electrical",
+      "hero": "heroes/img-electrical-1920x1080.jpg",
+      "hero_topic": "electrical",
+      "match": true
+    },
+    {
+      "page": "page09-hvac-system.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page10-roof-gut.html",
+      "page_topic": "roof",
+      "hero": "img-roofing.png",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page100_fabric-fabric-repair-services.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page100_home-repair-home-repairs.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0182-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page100_stairs-stairs-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page101_repair-service-repair-service-checklist.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0184-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page102_siding-siding-repair.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page102_stairs-stairs-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0189-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page104_dry-cleaning-dry-cleaning.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0191-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page104_plumbing-repair-plumbing-repair-near-me.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page104_siding-siding-repair-near-me.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page105_repair-service-repair-service-guide.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0196-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page106_dry-cleaning-dry-cleaning-near-me.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0197-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page106_plumbing-repair-plumbing-repair-tips.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page106_siding-siding-repair-tips.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page106_stairs-stairs-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0201-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page107_repair-service-repair-service-cost.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0202-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page108_dry-cleaning-dry-cleaning-tips.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0203-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page108_siding-siding-repairs.html",
+      "page_topic": "electrical",
+      "hero": "heroes/img-electrical-1920x1080.jpg",
+      "hero_topic": "electrical",
+      "match": true
+    },
+    {
+      "page": "page108_stairs-stairs-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0207-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page109_repair-service-repair-service-providers.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page11-lawn.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0011-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page110_dry-cleaning-dry-cleanings.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0209-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page110_plumbing-repair-plumbing-repair-checklist.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page110_siding-siding-repair-checklist.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page110_stairs-stairs-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0213-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page111_repair-service-repair-service-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page112_dry-cleaning-dry-cleaning-checklist.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0215-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page112_siding-siding-home-repair.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page113_maintenance-maintenance.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/img-home-improvement-800x600-1920x1080.jpg",
+      "hero_topic": "maintenance",
+      "match": true
+    },
+    {
+      "page": "page114_dry-cleaning-dry-cleaning-home-repair.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0221-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page114_handyman-services-handyman.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page114_plumbing-repair-plumbing-repair-guide.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page114_railing-railing-repair.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page114_services-service.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page114_siding-siding-repair-guide.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page114_upholstery-upholstery-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0227-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page115_maintenance-maintenance-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0228-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page116_dry-cleaning-dry-cleaning-guide.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0229-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page116_handyman-services-handyman-near-me.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page116_plumbing-repair-plumbing-repair-cost.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page116_railing-railing-repair-near-me.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page116_services-service-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0233-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page116_siding-siding-repair-cost.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page116_upholstery-upholstery-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0235-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page117_maintenance-maintenance-tips.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0236-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page118_dry-cleaning-dry-cleaning-cost.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0237-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page118_handyman-services-handyman-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page118_plumbing-repair-plumbing-repair-services.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page118_railing-railing-repair-tips.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page118_services-service-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0241-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page118_siding-siding-repair-services.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-siding-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page118_upholstery-upholstery-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0243-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page119_maintenance-maintenance-services.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0244-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page12-pests.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-pest-1920x1080.jpg",
+      "hero_topic": "pest",
+      "match": false
+    },
+    {
+      "page": "page120_dry-cleaning-dry-cleaning-services.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/pg0245-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page120_plumbing-repair-plumbing-repairs-near-me.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page120_railing-railing-repairs.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page120_services-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0249-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page120_upholstery-upholstery-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0251-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page121_maintenance-maintenance-checklist.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0252-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-railing-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page122_dry-cleaning-dry-cleanings-near-me.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0254-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page122_railing-railing-repair-checklist.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page122_services-service-checklist.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0257-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page122_upholstery-upholstery-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0258-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page124_deck-deck-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page124_hearing-hearing-repair.html",
+      "page_topic": "hearing",
+      "hero": "heroes/img-hearing-aid-1920x1080.jpg",
+      "hero_topic": "hearing",
+      "match": true
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0264-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page125_maintenance-maintenance-guide.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0266-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page126_deck-deck-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0267-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page126_hearing-hearing-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0269-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page126_railing-railing-repair-guide.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page126_services-service-guide.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0271-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page126_upholstery-upholstery-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0272-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page127_maintenance-maintenance-cost.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0273-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page128_deck-deck-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0274-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page128_hearing-hearing-repair-tips.html",
+      "page_topic": "hearing",
+      "hero": "heroes/img-hearing-aid-1920x1080.jpg",
+      "hero_topic": "hearing",
+      "match": true
+    },
+    {
+      "page": "page128_railing-railing-repair-cost.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page128_services-service-cost.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0278-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page128_upholstery-upholstery-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0279-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page13-safety.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page130_deck-deck-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page130_hearing-hearing-repairs.html",
+      "page_topic": "hearing",
+      "hero": "heroes/img-hearing-aid-1920x1080.jpg",
+      "hero_topic": "hearing",
+      "match": true
+    },
+    {
+      "page": "page130_railing-railing-repair-services.html",
+      "page_topic": "siding",
+      "hero": "img-railing.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page130_upholstery-upholstery-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0286-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page132_deck-deck-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page132_hearing-hearing-repair-checklist.html",
+      "page_topic": "hearing",
+      "hero": "heroes/img-hearing-aid-1920x1080.jpg",
+      "hero_topic": "hearing",
+      "match": true
+    },
+    {
+      "page": "page133_handyman-handyman.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page134_appliances-appliance-repair.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page134_deck-deck-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0297-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page134_hearing-hearing-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0298-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page134_home-improvement-home-improvement.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0299-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page134_storage-storage-repair.html",
+      "page_topic": "storage",
+      "hero": "img-storage.jpg",
+      "hero_topic": "storage",
+      "match": true
+    },
+    {
+      "page": "page135_handyman-handyman-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page136_deck-deck-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0304-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page136_hearing-hearing-repair-guide.html",
+      "page_topic": "hearing",
+      "hero": "heroes/img-hearing-aid-1920x1080.jpg",
+      "hero_topic": "hearing",
+      "match": true
+    },
+    {
+      "page": "page136_home-improvement-home-improvement-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0306-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page136_storage-storage-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-storage-1920x1080.jpg",
+      "hero_topic": "storage",
+      "match": false
+    },
+    {
+      "page": "page137_handyman-handyman-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page138_contractors-contractor-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page138_deck-deck-repair-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page138_hearing-hearing-repair-cost.html",
+      "page_topic": "hearing",
+      "hero": "heroes/pg0312-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page138_home-improvement-home-improvement-tips.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0313-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page138_storage-storage-repair-tips.html",
+      "page_topic": "storage",
+      "hero": "img-storage.jpg",
+      "hero_topic": "storage",
+      "match": true
+    },
+    {
+      "page": "page139_handyman-handymen.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page14-paint.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page140_contractors-contractors.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page140_hearing-hearing-repair-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page140_storage-storage-repairs.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page141_handyman-handyman-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page142_home-improvement-home-improvement-checklist.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0326-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page142_pest_control-pest_control-repair.html",
+      "page_topic": "pest",
+      "hero": "img-pest.jpg",
+      "hero_topic": "pest",
+      "match": true
+    },
+    {
+      "page": "page142_storage-storage-repair-checklist.html",
+      "page_topic": "storage",
+      "hero": "img-storage.jpg",
+      "hero_topic": "storage",
+      "match": true
+    },
+    {
+      "page": "page144_footwear-footwear-repair.html",
+      "page_topic": "electronics",
+      "hero": "img-shoes.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page144_pest_control-pest_control-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-pest-1920x1080.jpg",
+      "hero_topic": "pest",
+      "match": false
+    },
+    {
+      "page": "page144_storage-storage-home-repair.html",
+      "page_topic": "storage",
+      "hero": "img-storage.jpg",
+      "hero_topic": "storage",
+      "match": true
+    },
+    {
+      "page": "page145_handyman-handyman-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page146_appliances-appliance-repair-guide.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page146_footwear-footwear-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0339-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page146_home-improvement-home-improvement-guide.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0340-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page146_pest_control-pest_control-repair-tips.html",
+      "page_topic": "pest",
+      "hero": "img-pest.jpg",
+      "hero_topic": "pest",
+      "match": true
+    },
+    {
+      "page": "page146_storage-storage-repair-guide.html",
+      "page_topic": "storage",
+      "hero": "img-storage.jpg",
+      "hero_topic": "storage",
+      "match": true
+    },
+    {
+      "page": "page147_handyman-handyman-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page148_contractors-contractor-cost.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page148_footwear-footwear-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0346-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page148_home-improvement-home-improvement-cost.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0347-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page148_pest_control-pest_control-repairs.html",
+      "page_topic": "pest",
+      "hero": "img-pest.jpg",
+      "hero_topic": "pest",
+      "match": true
+    },
+    {
+      "page": "page148_storage-storage-repair-cost.html",
+      "page_topic": "storage",
+      "hero": "img-storage.jpg",
+      "hero_topic": "storage",
+      "match": true
+    },
+    {
+      "page": "page15-checklist.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/img-home-improvement-800x600-1920x1080.jpg",
+      "hero_topic": "maintenance",
+      "match": true
+    },
+    {
+      "page": "page150_footwear-footwear-repairs.html",
+      "page_topic": "electronics",
+      "hero": "img-shoes.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page150_home-improvement-home-improvement-services.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0354-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page150_pest_control-pest_control-repair-checklist.html",
+      "page_topic": "pest",
+      "hero": "img-pest.jpg",
+      "hero_topic": "pest",
+      "match": true
+    },
+    {
+      "page": "page150_storage-storage-repair-services.html",
+      "page_topic": "storage",
+      "hero": "img-storage.jpg",
+      "hero_topic": "storage",
+      "match": true
+    },
+    {
+      "page": "page152_footwear-footwear-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0360-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page152_home-improvement-home-improvements-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0361-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page153_DIY-diy.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0364-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page154_clothing-clothing-repair.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page154_footwear-footwear-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0366-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page154_home-home-repair.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0367-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page154_pest_control-pest_control-repair-guide.html",
+      "page_topic": "pest",
+      "hero": "img-pest.jpg",
+      "hero_topic": "pest",
+      "match": true
+    },
+    {
+      "page": "page155_DIY-diy-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0371-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page156_footwear-footwear-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0373-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page156_home-home-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0374-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page156_pest_control-pest_control-repair-cost.html",
+      "page_topic": "pest",
+      "hero": "img-pest.jpg",
+      "hero_topic": "pest",
+      "match": true
+    },
+    {
+      "page": "page157_DIY-diy-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0378-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page158_footwear-footwear-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0380-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page158_home-home-repair-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0381-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page158_pest_control-pest_control-repair-services.html",
+      "page_topic": "pest",
+      "hero": "img-pest.jpg",
+      "hero_topic": "pest",
+      "match": true
+    },
+    {
+      "page": "page16-pipe.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page160_clothing-clothing-repairs.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page160_footwear-footwear-repair-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0387-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page160_home-repair-services-home-repair-services-and-repairs.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0389-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page160_pest_control-pest_control-repairs-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-pest-1920x1080.jpg",
+      "hero_topic": "pest",
+      "match": false
+    },
+    {
+      "page": "page161_DIY-diy-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0392-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page162_dryer-dryer-repair.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/img-clothes-dryer-1920x1080.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page162_home-home-repair-checklist.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0396-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page164_dryer-dryer-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0401-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page164_watch-watch-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0405-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page165_DIY-diy-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0406-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page166_dryer-dryer-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0408-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page166_home-home-repair-guide.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0409-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page166_home-repair-services-home-repair-services-cities.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0410-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page166_watch-watch-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0412-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page167_DIY-diy-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0413-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page168_dryer-dryer-repairs.html",
+      "page_topic": "dry_cleaning",
+      "hero": "heroes/img-clothes-dryer-1920x1080.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page168_home-home-repair-cost.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0416-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page168_watch-watch-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0419-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page169_DIY-diy-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0420-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page17-bathroom-sink.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page170_dryer-dryer-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0422-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page170_home-home-repair-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0423-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page170_home-repair-services-home-repair-services-nationwide.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0424-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page170_watch-watch-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0426-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page172_dryer-dryer-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0429-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page172_home-repair-services-home-repair-services-by-city.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0431-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page172_watch-watch-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0433-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page173_home-improvement-home-improvement.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0434-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page174_dryer-dryer-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0435-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page174_fabric-fabric-repair.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page174_help-help-repair.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page174_home-repair-services-home-repair-services-for-seniors.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0438-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page174_maintenance-maintenance.html",
+      "page_topic": "maintenance",
+      "hero": "heroes/pg0439-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page174_watch-watch-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0440-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page176_dryer-dryer-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0442-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page176_help-help-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0444-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page176_local-home-repairs-local-home-repair.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page176_watch-watch-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0447-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page178_dryer-dryer-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0449-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page178_help-help-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0451-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page178_local-home-repairs-local-home-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page178_watch-watch-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0454-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page18-winterize.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page180_help-help-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0458-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page180_local-home-repairs-local-home-repair-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page180_watch-watch-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0461-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page182_help-help-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0464-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page182_refrigerator-refrigerator-repair.html",
+      "page_topic": "appliance",
+      "hero": "img-refrigerator.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page182_washing-machine-washing-machine-repair.html",
+      "page_topic": "appliance",
+      "hero": "img-washing-machine.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page184_local-home-repairs-local-home-repair-checklist.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page184_optical-optical-repair.html",
+      "page_topic": "electronics",
+      "hero": "img-eyeglasses.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page184_refrigerator-refrigerator-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-refrigerator-1920x1080.jpg",
+      "hero_topic": "appliance",
+      "match": false
+    },
+    {
+      "page": "page186_help-help-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0478-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page186_optical-optical-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0481-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page186_refrigerator-refrigerator-repair-tips.html",
+      "page_topic": "appliance",
+      "hero": "img-refrigerator.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page188_help-help-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0485-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page188_local-home-repairs-local-home-repair-guide.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page188_optical-optical-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0488-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page188_refrigerator-refrigerator-repairs.html",
+      "page_topic": "appliance",
+      "hero": "img-refrigerator.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page19-bed-bug-bites.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page19-garden-bed.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0020-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page190_help-help-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0492-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page190_local-home-repairs-local-home-repair-cost.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page190_optical-optical-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0495-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page190_refrigerator-refrigerator-repair-checklist.html",
+      "page_topic": "appliance",
+      "hero": "img-refrigerator.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page192_local-home-repairs-local-home-repair-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page192_optical-optical-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0502-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page194_fix-fix-repair.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page194_optical-optical-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0508-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page194_refrigerator-refrigerator-repair-guide.html",
+      "page_topic": "appliance",
+      "hero": "img-refrigerator.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page196_fix-fix-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0511-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page196_optical-optical-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0513-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page196_refrigerator-refrigerator-repair-cost.html",
+      "page_topic": "appliance",
+      "hero": "img-refrigerator.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page198_fix-fix-repair-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0516-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page198_optical-optical-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0518-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page198_refrigerator-refrigerator-repair-services.html",
+      "page_topic": "appliance",
+      "hero": "img-refrigerator.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page20-toddler-bed.html",
+      "page_topic": "mattress",
+      "hero": "heroes/img-mattress-1920x1080.jpg",
+      "hero_topic": "mattress",
+      "match": true
+    },
+    {
+      "page": "page200_fix-fix-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0521-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page200_optical-optical-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0523-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page202_fix-fix-repair-checklist.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0526-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page202_oven-oven-repair.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page204_jewelry-jewelry-repair.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page204_oven-oven-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-oven-1920x1080.jpg",
+      "hero_topic": "appliance",
+      "match": false
+    },
+    {
+      "page": "page206_fix-fix-repair-guide.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0536-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page206_jewelry-jewelry-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-jewelry-1920x1080.jpg",
+      "hero_topic": "electronics",
+      "match": false
+    },
+    {
+      "page": "page206_oven-oven-repair-tips.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page208_fix-fix-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0541-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page208_jewelry-jewelry-repair-tips.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page208_oven-oven-repairs.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page21-mattress.html",
+      "page_topic": "mattress",
+      "hero": "img-mattress.jpg",
+      "hero_topic": "mattress",
+      "match": true
+    },
+    {
+      "page": "page210_fix-fix-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0546-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page210_jewelry-jewelry-repairs.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page210_oven-oven-repair-checklist.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page212_jewelry-jewelry-repair-checklist.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page212_oven-oven-home-repair.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page214_DIY-diy.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0555-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page214_jewelry-jewelry-home-repair.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page214_oven-oven-repair-guide.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page216_jewelry-jewelry-repair-guide.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page216_oven-oven-repair-cost.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page218_jewelry-jewelry-repair-cost.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page218_oven-oven-repair-services.html",
+      "page_topic": "appliance",
+      "hero": "img-oven.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page220_jewelry-jewelry-repair-services.html",
+      "page_topic": "electronics",
+      "hero": "img-jewelry.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page222_sink-sink-repair.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page224_electronics-electronics-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0571-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page224_sink-sink-repair-near-me.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page226_electronics-electronics-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0574-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page226_sink-sink-repair-tips.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page228_electronics-electronics-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0577-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page228_sink-sink-repairs.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page230_electronics-electronics-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0580-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page230_sink-sink-repair-checklist.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page232_electronics-electronics-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0583-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page232_sink-sink-home-repair.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page234_sink-sink-repair-guide.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page236_electronics-electronics-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0588-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page236_sink-sink-repair-cost.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page238_electronics-electronics-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0591-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page238_sink-sink-repair-services.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page23_hvac-furnace-repair.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-furnace-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page240_electronics-electronics-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0594-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page242_toilet-toilet-repair.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page244_computer-computer-repair.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page244_toilet-toilet-repair-near-me.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page246_computer-computer-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-computer-1920x1080.jpg",
+      "hero_topic": "electronics",
+      "match": false
+    },
+    {
+      "page": "page246_toilet-toilet-repair-tips.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page248_computer-computer-repair-tips.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page248_toilet-toilet-repairs.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page250_computer-computer-repairs.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page250_toilet-toilet-repair-checklist.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page252_computer-computer-repair-checklist.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page254_computer-computer-home-repair.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page254_toilet-toilet-repair-guide.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page256_computer-computer-repair-guide.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page256_toilet-toilet-repair-cost.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page258_computer-computer-repair-cost.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page258_toilet-toilet-repair-services.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page25_hvac-boiler-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0024-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page260_computer-computer-repair-services.html",
+      "page_topic": "electronics",
+      "hero": "img-computer.jpg",
+      "hero_topic": "electronics",
+      "match": true
+    },
+    {
+      "page": "page260_toilet-toilet-repairs-near-me.html",
+      "page_topic": "plumbing",
+      "hero": "img-toilet-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page262_carpet-carpet-repair.html",
+      "page_topic": "carpet",
+      "hero": "img-carpet.jpg",
+      "hero_topic": "carpet",
+      "match": true
+    },
+    {
+      "page": "page264_carpet-carpet-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-carpet-1920x1080.jpg",
+      "hero_topic": "carpet",
+      "match": false
+    },
+    {
+      "page": "page264_mobile-mobile-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0626-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page266_carpet-carpet-repair-tips.html",
+      "page_topic": "carpet",
+      "hero": "img-carpet.jpg",
+      "hero_topic": "carpet",
+      "match": true
+    },
+    {
+      "page": "page266_mobile-mobile-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0628-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page268_carpet-carpet-repairs.html",
+      "page_topic": "carpet",
+      "hero": "img-carpet.jpg",
+      "hero_topic": "carpet",
+      "match": true
+    },
+    {
+      "page": "page268_mobile-mobile-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0630-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page270_carpet-carpet-repair-checklist.html",
+      "page_topic": "carpet",
+      "hero": "img-carpet.jpg",
+      "hero_topic": "carpet",
+      "match": true
+    },
+    {
+      "page": "page270_mobile-mobile-repairs.html",
+      "page_topic": "electronics",
+      "hero": "heroes/pg0632-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page272_mobile-mobile-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0634-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page274_carpet-carpet-repair-guide.html",
+      "page_topic": "carpet",
+      "hero": "img-carpet.jpg",
+      "hero_topic": "carpet",
+      "match": true
+    },
+    {
+      "page": "page274_mobile-mobile-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0636-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page276_carpet-carpet-repair-cost.html",
+      "page_topic": "carpet",
+      "hero": "img-carpet.jpg",
+      "hero_topic": "carpet",
+      "match": true
+    },
+    {
+      "page": "page276_mobile-mobile-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0638-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page278_carpet-carpet-repair-services.html",
+      "page_topic": "carpet",
+      "hero": "img-carpet.jpg",
+      "hero_topic": "carpet",
+      "match": true
+    },
+    {
+      "page": "page278_mobile-mobile-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0640-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page27_hvac-ac-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page27_hvac-boiler-repair.html",
+      "page_topic": "generic",
+      "hero": "img-boiler.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page280_mobile-mobile-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0642-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page282_flooring-flooring-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page284_flooring-flooring-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0645-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page284_phone-phone-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page286_flooring-flooring-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0647-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page286_phone-phone-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0648-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page288_flooring-flooring-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page288_phone-phone-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0650-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page290_flooring-flooring-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0651-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page290_phone-phone-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0652-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page292_flooring-flooring-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0653-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page292_phone-phone-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0654-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page294_flooring-flooring-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0655-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page294_phone-phone-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0656-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page296_flooring-flooring-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0657-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page296_phone-phone-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0658-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page298_flooring-flooring-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0659-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page298_phone-phone-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0660-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page29_hvac-hvac-maintenance.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page300_phone-phone-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0662-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page302_chimney-chimney-repair.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page304_camera-camera-repair.html",
+      "page_topic": "electrical",
+      "hero": "heroes/img-electrical-1920x1080.jpg",
+      "hero_topic": "electrical",
+      "match": true
+    },
+    {
+      "page": "page304_chimney-chimney-repair-near-me.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page306_camera-camera-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0667-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page306_chimney-chimney-repair-tips.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page308_camera-camera-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0669-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page308_chimney-chimney-repairs.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page310_camera-camera-repairs.html",
+      "page_topic": "electrical",
+      "hero": "heroes/img-electrical-1920x1080.jpg",
+      "hero_topic": "electrical",
+      "match": true
+    },
+    {
+      "page": "page310_chimney-chimney-repair-checklist.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page312_camera-camera-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0673-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page312_chimney-chimney-home-repair.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page314_camera-camera-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0675-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page314_chimney-chimney-repair-guide.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page316_camera-camera-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0677-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page316_chimney-chimney-repair-cost.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page318_camera-camera-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0679-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page318_chimney-chimney-repair-services.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-chimney-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page31_hvac-heat-pump-repair.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-air-conditioner-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page320_camera-camera-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0681-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page322_garbage-garbage-repair.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page324_garbage-garbage-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page326_garbage-garbage-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page328_garbage-garbage-repairs.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page330_garbage-garbage-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page332_garbage-garbage-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page334_garbage-garbage-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page336_garbage-garbage-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page338_garbage-garbage-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page33_hvac-duct-repair.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page34_fireplace-fireplace-repair.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page35_hvac-thermostat-installation.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-thermostat-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page36_fireplace-fireplace-repair-near-me.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page36_hvac-furnace-repair.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-furnace-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page37_hvac-air-filter-replacement.html",
+      "page_topic": "hvac",
+      "hero": "heroes/pg0033-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page38_fireplace-fireplace-repair-tips.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page39_hvac-vent-cleaning.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0036-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page40_fireplace-fireplace-repairs.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page40_hvac-ac-repair.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page41_hvac-furnace-repair.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-furnace-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page41_hvac-heat-recovery-ventilator.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0040-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page42_fireplace-fireplace-repair-checklist.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page42_hvac-hvac-maintenance.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page43_hvac-boiler-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0043-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page44_fireplace-fireplace-home-repair.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page44_hvac-heat-pump-repair.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-air-conditioner-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page45_hvac-ac-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page46_fireplace-fireplace-repair-guide.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page46_hvac-duct-repair.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page48_fireplace-fireplace-repair-cost.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page48_hvac-thermostat-installation.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-thermostat-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page49_hvac-heat-pump-repair.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-air-conditioner-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page500-story-home-journey.html",
+      "page_topic": "generic",
+      "hero": "img-home-repair.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page501-story-home-fixes-planting.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page50_fireplace-fireplace-repair-services.html",
+      "page_topic": "roof",
+      "hero": "heroes/img-fireplace-800x600-1920x1080.jpg",
+      "hero_topic": "roof",
+      "match": true
+    },
+    {
+      "page": "page50_hvac-air-filter-replacement.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page51_hvac-duct-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0055-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page52_hvac-vent-cleaning.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page53_hvac-thermostat-installation.html",
+      "page_topic": "hvac",
+      "hero": "heroes/img-thermostat-800x600-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page53_service-plumbing-service.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page54_hvac-heat-recovery-ventilator.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page54_pool-pool-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0061-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page55_hvac-air-filter-replacement.html",
+      "page_topic": "hvac",
+      "hero": "heroes/pg0062-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page55_service-plumbing-service-near-me.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page56_hvac-water-heater-repair.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/pg0064-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page56_pool-pool-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0065-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page57_hvac-vent-cleaning.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page57_service-plumbing-service-tips.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page58_hvac-garage-repair.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page58_pool-pool-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0069-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page59_hvac-heat-recovery-ventilator.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page59_service-plumbing-services.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page60_hvac-security-system.html",
+      "page_topic": "electrical",
+      "hero": "heroes/pg0072-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page60_pool-pool-repairs.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-garbage-disposal-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page61_hvac-water-heater-repair.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page61_service-plumbing-service-checklist.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page62_hvac-energy-repair.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page62_lighting-lighting-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page62_pool-pool-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0078-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page62_windows-windows-repair.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page63_hvac-garage-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page63_service-plumbing-home-service.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page64_clothing-clothing-repair.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page64_hvac-insulation-repair.html",
+      "page_topic": "hvac",
+      "hero": "img-hvac-1920x1080.jpg",
+      "hero_topic": "hvac",
+      "match": true
+    },
+    {
+      "page": "page64_lighting-lighting-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0084-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page64_pool-pool-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0085-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page64_windows-windows-repair-near-me.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page65_hvac-security-system.html",
+      "page_topic": "electrical",
+      "hero": "heroes/img-electrical-1920x1080.jpg",
+      "hero_topic": "electrical",
+      "match": true
+    },
+    {
+      "page": "page65_service-plumbing-service-guide.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page66_clothing-clothing-repair-near-me.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page66_lighting-lighting-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0090-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page66_pool-pool-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0091-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page66_windows-windows-repair-tips.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page67_hvac-energy-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page67_service-plumbing-service-cost.html",
+      "page_topic": "plumbing",
+      "hero": "heroes/img-plumbing-800x600-1920x1080.jpg",
+      "hero_topic": "plumbing",
+      "match": true
+    },
+    {
+      "page": "page68_clothing-clothing-repair-tips.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page68_lighting-lighting-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page68_pool-pool-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0097-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page68_windows-windows-repairs.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page69_hvac-insulation-repair.html",
+      "page_topic": "maintenance",
+      "hero": "img-insulation.jpg",
+      "hero_topic": "maintenance",
+      "match": true
+    },
+    {
+      "page": "page70_lighting-lighting-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0102-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page70_pool-pool-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0103-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page70_windows-windows-repair-checklist.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page72_clothing-clothing-repair-checklist.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page72_lighting-lighting-home-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0107-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page72_windows-windows-home-repair.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page73_contractor-contractor.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page74_lighting-lighting-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0112-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page74_walking-walking-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-front-door-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page74_windows-windows-repair-guide.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page75_contractor-contractor-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page76_clothing-clothing-repair-guide.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page76_lighting-lighting-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0117-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page76_walking-walking-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0118-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page76_windows-windows-repair-cost.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page77_contractor-contractor-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page78_clothing-clothing-repair-cost.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page78_lighting-lighting-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0122-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page78_walking-walking-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0123-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page78_windows-windows-repair-services.html",
+      "page_topic": "siding",
+      "hero": "heroes/img-window-800x600-1920x1080.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page80_clothing-clothing-repair-services.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-clothing.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page80_walking-walking-repairs.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0128-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page81_contractor-contractor-checklist.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page82_appliances-appliance-repair.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page82_doors-doors-repair.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page82_walking-walking-repair-checklist.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0134-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page84_appliances-appliance-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-appliance-1920x1080.jpg",
+      "hero_topic": "appliance",
+      "match": false
+    },
+    {
+      "page": "page84_doors-doors-repair-near-me.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page84_fabric-fabric-repair.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page85_contractor-contractor-guide.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page86_appliances-appliance-repair-tips.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page86_doors-doors-repair-tips.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page86_fabric-fabric-repair-near-me.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page86_walking-walking-repair-guide.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0144-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page87_contractor-contractor-cost.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page88_doors-doors-repairs.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page88_fabric-fabric-repair-tips.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page88_walking-walking-repair-cost.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0149-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page89_contractor-contractor-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "page90_appliances-appliance-repair-checklist.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page90_doors-doors-repair-checklist.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page90_walking-walking-repair-services.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0154-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page92_doors-doors-home-repair.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page92_fabric-fabric-repair-checklist.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page93_repair-service-repair-service.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0160-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page94_appliances-appliance-repair-guide.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page94_doors-doors-repair-guide.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page94_stairs-stairs-repair.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0165-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page95_repair-service-repair-service-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0166-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page96_appliances-appliance-repair-cost.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page96_doors-doors-repair-cost.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page96_fabric-fabric-repair-guide.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page96_stairs-stairs-repair-near-me.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0171-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page97_repair-service-repair-service-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0172-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page98_appliances-appliance-repair-services.html",
+      "page_topic": "appliance",
+      "hero": "img-appliance.jpg",
+      "hero_topic": "appliance",
+      "match": true
+    },
+    {
+      "page": "page98_doors-doors-repair-services.html",
+      "page_topic": "siding",
+      "hero": "img-front-door.jpg",
+      "hero_topic": "siding",
+      "match": true
+    },
+    {
+      "page": "page98_fabric-fabric-repair-cost.html",
+      "page_topic": "dry_cleaning",
+      "hero": "img-fabric.jpg",
+      "hero_topic": "dry_cleaning",
+      "match": true
+    },
+    {
+      "page": "page98_home-repair-home-repair-tips.html",
+      "page_topic": "handyman",
+      "hero": "heroes/pg0176-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": false
+    },
+    {
+      "page": "page98_stairs-stairs-repair-tips.html",
+      "page_topic": "generic",
+      "hero": "heroes/pg0177-1920x1080.jpg",
+      "hero_topic": "generic",
+      "match": true
+    },
+    {
+      "page": "page99_repair-service-repair-services.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "privacy.html",
+      "page_topic": "generic",
+      "hero": "heroes/img-home-repair-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "search.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-home-repair-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    },
+    {
+      "page": "terms.html",
+      "page_topic": "handyman",
+      "hero": "heroes/img-contractor-800x600-1920x1080.jpg",
+      "hero_topic": "handyman",
+      "match": true
+    }
+  ],
+  "mismatch_count": 93
+}

@@ -1,0 +1,667 @@
+{
+  "fixed_count": 50,
+  "fixed": [
+    [
+      "browse.html",
+      "heroes/img-home-improvement-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "glossary.html",
+      "heroes/img-home-maintenance-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page06-electrical.html",
+      "heroes\\img-kitchen-sink-800x600-1920x1080.jpg",
+      "heroes\\img-kitchen-sink-800x600-1920x1080.jpg"
+    ],
+    [
+      "page08-electrical.html",
+      "heroes\\img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page108_siding-siding-repairs.html",
+      "heroes/img-siding-800x600-1920x1080.jpg",
+      "heroes\\img-siding-800x600-1920x1080.jpg"
+    ],
+    [
+      "page109_repair-service-repair-service-providers.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page111_repair-service-repair-service-near-me.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page113_maintenance-maintenance.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page114_services-service.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page12-pests.html",
+      "img-pest.jpg",
+      "heroes\\img-pest-1920x1080.jpg"
+    ],
+    [
+      "page124_deck-deck-repair-near-me.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page124_hearing-hearing-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page128_hearing-hearing-repair-tips.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page130_hearing-hearing-repairs.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page132_hearing-hearing-repair-checklist.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page135_handyman-handyman-near-me.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page136_hearing-hearing-repair-guide.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page136_storage-storage-repair-near-me.html",
+      "img-storage.jpg",
+      "heroes\\img-storage-1920x1080.jpg"
+    ],
+    [
+      "page140_hearing-hearing-repair-services.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page144_pest_control-pest_control-repair-near-me.html",
+      "img-pest.jpg",
+      "heroes\\img-pest-1920x1080.jpg"
+    ],
+    [
+      "page15-checklist.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page160_pest_control-pest_control-repairs-near-me.html",
+      "img-pest.jpg",
+      "heroes\\img-pest-1920x1080.jpg"
+    ],
+    [
+      "page162_dryer-dryer-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page168_dryer-dryer-repairs.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page174_help-help-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page176_local-home-repairs-local-home-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page178_local-home-repairs-local-home-repair-near-me.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page180_local-home-repairs-local-home-repair-tips.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page184_local-home-repairs-local-home-repair-checklist.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page184_refrigerator-refrigerator-repair-near-me.html",
+      "img-refrigerator.jpg",
+      "heroes\\img-refrigerator-1920x1080.jpg"
+    ],
+    [
+      "page188_local-home-repairs-local-home-repair-guide.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page190_local-home-repairs-local-home-repair-cost.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page192_local-home-repairs-local-home-repair-services.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page194_fix-fix-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page204_oven-oven-repair-near-me.html",
+      "img-oven.jpg",
+      "heroes\\img-oven-1920x1080.jpg"
+    ],
+    [
+      "page206_jewelry-jewelry-repair-near-me.html",
+      "img-jewelry.jpg",
+      "heroes\\img-jewelry-1920x1080.jpg"
+    ],
+    [
+      "page246_computer-computer-repair-near-me.html",
+      "img-computer.jpg",
+      "heroes\\img-computer-1920x1080.jpg"
+    ],
+    [
+      "page264_carpet-carpet-repair-near-me.html",
+      "img-carpet.jpg",
+      "heroes\\img-carpet-1920x1080.jpg"
+    ],
+    [
+      "page304_camera-camera-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page310_camera-camera-repairs.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page31_hvac-heat-pump-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page324_garbage-garbage-repair-near-me.html",
+      "heroes/img-kitchen-sink-800x600-1920x1080.jpg",
+      "heroes\\img-kitchen-sink-800x600-1920x1080.jpg"
+    ],
+    [
+      "page40_hvac-ac-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page44_hvac-heat-pump-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page49_hvac-heat-pump-repair.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page501-story-home-fixes-planting.html",
+      "img-wooden-deck.jpg",
+      "heroes\\img-kitchen-sink-800x600-1920x1080.jpg"
+    ],
+    [
+      "page60_pool-pool-repairs.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page65_hvac-security-system.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ],
+    [
+      "page84_appliances-appliance-repair-near-me.html",
+      "img-appliance.jpg",
+      "heroes\\img-appliance-1920x1080.jpg"
+    ],
+    [
+      "page99_repair-service-repair-services.html",
+      "heroes/img-front-door-1920x1080.jpg",
+      "heroes\\img-front-door-1920x1080.jpg"
+    ]
+  ],
+  "skipped": [
+    {
+      "page": "page100_home-repair-home-repairs.html",
+      "hero": "heroes/pg0182-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page101_repair-service-repair-service-checklist.html",
+      "hero": "heroes/pg0184-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page104_dry-cleaning-dry-cleaning.html",
+      "hero": "heroes/pg0191-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page105_repair-service-repair-service-guide.html",
+      "hero": "heroes/pg0196-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page106_dry-cleaning-dry-cleaning-near-me.html",
+      "hero": "heroes/pg0197-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page107_repair-service-repair-service-cost.html",
+      "hero": "heroes/pg0202-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page108_dry-cleaning-dry-cleaning-tips.html",
+      "hero": "heroes/pg0203-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page110_dry-cleaning-dry-cleanings.html",
+      "hero": "heroes/pg0209-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page112_dry-cleaning-dry-cleaning-checklist.html",
+      "hero": "heroes/pg0215-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page114_dry-cleaning-dry-cleaning-home-repair.html",
+      "hero": "heroes/pg0221-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page115_maintenance-maintenance-near-me.html",
+      "hero": "heroes/pg0228-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page116_dry-cleaning-dry-cleaning-guide.html",
+      "hero": "heroes/pg0229-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page116_services-service-near-me.html",
+      "hero": "heroes/pg0233-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page116_upholstery-upholstery-repair-near-me.html",
+      "hero": "heroes/pg0235-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page117_maintenance-maintenance-tips.html",
+      "hero": "heroes/pg0236-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page118_dry-cleaning-dry-cleaning-cost.html",
+      "hero": "heroes/pg0237-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page118_services-service-tips.html",
+      "hero": "heroes/pg0241-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page119_maintenance-maintenance-services.html",
+      "hero": "heroes/pg0244-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page120_dry-cleaning-dry-cleaning-services.html",
+      "hero": "heroes/pg0245-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page120_services-services.html",
+      "hero": "heroes/pg0249-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page121_maintenance-maintenance-checklist.html",
+      "hero": "heroes/pg0252-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page122_services-service-checklist.html",
+      "hero": "heroes/pg0257-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "hero": "heroes/pg0264-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page125_maintenance-maintenance-guide.html",
+      "hero": "heroes/pg0266-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page126_hearing-hearing-repair-near-me.html",
+      "hero": "heroes/pg0269-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page126_services-service-guide.html",
+      "hero": "heroes/pg0271-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page127_maintenance-maintenance-cost.html",
+      "hero": "heroes/pg0273-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page128_services-service-cost.html",
+      "hero": "heroes/pg0278-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page134_home-improvement-home-improvement.html",
+      "hero": "heroes/pg0299-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page136_home-improvement-home-improvement-near-me.html",
+      "hero": "heroes/pg0306-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page138_hearing-hearing-repair-cost.html",
+      "hero": "heroes/pg0312-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page138_home-improvement-home-improvement-tips.html",
+      "hero": "heroes/pg0313-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page142_home-improvement-home-improvement-checklist.html",
+      "hero": "heroes/pg0326-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page146_footwear-footwear-repair-near-me.html",
+      "hero": "heroes/pg0339-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page146_home-improvement-home-improvement-guide.html",
+      "hero": "heroes/pg0340-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page148_home-improvement-home-improvement-cost.html",
+      "hero": "heroes/pg0347-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page150_home-improvement-home-improvement-services.html",
+      "hero": "heroes/pg0354-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page152_home-improvement-home-improvements-near-me.html",
+      "hero": "heroes/pg0361-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page154_home-home-repair.html",
+      "hero": "heroes/pg0367-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page155_DIY-diy-near-me.html",
+      "hero": "heroes/pg0371-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page156_home-home-repair-near-me.html",
+      "hero": "heroes/pg0374-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page158_home-home-repair-tips.html",
+      "hero": "heroes/pg0381-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page160_footwear-footwear-repair-services.html",
+      "hero": "heroes/pg0387-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page160_home-repair-services-home-repair-services-and-repairs.html",
+      "hero": "heroes/pg0389-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page162_home-home-repair-checklist.html",
+      "hero": "heroes/pg0396-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page164_dryer-dryer-repair-near-me.html",
+      "hero": "heroes/pg0401-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page166_home-home-repair-guide.html",
+      "hero": "heroes/pg0409-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page166_home-repair-services-home-repair-services-cities.html",
+      "hero": "heroes/pg0410-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page166_watch-watch-repair-near-me.html",
+      "hero": "heroes/pg0412-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page168_home-home-repair-cost.html",
+      "hero": "heroes/pg0416-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page170_home-home-repair-services.html",
+      "hero": "heroes/pg0423-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page170_home-repair-services-home-repair-services-nationwide.html",
+      "hero": "heroes/pg0424-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page172_home-repair-services-home-repair-services-by-city.html",
+      "hero": "heroes/pg0431-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page173_home-improvement-home-improvement.html",
+      "hero": "heroes/pg0434-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page174_home-repair-services-home-repair-services-for-seniors.html",
+      "hero": "heroes/pg0438-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page174_maintenance-maintenance.html",
+      "hero": "heroes/pg0439-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page176_help-help-repair-near-me.html",
+      "hero": "heroes/pg0444-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page186_optical-optical-repair-near-me.html",
+      "hero": "heroes/pg0481-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page19-garden-bed.html",
+      "hero": "heroes/pg0020-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page196_fix-fix-repair-near-me.html",
+      "hero": "heroes/pg0511-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page198_fix-fix-repair-tips.html",
+      "hero": "heroes/pg0516-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page202_fix-fix-repair-checklist.html",
+      "hero": "heroes/pg0526-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page206_fix-fix-repair-guide.html",
+      "hero": "heroes/pg0536-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page226_electronics-electronics-repair-near-me.html",
+      "hero": "heroes/pg0574-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page266_mobile-mobile-repair-near-me.html",
+      "hero": "heroes/pg0628-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page270_mobile-mobile-repairs.html",
+      "hero": "heroes/pg0632-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page284_flooring-flooring-repair-near-me.html",
+      "hero": "heroes/pg0645-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page286_phone-phone-repair-near-me.html",
+      "hero": "heroes/pg0648-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page306_camera-camera-repair-near-me.html",
+      "hero": "heroes/pg0667-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page37_hvac-air-filter-replacement.html",
+      "hero": "heroes/pg0033-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page55_hvac-air-filter-replacement.html",
+      "hero": "heroes/pg0062-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page56_hvac-water-heater-repair.html",
+      "hero": "heroes/pg0064-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page56_pool-pool-repair-near-me.html",
+      "hero": "heroes/pg0065-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page60_hvac-security-system.html",
+      "hero": "heroes/pg0072-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page64_lighting-lighting-repair-near-me.html",
+      "hero": "heroes/pg0084-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page76_walking-walking-repair-near-me.html",
+      "hero": "heroes/pg0118-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page93_repair-service-repair-service.html",
+      "hero": "heroes/pg0160-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page95_repair-service-repair-service-near-me.html",
+      "hero": "heroes/pg0166-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page96_stairs-stairs-repair-near-me.html",
+      "hero": "heroes/pg0171-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page97_repair-service-repair-service-tips.html",
+      "hero": "heroes/pg0172-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "page98_home-repair-home-repair-tips.html",
+      "hero": "heroes/pg0176-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    },
+    {
+      "page": "terms.html",
+      "hero": "heroes/img-home-maintenance-1920x1080.jpg",
+      "reason": "no strong stock match (score 2)"
+    }
+  ]
+}
