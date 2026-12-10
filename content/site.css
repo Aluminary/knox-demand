@@ -456,3 +456,23 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
 /* Article scope line (replaces gray boilerplate trust text) */
 .meta{font-size:14px;line-height:1.6;color:#3d4c5a;margin:0 0 18px;max-width:720px}
 .meta strong{color:var(--ink)}
+
+/* Emergency / safety module */
+.safety{margin:44px 0 8px;padding:26px 28px;background:#f6f8fa;border:1px solid #dde3e8;border-radius:14px}
+.safety h2{font-size:24px;margin:0 0 6px;color:var(--ink)}
+.safety>p.lead{font-size:15px;color:#3d4c5a;margin:0 0 18px;max-width:760px}
+.safety-urgent{background:#fff3f0;border:1px solid #f0b7ae;border-left:6px solid #c62828;border-radius:10px;padding:16px 18px;margin:0 0 20px}
+.safety-urgent .label{display:block;font-size:12px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#b71c1c;margin-bottom:6px}
+.safety-urgent p{margin:0;color:#3a1a16;font-size:15.5px;line-height:1.6}
+.safety h3{font-size:18px;margin:24px 0 10px;color:var(--ink)}
+.safety h3:first-of-type{margin-top:8px}
+.safety ol,.safety ul{margin:0 0 8px;padding-left:22px;color:#2b3640;font-size:15.5px;line-height:1.65}
+.safety li{margin-bottom:7px}
+.safety .worst{background:#fbf7f2;border:1px solid #e8d9c8;border-radius:10px;padding:14px 18px}
+.safety .worst li::marker{color:#b45309}
+.safety .qa{margin:0 0 14px;padding:14px 18px;background:#fff;border:1px solid #e2e7eb;border-radius:10px}
+.safety .qa h3{margin:0 0 6px;font-size:16.5px}
+.safety .qa p{margin:0;color:#33414f;font-size:15px;line-height:1.65}
+.safety .scenario{font-size:14.5px;color:#46525e;margin:18px 0 0;padding-top:14px;border-top:1px dashed #d5dce2}
+.safety .scenario strong{color:var(--ink)}
+@media(max-width:600px){.safety{padding:20px 18px;margin:32px 0 4px}}
