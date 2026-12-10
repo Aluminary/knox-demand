@@ -1,0 +1,1981 @@
+{
+ "rewritten": [
+  {
+   "page": "page02-preapproval.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on preapproval, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page03-leaky-faucet.html",
+   "to": "Practical, homeowner-tested guidance on leaky faucet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page05-unclog-sink.html",
+   "to": "Practical, homeowner-tested guidance on unclog sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page06-electrical.html",
+   "to": "Practical, homeowner-tested guidance on electrical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page07-toilet.html",
+   "to": "Practical, homeowner-tested guidance on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page08-electrical.html",
+   "to": "Practical, homeowner-tested guidance on electrical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page10-roof-gut.html",
+   "to": "Practical, homeowner-tested guidance on roof gut, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page100_fabric-fabric-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page100_home-repair-home-repairs.html",
+   "to": "Practical, homeowner-tested guidance on repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page100_stairs-stairs-repairs.html",
+   "to": "Practical, homeowner-tested guidance on stairs repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page101_repair-service-repair-service-checklist.html",
+   "to": "Practical, homeowner-tested guidance on repair service checklist, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page102_siding-siding-repair.html",
+   "to": "Practical, homeowner-tested guidance on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page102_stairs-stairs-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on stairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page104_dry-cleaning-dry-cleaning.html",
+   "to": "Practical, homeowner-tested guidance on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page104_plumbing-repair-plumbing-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page104_siding-siding-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page105_repair-service-repair-service-guide.html",
+   "to": "Practical, homeowner-tested guidance on repair service guide, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page106_dry-cleaning-dry-cleaning-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page106_plumbing-repair-plumbing-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page106_siding-siding-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page106_stairs-stairs-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on stairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page107_repair-service-repair-service-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on repair service cost, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page108_dry-cleaning-dry-cleaning-tips.html",
+   "to": "Practical, homeowner-tested guidance on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page108_siding-siding-repairs.html",
+   "to": "Practical, homeowner-tested guidance on siding repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page108_stairs-stairs-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on stairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page109_repair-service-repair-service-providers.html",
+   "to": "Practical, homeowner-tested guidance on providers, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page11-lawn.html",
+   "to": "Practical, homeowner-tested guidance on lawn, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page110_dry-cleaning-dry-cleanings.html",
+   "to": "Practical, homeowner-tested guidance on dry cleaning cleanings, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page110_plumbing-repair-plumbing-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page110_siding-siding-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page110_stairs-stairs-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on stairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page111_repair-service-repair-service-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on repair service near, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page112_dry-cleaning-dry-cleaning-checklist.html",
+   "to": "Practical, homeowner-tested guidance on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page112_siding-siding-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page113_maintenance-maintenance.html",
+   "to": "Practical, homeowner-tested guidance on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page114_dry-cleaning-dry-cleaning-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page114_handyman-services-handyman.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page114_plumbing-repair-plumbing-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page114_railing-railing-repair.html",
+   "to": "Practical, homeowner-tested guidance on railing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page114_services-service.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on home services, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page114_siding-siding-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page114_upholstery-upholstery-repair.html",
+   "to": "Practical, homeowner-tested guidance on upholstery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page115_maintenance-maintenance-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page116_dry-cleaning-dry-cleaning-guide.html",
+   "to": "Practical, homeowner-tested guidance on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page116_handyman-services-handyman-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page116_plumbing-repair-plumbing-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page116_railing-railing-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on railing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page116_services-service-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on services service near, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page116_siding-siding-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page116_upholstery-upholstery-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on upholstery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page117_maintenance-maintenance-tips.html",
+   "to": "Practical, homeowner-tested guidance on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page118_dry-cleaning-dry-cleaning-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page118_handyman-services-handyman-tips.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page118_plumbing-repair-plumbing-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page118_railing-railing-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on railing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page118_services-service-tips.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on services service tips, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page118_siding-siding-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on siding, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page118_upholstery-upholstery-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on upholstery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page119_maintenance-maintenance-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page12-pests.html",
+   "to": "Practical, homeowner-tested guidance on pests, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page120_dry-cleaning-dry-cleaning-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on dry cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page120_plumbing-repair-plumbing-repairs-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on plumbing repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page120_railing-railing-repairs.html",
+   "to": "Practical, homeowner-tested guidance on railing repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page120_services-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on home services, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page120_upholstery-upholstery-repairs.html",
+   "to": "Practical, homeowner-tested guidance on upholstery repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page121_maintenance-maintenance-checklist.html",
+   "to": "Practical, homeowner-tested guidance on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page122_deck-deck-repair.html",
+   "to": "Practical, homeowner-tested guidance on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page122_dry-cleaning-dry-cleanings-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on dry cleaning cleanings, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page122_railing-railing-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on railing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page122_services-service-checklist.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on services service checklist, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page122_upholstery-upholstery-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on upholstery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page124_deck-deck-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page124_hearing-hearing-repair.html",
+   "to": "Practical, homeowner-tested guidance on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page124_services-service-home.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on services service home, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page125_maintenance-maintenance-guide.html",
+   "to": "Practical, homeowner-tested guidance on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page126_deck-deck-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page126_hearing-hearing-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page126_railing-railing-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on railing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page126_services-service-guide.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on services service guide, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page126_upholstery-upholstery-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on upholstery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page127_maintenance-maintenance-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page128_deck-deck-repairs.html",
+   "to": "Practical, homeowner-tested guidance on deck repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page128_hearing-hearing-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page128_railing-railing-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on railing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page128_services-service-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on services service cost, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page128_upholstery-upholstery-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on upholstery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page130_deck-deck-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page130_hearing-hearing-repairs.html",
+   "to": "Practical, homeowner-tested guidance on hearing repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page130_railing-railing-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on railing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page130_upholstery-upholstery-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on upholstery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page132_deck-deck-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page132_hearing-hearing-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page133_handyman-handyman.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page134_appliances-appliance-repair.html",
+   "to": "Practical, homeowner-tested guidance on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page134_deck-deck-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page134_hearing-hearing-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page134_home-improvement-home-improvement.html",
+   "to": "Practical, homeowner-tested guidance on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page134_storage-storage-repair.html",
+   "to": "Practical, homeowner-tested guidance on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page135_handyman-handyman-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page136_deck-deck-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page136_hearing-hearing-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page136_home-improvement-home-improvement-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page136_storage-storage-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page137_handyman-handyman-tips.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page138_contractors-contractor-tips.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractors contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page138_deck-deck-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on deck, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page138_hearing-hearing-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page138_home-improvement-home-improvement-tips.html",
+   "to": "Practical, homeowner-tested guidance on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page138_storage-storage-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page139_handyman-handymen.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman handymen, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page14-paint.html",
+   "to": "Practical, homeowner-tested guidance on paint, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page140_contractors-contractors.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page140_hearing-hearing-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hearing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page140_storage-storage-repairs.html",
+   "to": "Practical, homeowner-tested guidance on storage repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page141_handyman-handyman-checklist.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page142_home-improvement-home-improvement-checklist.html",
+   "to": "Practical, homeowner-tested guidance on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page142_pest_control-pest_control-repair.html",
+   "to": "Practical, homeowner-tested guidance on pest control, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page142_storage-storage-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page144_footwear-footwear-repair.html",
+   "to": "Practical, homeowner-tested guidance on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page144_pest_control-pest_control-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on pest control, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page144_storage-storage-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page145_handyman-handyman-guide.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page146_appliances-appliance-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page146_footwear-footwear-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page146_home-improvement-home-improvement-guide.html",
+   "to": "Practical, homeowner-tested guidance on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page146_pest_control-pest_control-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on pest control, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page146_storage-storage-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page147_handyman-handyman-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on handyman, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page148_contractors-contractor-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractors contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page148_footwear-footwear-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page148_home-improvement-home-improvement-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page148_pest_control-pest_control-repairs.html",
+   "to": "Practical, homeowner-tested guidance on pest control repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page148_storage-storage-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page15-checklist.html",
+   "to": "Practical, homeowner-tested guidance on checklist, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page150_footwear-footwear-repairs.html",
+   "to": "Practical, homeowner-tested guidance on footwear repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page150_home-improvement-home-improvement-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page150_pest_control-pest_control-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on pest control, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page150_storage-storage-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on storage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page152_footwear-footwear-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page152_home-improvement-home-improvements-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on improvement improvements, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page153_DIY-diy.html",
+   "to": "Practical, homeowner-tested guidance on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page154_clothing-clothing-repair.html",
+   "to": "Practical, homeowner-tested guidance on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page154_footwear-footwear-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page154_home-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on home repair, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page154_pest_control-pest_control-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on pest control, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page155_DIY-diy-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page156_footwear-footwear-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page156_home-home-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on home repair near, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page156_pest_control-pest_control-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on pest control, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page157_DIY-diy-tips.html",
+   "to": "Practical, homeowner-tested guidance on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page158_footwear-footwear-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page158_home-home-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on home repair tips, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page158_pest_control-pest_control-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on pest control, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page16-pipe.html",
+   "to": "Practical, homeowner-tested guidance on pipe, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page160_clothing-clothing-repairs.html",
+   "to": "Practical, homeowner-tested guidance on clothing repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page160_footwear-footwear-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on footwear, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page160_home-repair-services-home-repair-services-and-repairs.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page160_pest_control-pest_control-repairs-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on pest control repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page161_DIY-diy-checklist.html",
+   "to": "Practical, homeowner-tested guidance on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page162_dryer-dryer-repair.html",
+   "to": "Practical, homeowner-tested guidance on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page162_home-home-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on home repair checklist, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page164_dryer-dryer-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page164_watch-watch-repair.html",
+   "to": "Practical, homeowner-tested guidance on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page165_DIY-diy-guide.html",
+   "to": "Practical, homeowner-tested guidance on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page166_dryer-dryer-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page166_home-home-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on home repair guide, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page166_home-repair-services-home-repair-services-cities.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on cities, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page166_watch-watch-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page167_DIY-diy-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page168_dryer-dryer-repairs.html",
+   "to": "Practical, homeowner-tested guidance on dryer repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page168_home-home-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on home repair cost, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page168_watch-watch-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page169_DIY-diy-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page170_dryer-dryer-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page170_home-home-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on home repair services, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page170_home-repair-services-home-repair-services-nationwide.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on nationwide, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page170_watch-watch-repairs.html",
+   "to": "Practical, homeowner-tested guidance on watch repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page172_dryer-dryer-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page172_home-repair-services-home-repair-services-by-city.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on by city, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page172_watch-watch-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page173_home-improvement-home-improvement.html",
+   "to": "Practical, homeowner-tested guidance on improvement, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page174_dryer-dryer-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page174_fabric-fabric-repair.html",
+   "to": "Practical, homeowner-tested guidance on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page174_help-help-repair.html",
+   "to": "Practical, homeowner-tested guidance on help, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page174_home-repair-services-home-repair-services-for-seniors.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on for seniors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page174_maintenance-maintenance.html",
+   "to": "Practical, homeowner-tested guidance on maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page174_watch-watch-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page176_dryer-dryer-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page176_help-help-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on help, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page176_local-home-repairs-local-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on local repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page176_watch-watch-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page178_dryer-dryer-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on dryer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page178_help-help-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on help, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page178_local-home-repairs-local-home-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on local repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page178_watch-watch-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page18-winterize.html",
+   "to": "Practical, homeowner-tested guidance on winterize, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page180_help-help-repairs.html",
+   "to": "Practical, homeowner-tested guidance on help repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page180_local-home-repairs-local-home-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on local repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page180_watch-watch-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on watch, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page182_help-help-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on help, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page182_refrigerator-refrigerator-repair.html",
+   "to": "Practical, homeowner-tested guidance on refrigerator, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page182_washing-machine-washing-machine-repair.html",
+   "to": "Practical, homeowner-tested guidance on washing machine, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page184_local-home-repairs-local-home-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on local repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page184_optical-optical-repair.html",
+   "to": "Practical, homeowner-tested guidance on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page184_refrigerator-refrigerator-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on refrigerator, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page186_help-help-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on help, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page186_optical-optical-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page186_refrigerator-refrigerator-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on refrigerator, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page188_help-help-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on help, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page188_local-home-repairs-local-home-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on local repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page188_optical-optical-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page188_refrigerator-refrigerator-repairs.html",
+   "to": "Practical, homeowner-tested guidance on refrigerator repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page19-bed-bug-bites.html",
+   "to": "Practical, homeowner-tested guidance on bed bug bites, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page19-garden-bed.html",
+   "to": "Practical, homeowner-tested guidance on garden bed, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page190_help-help-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on help, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page190_local-home-repairs-local-home-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on local repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page190_optical-optical-repairs.html",
+   "to": "Practical, homeowner-tested guidance on optical repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page190_refrigerator-refrigerator-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on refrigerator, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page192_local-home-repairs-local-home-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on local repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page192_optical-optical-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page194_fix-fix-repair.html",
+   "to": "Practical, homeowner-tested guidance on fix repair, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page194_optical-optical-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page194_refrigerator-refrigerator-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on refrigerator, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page196_fix-fix-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fix repair near, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page196_optical-optical-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page196_refrigerator-refrigerator-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on refrigerator, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page198_fix-fix-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on fix repair tips, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page198_optical-optical-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page198_refrigerator-refrigerator-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on refrigerator, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page20-toddler-bed.html",
+   "to": "Practical, homeowner-tested guidance on toddler bed, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page200_fix-fix-repairs.html",
+   "to": "Practical, homeowner-tested guidance on repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page200_optical-optical-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on optical, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page202_fix-fix-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on fix repair checklist, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page202_oven-oven-repair.html",
+   "to": "Practical, homeowner-tested guidance on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page204_jewelry-jewelry-repair.html",
+   "to": "Practical, homeowner-tested guidance on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page204_oven-oven-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page206_fix-fix-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on fix repair guide, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page206_jewelry-jewelry-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page206_oven-oven-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page208_fix-fix-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fix repair cost, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page208_jewelry-jewelry-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page208_oven-oven-repairs.html",
+   "to": "Practical, homeowner-tested guidance on oven repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page21-mattress.html",
+   "to": "Practical, homeowner-tested guidance on mattress, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page210_fix-fix-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fix repair services, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page210_jewelry-jewelry-repairs.html",
+   "to": "Practical, homeowner-tested guidance on jewelry repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page210_oven-oven-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page212_jewelry-jewelry-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page212_oven-oven-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page214_DIY-diy.html",
+   "to": "Practical, homeowner-tested guidance on diy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page214_jewelry-jewelry-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page214_oven-oven-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page216_jewelry-jewelry-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page216_oven-oven-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page218_jewelry-jewelry-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page218_oven-oven-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on oven, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page220_jewelry-jewelry-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on jewelry, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page222_sink-sink-repair.html",
+   "to": "Practical, homeowner-tested guidance on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page224_electronics-electronics-repair.html",
+   "to": "Practical, homeowner-tested guidance on electronics, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page224_sink-sink-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page226_electronics-electronics-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on electronics, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page226_sink-sink-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page228_electronics-electronics-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on electronics, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page228_sink-sink-repairs.html",
+   "to": "Practical, homeowner-tested guidance on sink repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page230_electronics-electronics-repairs.html",
+   "to": "Practical, homeowner-tested guidance on electronics repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page230_sink-sink-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page232_electronics-electronics-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on electronics, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page232_sink-sink-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page234_sink-sink-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page236_electronics-electronics-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on electronics, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page236_sink-sink-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page238_electronics-electronics-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on electronics, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page238_sink-sink-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on sink, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page23_hvac-furnace-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac furnace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page240_electronics-electronics-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on electronics, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page242_toilet-toilet-repair.html",
+   "to": "Practical, homeowner-tested guidance on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page244_computer-computer-repair.html",
+   "to": "Practical, homeowner-tested guidance on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page244_toilet-toilet-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page246_computer-computer-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page246_toilet-toilet-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page248_computer-computer-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page248_toilet-toilet-repairs.html",
+   "to": "Practical, homeowner-tested guidance on toilet repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page250_computer-computer-repairs.html",
+   "to": "Practical, homeowner-tested guidance on computer repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page250_toilet-toilet-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page252_computer-computer-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page254_computer-computer-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page254_toilet-toilet-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page256_computer-computer-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page256_toilet-toilet-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page258_computer-computer-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page258_toilet-toilet-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on toilet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page25_hvac-boiler-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac boiler, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page260_computer-computer-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on computer, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page260_toilet-toilet-repairs-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on toilet repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page262_carpet-carpet-repair.html",
+   "to": "Practical, homeowner-tested guidance on carpet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page264_carpet-carpet-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on carpet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page264_mobile-mobile-repair.html",
+   "to": "Practical, homeowner-tested guidance on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page266_carpet-carpet-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on carpet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page266_mobile-mobile-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page268_carpet-carpet-repairs.html",
+   "to": "Practical, homeowner-tested guidance on carpet repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page268_mobile-mobile-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page270_carpet-carpet-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on carpet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page270_mobile-mobile-repairs.html",
+   "to": "Practical, homeowner-tested guidance on mobile repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page272_mobile-mobile-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page274_carpet-carpet-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on carpet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page274_mobile-mobile-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page276_carpet-carpet-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on carpet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page276_mobile-mobile-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page278_carpet-carpet-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on carpet, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page278_mobile-mobile-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page27_hvac-ac-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac ac, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page27_hvac-boiler-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac boiler, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page280_mobile-mobile-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on mobile, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page282_flooring-flooring-repair.html",
+   "to": "Practical, homeowner-tested guidance on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page284_flooring-flooring-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page284_phone-phone-repair.html",
+   "to": "Practical, homeowner-tested guidance on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page286_flooring-flooring-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page286_phone-phone-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page288_flooring-flooring-repairs.html",
+   "to": "Practical, homeowner-tested guidance on flooring repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page288_phone-phone-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page290_flooring-flooring-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page290_phone-phone-repairs.html",
+   "to": "Practical, homeowner-tested guidance on phone repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page292_flooring-flooring-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page292_phone-phone-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page294_flooring-flooring-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page294_phone-phone-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page296_flooring-flooring-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page296_phone-phone-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page298_flooring-flooring-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on flooring, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page298_phone-phone-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page29_hvac-hvac-maintenance.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page300_phone-phone-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on phone, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page302_chimney-chimney-repair.html",
+   "to": "Practical, homeowner-tested guidance on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page304_camera-camera-repair.html",
+   "to": "Practical, homeowner-tested guidance on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page304_chimney-chimney-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page306_camera-camera-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page306_chimney-chimney-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page308_camera-camera-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page308_chimney-chimney-repairs.html",
+   "to": "Practical, homeowner-tested guidance on chimney repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page310_camera-camera-repairs.html",
+   "to": "Practical, homeowner-tested guidance on camera repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page310_chimney-chimney-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page312_camera-camera-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page312_chimney-chimney-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page314_camera-camera-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page314_chimney-chimney-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page316_camera-camera-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page316_chimney-chimney-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page318_camera-camera-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page318_chimney-chimney-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on chimney, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page31_hvac-heat-pump-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac heat pump, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page320_camera-camera-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on camera, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page322_garbage-garbage-repair.html",
+   "to": "Practical, homeowner-tested guidance on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page324_garbage-garbage-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page326_garbage-garbage-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page328_garbage-garbage-repairs.html",
+   "to": "Practical, homeowner-tested guidance on garbage repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page330_garbage-garbage-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page332_garbage-garbage-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page334_garbage-garbage-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page336_garbage-garbage-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page338_garbage-garbage-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on garbage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page33_hvac-duct-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac duct, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page34_fireplace-fireplace-repair.html",
+   "to": "Practical, homeowner-tested guidance on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page35_hvac-thermostat-installation.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac thermostat installation, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page36_fireplace-fireplace-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page36_hvac-furnace-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac furnace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page37_hvac-air-filter-replacement.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac air filter, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page38_fireplace-fireplace-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page39_hvac-vent-cleaning.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac vent cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page40_fireplace-fireplace-repairs.html",
+   "to": "Practical, homeowner-tested guidance on fireplace repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page40_hvac-ac-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac ac, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page41_hvac-furnace-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac furnace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page41_hvac-heat-recovery-ventilator.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac heat recovery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page42_fireplace-fireplace-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page42_hvac-hvac-maintenance.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac maintenance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page43_hvac-boiler-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac boiler, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page44_fireplace-fireplace-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page44_hvac-heat-pump-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac heat pump, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page45_hvac-ac-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac ac, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page46_fireplace-fireplace-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page46_hvac-duct-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac duct, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page48_fireplace-fireplace-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page48_hvac-thermostat-installation.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac thermostat installation, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page49_hvac-heat-pump-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac heat pump, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page500-story-home-journey.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on story journey, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page501-story-home-fixes-planting.html",
+   "to": "Practical, homeowner-tested guidance on story fixes planting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page50_fireplace-fireplace-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fireplace, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page50_hvac-air-filter-replacement.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac air filter, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page51_hvac-duct-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac duct, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page52_hvac-vent-cleaning.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac vent cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page53_hvac-thermostat-installation.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac thermostat installation, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page53_service-plumbing-service.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page54_hvac-heat-recovery-ventilator.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac heat recovery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page54_pool-pool-repair.html",
+   "to": "Practical, homeowner-tested guidance on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page55_hvac-air-filter-replacement.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac air filter, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page55_service-plumbing-service-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page56_hvac-water-heater-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac water heater, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page56_pool-pool-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page57_hvac-vent-cleaning.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac vent cleaning, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page57_service-plumbing-service-tips.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page58_hvac-garage-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac garage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page58_pool-pool-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page59_hvac-heat-recovery-ventilator.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac heat recovery, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page59_service-plumbing-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page60_hvac-security-system.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac security system, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page60_pool-pool-repairs.html",
+   "to": "Practical, homeowner-tested guidance on pool repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page61_hvac-water-heater-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac water heater, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page61_service-plumbing-service-checklist.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page62_hvac-energy-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac energy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page62_lighting-lighting-repair.html",
+   "to": "Practical, homeowner-tested guidance on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page62_pool-pool-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page62_windows-windows-repair.html",
+   "to": "Practical, homeowner-tested guidance on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page63_hvac-garage-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac garage, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page63_service-plumbing-home-service.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page64_clothing-clothing-repair.html",
+   "to": "Practical, homeowner-tested guidance on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page64_hvac-insulation-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac insulation, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page64_lighting-lighting-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page64_pool-pool-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page64_windows-windows-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page65_hvac-security-system.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac security system, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page65_service-plumbing-service-guide.html",
+   "to": "Practical, homeowner-tested guidance on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page66_clothing-clothing-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page66_lighting-lighting-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page66_pool-pool-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page66_windows-windows-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page67_hvac-energy-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac energy, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page67_service-plumbing-service-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on plumbing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page68_clothing-clothing-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page68_lighting-lighting-repairs.html",
+   "to": "Practical, homeowner-tested guidance on lighting repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page68_pool-pool-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page68_windows-windows-repairs.html",
+   "to": "Practical, homeowner-tested guidance on windows repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page69_hvac-insulation-repair.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on hvac insulation, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page70_lighting-lighting-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page70_pool-pool-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on pool, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page70_windows-windows-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page72_clothing-clothing-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page72_lighting-lighting-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page72_windows-windows-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page73_contractor-contractor.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page74_lighting-lighting-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page74_walking-walking-repair.html",
+   "to": "Practical, homeowner-tested guidance on walking, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page74_windows-windows-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page75_contractor-contractor-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page76_clothing-clothing-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page76_lighting-lighting-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page76_walking-walking-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on walking, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page76_windows-windows-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page77_contractor-contractor-tips.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page78_clothing-clothing-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page78_lighting-lighting-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on lighting, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page78_walking-walking-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on walking, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page78_windows-windows-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on windows, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page80_clothing-clothing-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on clothing, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page80_walking-walking-repairs.html",
+   "to": "Practical, homeowner-tested guidance on walking repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page81_contractor-contractor-checklist.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page82_appliances-appliance-repair.html",
+   "to": "Practical, homeowner-tested guidance on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page82_doors-doors-repair.html",
+   "to": "Practical, homeowner-tested guidance on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page82_walking-walking-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on walking, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page84_appliances-appliance-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page84_doors-doors-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page84_fabric-fabric-repair.html",
+   "to": "Practical, homeowner-tested guidance on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page85_contractor-contractor-guide.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page86_appliances-appliance-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page86_doors-doors-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page86_fabric-fabric-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page86_walking-walking-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on walking, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page87_contractor-contractor-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page88_doors-doors-repairs.html",
+   "to": "Practical, homeowner-tested guidance on doors repairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page88_fabric-fabric-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page88_walking-walking-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on walking, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page89_contractor-contractor-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on contractor, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page90_appliances-appliance-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page90_doors-doors-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page90_walking-walking-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on walking, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page92_doors-doors-home-repair.html",
+   "to": "Practical, homeowner-tested guidance on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page92_fabric-fabric-repair-checklist.html",
+   "to": "Practical, homeowner-tested guidance on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page93_repair-service-repair-service.html",
+   "to": "Practical, homeowner-tested guidance on repair service, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page94_appliances-appliance-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page94_doors-doors-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page94_stairs-stairs-repair.html",
+   "to": "Practical, homeowner-tested guidance on stairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page95_repair-service-repair-service-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on repair service near, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page96_appliances-appliance-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page96_doors-doors-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page96_fabric-fabric-repair-guide.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page96_stairs-stairs-repair-near-me.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on stairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page97_repair-service-repair-service-tips.html",
+   "to": "Practical, homeowner-tested guidance on repair service tips, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page98_appliances-appliance-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on appliances appliance, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page98_doors-doors-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on doors, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page98_fabric-fabric-repair-cost.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on fabric, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page98_home-repair-home-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on home repair tips, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page98_stairs-stairs-repair-tips.html",
+   "to": "Practical, homeowner-tested guidance on stairs, with cost ranges and clear guidance on when to call a pro."
+  },
+  {
+   "page": "page99_repair-service-repair-services.html",
+   "to": "Practical, homeowner-tested guidance for Knoxville homeowners on repair service services, with cost ranges and clear guidance on when to call a pro."
+  }
+ ],
+ "skipped": [
+  "404.html",
+  "about.html",
+  "browse.html",
+  "business.html",
+  "contact.html",
+  "glossary.html",
+  "index.html",
+  "page01-afford.html",
+  "page04-hvac-filter.html",
+  "page09-hvac-system.html",
+  "page13-safety.html",
+  "page17-bathroom-sink.html",
+  "privacy.html",
+  "search.html",
+  "terms.html"
+ ]
+}

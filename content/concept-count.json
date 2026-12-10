@@ -1,0 +1,174 @@
+{
+ "pages": 505,
+ "concepts_total": 5863,
+ "concepts_mean": 11.6,
+ "concepts_max": 137,
+ "concepts_min": 1,
+ "distribution": {
+  "0": 0,
+  "1": 2,
+  "2": 0,
+  "3": 0,
+  "4": 0,
+  "5": 1,
+  "6": 1,
+  "7": 0,
+  "8": 199,
+  "9": 113,
+  "10": 5,
+  "11": 11,
+  "12": 0,
+  "13": 3,
+  "14": 9,
+  "15": 28,
+  "16": 37,
+  "17": 35,
+  "18": 27,
+  "19": 16,
+  "20": 8,
+  "21": 5,
+  "22": 2,
+  "23": 0,
+  "24": 0,
+  "25": 0,
+  "26": 0,
+  "27": 0,
+  "28": 1,
+  "29": 0,
+  "30": 0,
+  "31": 0,
+  "32": 0,
+  "33": 0,
+  "34": 1,
+  "35": 0,
+  "36": 0,
+  "37": 0,
+  "38": 0,
+  "39": 0,
+  "40": 0
+ },
+ "top": [
+  {
+   "page": "glossary.html",
+   "concepts": 137
+  },
+  {
+   "page": "index.html",
+   "concepts": 34
+  },
+  {
+   "page": "business.html",
+   "concepts": 28
+  },
+  {
+   "page": "page182_washing-machine-washing-machine-repair.html",
+   "concepts": 22
+  },
+  {
+   "page": "page126_deck-deck-repair-tips.html",
+   "concepts": 22
+  },
+  {
+   "page": "page96_fabric-fabric-repair-guide.html",
+   "concepts": 21
+  },
+  {
+   "page": "page88_fabric-fabric-repair-tips.html",
+   "concepts": 21
+  },
+  {
+   "page": "page59_service-plumbing-services.html",
+   "concepts": 21
+  },
+  {
+   "page": "page226_sink-sink-repair-tips.html",
+   "concepts": 21
+  },
+  {
+   "page": "page106_plumbing-repair-plumbing-repair-tips.html",
+   "concepts": 21
+  },
+  {
+   "page": "page82_doors-doors-repair.html",
+   "concepts": 20
+  },
+  {
+   "page": "page58_hvac-garage-repair.html",
+   "concepts": 20
+  },
+  {
+   "page": "page500-story-home-journey.html",
+   "concepts": 20
+  },
+  {
+   "page": "page31_hvac-heat-pump-repair.html",
+   "concepts": 20
+  },
+  {
+   "page": "page244_computer-computer-repair.html",
+   "concepts": 20
+  }
+ ],
+ "bottom": [
+  {
+   "page": "page108_stairs-stairs-repair-cost.html",
+   "concepts": 8
+  },
+  {
+   "page": "page108_dry-cleaning-dry-cleaning-tips.html",
+   "concepts": 8
+  },
+  {
+   "page": "page107_repair-service-repair-service-cost.html",
+   "concepts": 8
+  },
+  {
+   "page": "page106_stairs-stairs-repair-guide.html",
+   "concepts": 8
+  },
+  {
+   "page": "page106_siding-siding-repair-tips.html",
+   "concepts": 8
+  },
+  {
+   "page": "page106_dry-cleaning-dry-cleaning-near-me.html",
+   "concepts": 8
+  },
+  {
+   "page": "page105_repair-service-repair-service-guide.html",
+   "concepts": 8
+  },
+  {
+   "page": "page102_stairs-stairs-repair-checklist.html",
+   "concepts": 8
+  },
+  {
+   "page": "page101_repair-service-repair-service-checklist.html",
+   "concepts": 8
+  },
+  {
+   "page": "page100_fabric-fabric-repair-services.html",
+   "concepts": 8
+  },
+  {
+   "page": "contact.html",
+   "concepts": 8
+  },
+  {
+   "page": "page12-pests.html",
+   "concepts": 6
+  },
+  {
+   "page": "search.html",
+   "concepts": 5
+  },
+  {
+   "page": "browse.html",
+   "concepts": 1
+  },
+  {
+   "page": "404.html",
+   "concepts": 1
+  }
+ ]
+}

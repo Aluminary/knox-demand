@@ -453,3 +453,6 @@ mark{background:#fff1a8;color:inherit;padding:0 1px;border-radius:2px}
   .result-card{padding:18px}
   .result-score{margin-left:0}
 }
+/* Article scope line (replaces gray boilerplate trust text) */
+.meta{font-size:14px;line-height:1.6;color:#3d4c5a;margin:0 0 18px;max-width:720px}
+.meta strong{color:var(--ink)}
