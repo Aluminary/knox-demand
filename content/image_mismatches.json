@@ -1,0 +1,4961 @@
+{
+  "mismatch_count": 708,
+  "mismatches": [
+    {
+      "page": "about.html",
+      "src": "hero-image.svg",
+      "alt": "Illustration of an older Knoxville home",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "contact.html",
+      "src": "img-contractor.jpg",
+      "alt": "A technician preparing for a home repair job",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "glossary.html",
+      "src": "img-home-maintenance.jpg",
+      "alt": "Home maintenance tools and supplies",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "img-handyman-tools-800x600.jpg",
+      "alt": "Step 3: Contact two or three lenders; a local Knoxville mortgage broker, a bank, and a credit union; and ask the same qu",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page02-preapproval.html",
+      "src": "img-contractor-800x600.jpg",
+      "alt": "Step 6: Make your offer with the pre-approval letter attached, and keep your finances frozen until closing.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page08-electrical.html",
+      "src": "img-handyman-tools-800x600.jpg",
+      "alt": "Step 3: If it stays on, restore power to the area and test with a normal load before adding back everything at once.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page100_fabric-fabric-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair tears and seams with appropriate stitching or fabric glue for minor fixes.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page100_fabric-fabric-repair-services.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For valuable or complex fabric, consult a professional.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page100_home-repair-home-repairs.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: What does done look like when you finish?",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page100_home-repair-home-repairs.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: What is your skill limit; and when do you stop?",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page101_repair-service-repair-service-checklist.html",
+      "src": "pg0184.jpg",
+      "alt": "repair service checklist \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page102_siding-siding-repair.html",
+      "src": "img-fireplace.jpg",
+      "alt": "Step 4: Check the sheathing and the flashing behind the opening. Replace rotted sheathing before you install the new pan",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page102_siding-siding-repair.html",
+      "src": "pg0212.jpg",
+      "alt": "Step 5: Cut the new panel to fit, leaving a small gap for expansion at the edges.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page102_siding-siding-repair.html",
+      "src": "pg0010.jpg",
+      "alt": "Step 6: Fasten it with the correct fastener, snug but not so tight that the panel cannot move.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page104_siding-siding-repair-near-me.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Inspect for cracked, loose, or missing panels and check for rot underneath.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page106_dry-cleaning-dry-cleaning-near-me.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Prepare items by removing stains promptly and noting concerns.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page106_dry-cleaning-dry-cleaning-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Store cleaned garments properly to keep them in good condition.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page106_plumbing-repair-plumbing-repair-tips.html",
+      "src": "pg0199.jpg",
+      "alt": "A plumbing repair area with a bucket, towel, and shutoff valve",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page106_siding-siding-repair-tips.html",
+      "src": "pg0200.jpg",
+      "alt": "siding tips \u2014 Knox Demand home guide",
+      "page_topic": "siding",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page106_siding-siding-repair-tips.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Inspect for cracked, loose, or missing panels and check for rot underneath.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page108_stairs-stairs-repair-cost.html",
+      "src": "pg0207.jpg",
+      "alt": "stairs cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page11-lawn.html",
+      "src": "img-wooden-stairs.jpg",
+      "alt": "Step 3: Water deeply one or two times a week instead of a light daily sprinkle.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page11-lawn.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 5: Apply fertilizer only after a soil test or a slow-release product at the label rate.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page11-lawn.html",
+      "src": "img-window.jpg",
+      "alt": "Step 6: Treat weeds selectively and re-check in 2\u20133 weeks.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page110_siding-siding-repair-checklist.html",
+      "src": "pg0212.jpg",
+      "alt": "siding checklist \u2014 Knox Demand home guide",
+      "page_topic": "siding",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page110_siding-siding-repair-checklist.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Inspect for cracked, loose, or missing panels and check for rot underneath.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page112_siding-siding-home-repair.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Inspect for cracked, loose, or missing panels and check for rot underneath.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page114_dry-cleaning-dry-cleaning-home-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Prepare items by removing stains promptly and noting concerns.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page114_handyman-services-handyman.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page114_siding-siding-repair-guide.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Inspect for cracked, loose, or missing panels and check for rot underneath.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page115_maintenance-maintenance-near-me.html",
+      "src": "pg0228.jpg",
+      "alt": "home maintenance near-me \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page115_maintenance-maintenance-near-me.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Create a seasonal checklist for your climate and home.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page115_maintenance-maintenance-near-me.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Schedule professional checks for systems like HVAC and septic as needed.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page115_maintenance-maintenance-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Adjust the checklist as your home and seasons change.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page116_services-service-near-me.html",
+      "src": "pg0233.jpg",
+      "alt": "home services near-me \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page116_services-service-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect results and confirm follow-up or warranty.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page116_siding-siding-repair-cost.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Inspect for cracked, loose, or missing panels and check for rot underneath.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page116_upholstery-upholstery-repair-near-me.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Assess the damage: tear, burn, worn cushion, or frame/spring issue.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page116_upholstery-upholstery-repair-near-me.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Check the frame and springs; structural issues need professional work.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page116_upholstery-upholstery-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair, reupholstery, or replacement based on value and extent.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page117_maintenance-maintenance-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Do recurring tasks like filter changes, gutter cleaning, and inspections.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page117_maintenance-maintenance-tips.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Schedule professional checks for systems like HVAC and septic as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page118_handyman-services-handyman-tips.html",
+      "src": "pg0238.jpg",
+      "alt": "handyman tips \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page118_handyman-services-handyman-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page118_services-service-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check licensing, insurance, and reviews for the specific service.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page118_services-service-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect results and confirm follow-up or warranty.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page118_siding-siding-repair-services.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Inspect for cracked, loose, or missing panels and check for rot underneath.",
+      "page_topic": "siding",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page118_upholstery-upholstery-repair-tips.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Assess the damage: tear, burn, worn cushion, or frame/spring issue.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page118_upholstery-upholstery-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair small tears and burns with appropriate fabric or patches.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page118_upholstery-upholstery-repair-tips.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Check the frame and springs; structural issues need professional work.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page118_upholstery-upholstery-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair, reupholstery, or replacement based on value and extent.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page119_maintenance-maintenance-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Do recurring tasks like filter changes, gutter cleaning, and inspections.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page119_maintenance-maintenance-services.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Schedule professional checks for systems like HVAC and septic as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page119_maintenance-maintenance-services.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Adjust the checklist as your home and seasons change.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page12-pests.html",
+      "src": "pg0509.jpg",
+      "alt": "Step 5: Mosquitoes: Eliminate standing water (plant saucers, gutters, tarps). Use screens on windows. Citronella or repe",
+      "page_topic": "maintenance",
+      "image_topic": "roof"
+    },
+    {
+      "page": "page12-pests.html",
+      "src": "pg0348.jpg",
+      "alt": "Step 6: Cockroaches: Set gel bait in cracks and crevices. Keep kitchen surfaces clean and dry. Seal gaps around pipes. I",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page12-pests.html",
+      "src": "pg0334.jpg",
+      "alt": "Step 7: Termites: Look for mud tubes on foundations, hollow-sounding wood, and swarmers near windows. This is a pro job;",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page12-pests.html",
+      "src": "pg0467.jpg",
+      "alt": "Step 11: Silverfish: They like damp, dark areas with paper/starch. Reduce humidity, fix leaks, and store paper in sealed",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page120_dry-cleaning-dry-cleaning-services.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Store cleaned garments properly to keep them in good condition.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page120_services-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check licensing, insurance, and reviews for the specific service.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page120_upholstery-upholstery-repairs.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Assess the damage: tear, burn, worn cushion, or frame/spring issue.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page120_upholstery-upholstery-repairs.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Check the frame and springs; structural issues need professional work.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page120_upholstery-upholstery-repairs.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair, reupholstery, or replacement based on value and extent.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page121_maintenance-maintenance-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Do recurring tasks like filter changes, gutter cleaning, and inspections.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page121_maintenance-maintenance-checklist.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Schedule professional checks for systems like HVAC and septic as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "pg0253.jpg",
+      "alt": "A wood deck with a railing and steps, viewed from the yard",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "img-wooden-deck.jpg",
+      "alt": "Step 1: Photograph the deck from four sides and mark the problem areas.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "img-wooden-stairs.jpg",
+      "alt": "Step 2: Shade or cover the area if you are working above a window or a neighbor",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "img-railing.jpg",
+      "alt": "Step 3: Remove the damaged board or railing section and set the old pieces aside for matching.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 4: Cut new lumber to fit, pre-drill, and fasten with corrosion-resistant screws.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "img-window.jpg",
+      "alt": "Step 5: Check level and square as you go. A deck that is straight in one direction may be out in the other.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "pg0142.jpg",
+      "alt": "Step 6: Reinstall flashing or sealant only after the wood is dry and the repair is solid.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "pg0133.jpg",
+      "alt": "Step 7: Test the rail and stair by applying weight and rocking gently.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page122_deck-deck-repair.html",
+      "src": "pg0168.jpg",
+      "alt": "Step 8: Wait for the wood to dry if it was wet, then seal or stain if the manufacturer allows it.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page122_services-service-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check licensing, insurance, and reviews for the specific service.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page122_services-service-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect results and confirm follow-up or warranty.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page122_upholstery-upholstery-repair-checklist.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Assess the damage: tear, burn, worn cushion, or frame/spring issue.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page122_upholstery-upholstery-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair small tears and burns with appropriate fabric or patches.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page122_upholstery-upholstery-repair-checklist.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Check the frame and springs; structural issues need professional work.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page122_upholstery-upholstery-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair, reupholstery, or replacement based on value and extent.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page124_deck-deck-repair-near-me.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 4: Clean and refinish the surface; seal or stain to protect from moisture.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page124_deck-deck-repair-near-me.html",
+      "src": "img-window.jpg",
+      "alt": "Step 5: Improve drainage and airflow so water does not sit against the structure.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page124_hearing-hearing-repair.html",
+      "src": "pg0262.jpg",
+      "alt": "A hearing aid and a small cleaning brush on a clean cloth",
+      "page_topic": "maintenance",
+      "image_topic": "dry_cleaning"
+    },
+    {
+      "page": "page124_hearing-hearing-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check the battery contacts for white or green film. Clean them with a dry cotton swab, then test again.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page124_hearing-hearing-repair.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Inspect the wax guard or wax filter. If it is clogged, replace it with the correct size for your device.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page124_hearing-hearing-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Remove the battery, let the device sit in a dry case with a silica packet for a few hours, then try it again.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "src": "pg0264.jpg",
+      "alt": "home services home \u2014 Knox Demand home guide",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify the type of work and the trade that handles it.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check licensing, insurance, and reviews for the specific service.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Get clear quotes and understand scope and warranty.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Confirm timing and payment terms before work starts.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page124_services-service-home.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect results and confirm follow-up or warranty.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page125_maintenance-maintenance-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Do recurring tasks like filter changes, gutter cleaning, and inspections.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page125_maintenance-maintenance-guide.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Schedule professional checks for systems like HVAC and septic as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page126_hearing-hearing-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Keep spare batteries and a charging case, and store devices in a dry place.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page126_services-service-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check licensing, insurance, and reviews for the specific service.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page126_services-service-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect results and confirm follow-up or warranty.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page126_upholstery-upholstery-repair-guide.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Assess the damage: tear, burn, worn cushion, or frame/spring issue.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page126_upholstery-upholstery-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair small tears and burns with appropriate fabric or patches.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page126_upholstery-upholstery-repair-guide.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Check the frame and springs; structural issues need professional work.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page126_upholstery-upholstery-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair, reupholstery, or replacement based on value and extent.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page127_maintenance-maintenance-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Do recurring tasks like filter changes, gutter cleaning, and inspections.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page127_maintenance-maintenance-cost.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Schedule professional checks for systems like HVAC and septic as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page128_hearing-hearing-repair-tips.html",
+      "src": "pg0276.jpg",
+      "alt": "A hearing aid and its cleaning tool on a clean table",
+      "page_topic": "handyman",
+      "image_topic": "dry_cleaning"
+    },
+    {
+      "page": "page128_railing-railing-repair-cost.html",
+      "src": "pg0277.jpg",
+      "alt": "railing cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page128_services-service-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check licensing, insurance, and reviews for the specific service.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page128_upholstery-upholstery-repair-cost.html",
+      "src": "pg0279.jpg",
+      "alt": "upholstery cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page128_upholstery-upholstery-repair-cost.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Assess the damage: tear, burn, worn cushion, or frame/spring issue.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page128_upholstery-upholstery-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair small tears and burns with appropriate fabric or patches.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page128_upholstery-upholstery-repair-cost.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Check the frame and springs; structural issues need professional work.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page128_upholstery-upholstery-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair, reupholstery, or replacement based on value and extent.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page130_hearing-hearing-repairs.html",
+      "src": "pg0283.jpg",
+      "alt": "A hearing aid and its small cleaning brush on a clean cloth",
+      "page_topic": "generic",
+      "image_topic": "dry_cleaning"
+    },
+    {
+      "page": "page130_upholstery-upholstery-repair-services.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Assess the damage: tear, burn, worn cushion, or frame/spring issue.",
+      "page_topic": "services",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page130_upholstery-upholstery-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair small tears and burns with appropriate fabric or patches.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page130_upholstery-upholstery-repair-services.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Check the frame and springs; structural issues need professional work.",
+      "page_topic": "services",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page132_deck-deck-home-repair.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 4: Clean and refinish the surface; seal or stain to protect from moisture.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page132_deck-deck-home-repair.html",
+      "src": "img-window.jpg",
+      "alt": "Step 5: Improve drainage and airflow so water does not sit against the structure.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page132_hearing-hearing-repair-checklist.html",
+      "src": "pg0290.jpg",
+      "alt": "A hearing aid and its small cleaning tool on a clean table",
+      "page_topic": "maintenance",
+      "image_topic": "dry_cleaning"
+    },
+    {
+      "page": "page134_appliances-appliance-repair.html",
+      "src": "pg0295.jpg",
+      "alt": "A laundry area with a washer and dryer open to show the lint filter and drain hose",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page134_deck-deck-repair-guide.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 4: Re-grade or extend splash blocks so water moves away from the house.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page134_deck-deck-repair-guide.html",
+      "src": "img-window.jpg",
+      "alt": "Step 5: After storms, do a quick push-test of railings and stairs.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page134_hearing-hearing-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Keep spare batteries and a charging case, and store devices in a dry place.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page134_storage-storage-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Remove the brackets and check the screws. Pulled screws mean the wall was carrying more than it could.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page134_storage-storage-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Attach new brackets to the studs with screws long enough to bite, or use rated toggle bolts in the drywall.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page134_storage-storage-repair.html",
+      "src": "img-repair-service.jpg",
+      "alt": "Step 6: Set the shelf back on, check it with a level, and add the weight back slowly, starting light.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page135_handyman-handyman-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page136_home-improvement-home-improvement-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Track progress, manage changes, and inspect the result.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page136_storage-storage-repair-near-me.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Diagnose the door problem: tracks, rollers, hinge, or lock.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page136_storage-storage-repair-near-me.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Seal gaps and control moisture to prevent damage and pests.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page136_storage-storage-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Organize and label contents to make the space easier to use.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page137_handyman-handyman-tips.html",
+      "src": "pg0308.jpg",
+      "alt": "handyman tips \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page137_handyman-handyman-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page138_contractors-contractor-tips.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the project scope and get multiple quotes from qualified contractors.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page138_contractors-contractor-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page138_contractors-contractor-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect progress and final work, and confirm payment terms.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page138_home-improvement-home-improvement-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Plan the sequence and gather materials and permits if needed.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page138_home-improvement-home-improvement-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Track progress, manage changes, and inspect the result.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page138_storage-storage-repair-tips.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Diagnose the door problem: tracks, rollers, hinge, or lock.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page138_storage-storage-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Clean and lubricate tracks and rollers; adjust alignment.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page138_storage-storage-repair-tips.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Seal gaps and control moisture to prevent damage and pests.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page138_storage-storage-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Organize and label contents to make the space easier to use.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page139_handyman-handymen.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page14-paint.html",
+      "src": "img-wooden-deck.jpg",
+      "alt": "Step 1: Remove hardware, outlet covers, and anything that will get in the way.",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page14-paint.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 4: Prime bare patches, knots, and stains.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page14-paint.html",
+      "src": "img-window.jpg",
+      "alt": "Step 5: Sand lightly, dust off, and tape the edges you want to protect.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page141_handyman-handyman-checklist.html",
+      "src": "pg0322.jpg",
+      "alt": "handyman checklist \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page141_handyman-handyman-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page142_home-improvement-home-improvement-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Plan the sequence and gather materials and permits if needed.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page142_home-improvement-home-improvement-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Track progress, manage changes, and inspect the result.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page142_pest_control-pest_control-repair.html",
+      "src": "pg0327.jpg",
+      "alt": "A close-up of a pest inspection around a door frame and a window sill",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page142_storage-storage-repair-checklist.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Diagnose the door problem: tracks, rollers, hinge, or lock.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page142_storage-storage-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Clean and lubricate tracks and rollers; adjust alignment.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page142_storage-storage-repair-checklist.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Seal gaps and control moisture to prevent damage and pests.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page142_storage-storage-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Organize and label contents to make the space easier to use.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page144_pest_control-pest_control-repair-near-me.html",
+      "src": "pg0524.jpg",
+      "alt": "Step 5: Monitor and maintain prevention to avoid repeat problems.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page144_storage-storage-home-repair.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Diagnose the door problem: tracks, rollers, hinge, or lock.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page144_storage-storage-home-repair.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Seal gaps and control moisture to prevent damage and pests.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page144_storage-storage-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Organize and label contents to make the space easier to use.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page145_handyman-handyman-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page146_footwear-footwear-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Use shoe trees, rotate pairs, and store properly to extend life.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page146_home-improvement-home-improvement-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Plan the sequence and gather materials and permits if needed.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page146_home-improvement-home-improvement-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Track progress, manage changes, and inspect the result.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page146_storage-storage-repair-guide.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Diagnose the door problem: tracks, rollers, hinge, or lock.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page146_storage-storage-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Clean and lubricate tracks and rollers; adjust alignment.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page146_storage-storage-repair-guide.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Seal gaps and control moisture to prevent damage and pests.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page146_storage-storage-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Organize and label contents to make the space easier to use.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page147_handyman-handyman-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm warranty or follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page148_home-improvement-home-improvement-cost.html",
+      "src": "pg0347.jpg",
+      "alt": "home improvement cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page148_home-improvement-home-improvement-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Plan the sequence and gather materials and permits if needed.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page148_home-improvement-home-improvement-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Track progress, manage changes, and inspect the result.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page148_pest_control-pest_control-repairs.html",
+      "src": "pg0475.jpg",
+      "alt": "Step 5: Monitor and maintain prevention to avoid repeat problems.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page148_storage-storage-repair-cost.html",
+      "src": "pg0349.jpg",
+      "alt": "storage cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page148_storage-storage-repair-cost.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Diagnose the door problem: tracks, rollers, hinge, or lock.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page148_storage-storage-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Clean and lubricate tracks and rollers; adjust alignment.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page148_storage-storage-repair-cost.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Seal gaps and control moisture to prevent damage and pests.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page148_storage-storage-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Organize and label contents to make the space easier to use.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page150_home-improvement-home-improvement-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Plan the sequence and gather materials and permits if needed.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page150_pest_control-pest_control-repair-checklist.html",
+      "src": "pg0475.jpg",
+      "alt": "Step 5: Monitor and maintain prevention to avoid repeat problems.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page150_storage-storage-repair-services.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Diagnose the door problem: tracks, rollers, hinge, or lock.",
+      "page_topic": "services",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page150_storage-storage-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Clean and lubricate tracks and rollers; adjust alignment.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page150_storage-storage-repair-services.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Seal gaps and control moisture to prevent damage and pests.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page152_footwear-footwear-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Dry fully, with no moisture at the bond line.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page152_footwear-footwear-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Use the adhesive, thread, or needle the material calls for, not a household substitute.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page152_home-improvement-home-improvements-near-me.html",
+      "src": "pg0361.jpg",
+      "alt": "home improvement near-me \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page152_home-improvement-home-improvements-near-me.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the project, goals, and budget before starting.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page152_home-improvement-home-improvements-near-me.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Choose materials and methods that fit your needs and budget.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page152_home-improvement-home-improvements-near-me.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: For larger work, hire qualified help and coordinate the plan.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page152_home-improvement-home-improvements-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Track progress, manage changes, and inspect the result.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page154_footwear-footwear-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Use shoe trees, rotate pairs, and store properly to extend life.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page154_home-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page154_pest_control-pest_control-repair-guide.html",
+      "src": "pg0514.jpg",
+      "alt": "Step 5: Monitor and maintain prevention to avoid repeat problems.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page155_DIY-diy-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Know when to hire a professional.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page156_footwear-footwear-repair-guide.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Remove the old adhesive carefully. Scrape or grind without gouging the upper, and clean up residue that will pre",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page156_footwear-footwear-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Roughen both the sole and the upper where they will join, clean with a suitable cleaner, and let everything dry ",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page156_footwear-footwear-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Align, press firmly, and clamp or weight the shoe. Wipe away squeeze-out before it cures.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page156_home-home-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page156_pest_control-pest_control-repair-cost.html",
+      "src": "pg0376.jpg",
+      "alt": "pest control cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page156_pest_control-pest_control-repair-cost.html",
+      "src": "pg0694.jpg",
+      "alt": "Step 5: Monitor and maintain prevention to avoid repeat problems.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page157_DIY-diy-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather the right tools, materials, and safety gear.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page157_DIY-diy-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Know when to hire a professional.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page158_home-home-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather tools, materials, and any needed instructions.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page158_home-home-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page158_pest_control-pest_control-repair-services.html",
+      "src": "pg0524.jpg",
+      "alt": "Step 5: Monitor and maintain prevention to avoid repeat problems.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page160_pest_control-pest_control-repairs-near-me.html",
+      "src": "pg0390.jpg",
+      "alt": "pest control near-me \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page160_pest_control-pest_control-repairs-near-me.html",
+      "src": "pg0327.jpg",
+      "alt": "Step 1: Identify the pest and the source of attraction or entry.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page160_pest_control-pest_control-repairs-near-me.html",
+      "src": "pg0482.jpg",
+      "alt": "Step 2: Clean up food and moisture, and secure garbage and pantry items.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page160_pest_control-pest_control-repairs-near-me.html",
+      "src": "pg0383.jpg",
+      "alt": "Step 3: Seal entry points and reduce clutter and hiding spots.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page160_pest_control-pest_control-repairs-near-me.html",
+      "src": "pg0369.jpg",
+      "alt": "Step 4: Use safe methods for the pest; call a professional for infestations or structural risks like termites.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page160_pest_control-pest_control-repairs-near-me.html",
+      "src": "pg0489.jpg",
+      "alt": "Step 5: Monitor and maintain prevention to avoid repeat problems.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page161_DIY-diy-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather the right tools, materials, and safety gear.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page161_DIY-diy-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Know when to hire a professional.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page162_dryer-dryer-repair.html",
+      "src": "pg0394.jpg",
+      "alt": "A clothes dryer with the front panel removed and the drum and belt visible",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page162_dryer-dryer-repair.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint filter and check the vent hose and outside hood.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page162_dryer-dryer-repair.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Confirm the breaker is on and the dryer is plugged in.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page162_dryer-dryer-repair.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Run a load with the door closed and listen for the motor and the drum.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page162_dryer-dryer-repair.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Check the error code and the door switch.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page162_dryer-dryer-repair.html",
+      "src": "img-ventilation.jpg",
+      "alt": "Step 7: Replace only the part that tests bad, and fix the airflow that caused the heat problem.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page162_home-home-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather tools, materials, and any needed instructions.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page162_home-home-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page164_dryer-dryer-repair-near-me.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint trap and the vent path; a clogged vent is the top safety concern.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page164_dryer-dryer-repair-near-me.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Check that the dryer heats and that the vent is open and unobstructed.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page164_dryer-dryer-repair-near-me.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Test the heating element and thermal fuse if there is no heat.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page164_dryer-dryer-repair-near-me.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Inspect the drum rollers and belt for wear or noise.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page164_dryer-dryer-repair-near-me.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Replace failed parts or call a technician for gas or complex electrical issues.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page165_DIY-diy-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather the right tools, materials, and safety gear.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page165_DIY-diy-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Know when to hire a professional.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page166_dryer-dryer-repair-tips.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint trap and the vent path; a clogged vent is the top safety concern.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page166_dryer-dryer-repair-tips.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Check that the dryer heats and that the vent is open and unobstructed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page166_dryer-dryer-repair-tips.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Test the heating element and thermal fuse if there is no heat.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page166_dryer-dryer-repair-tips.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Inspect the drum rollers and belt for wear or noise.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page166_dryer-dryer-repair-tips.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Replace failed parts or call a technician for gas or complex electrical issues.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page166_home-home-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather tools, materials, and any needed instructions.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page166_home-home-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page166_home-repair-services-home-repair-services-cities.html",
+      "src": "pg0410.jpg",
+      "alt": "repair service page \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page166_home-repair-services-home-repair-services-cities.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Describe the problem clearly and ask for a diagnosis and estimate.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page166_home-repair-services-home-repair-services-cities.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Compare quotes and understand what is covered.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page166_home-repair-services-home-repair-services-cities.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Confirm parts, labor, and warranty before approving work.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page166_home-repair-services-home-repair-services-cities.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the repair and test the fix before final payment.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page166_watch-watch-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For smart watches, update firmware and sync with the phone before assuming hardware failure.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page167_DIY-diy-cost.html",
+      "src": "pg0413.jpg",
+      "alt": "DIY cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page167_DIY-diy-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather the right tools, materials, and safety gear.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page167_DIY-diy-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Know when to hire a professional.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page168_home-home-repair-cost.html",
+      "src": "pg0416.jpg",
+      "alt": "home repair cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page168_home-home-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather tools, materials, and any needed instructions.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page168_home-home-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page168_watch-watch-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: For quartz, replace the battery and check the seal; a battery that dies fast can indicate a leakage issue.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page168_watch-watch-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For smart watches, update firmware and sync with the phone before assuming hardware failure.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page169_DIY-diy-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather the right tools, materials, and safety gear.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page170_dryer-dryer-repair-checklist.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint trap and the vent path; a clogged vent is the top safety concern.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page170_dryer-dryer-repair-checklist.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Check that the dryer heats and that the vent is open and unobstructed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page170_dryer-dryer-repair-checklist.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Test the heating element and thermal fuse if there is no heat.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page170_dryer-dryer-repair-checklist.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Inspect the drum rollers and belt for wear or noise.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page170_dryer-dryer-repair-checklist.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Replace failed parts or call a technician for gas or complex electrical issues.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page170_home-home-repair-services.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page170_home-repair-services-home-repair-services-nationwide.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Describe the problem clearly and ask for a diagnosis and estimate.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page170_home-repair-services-home-repair-services-nationwide.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Compare quotes and understand what is covered.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page170_home-repair-services-home-repair-services-nationwide.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Confirm parts, labor, and warranty before approving work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page170_home-repair-services-home-repair-services-nationwide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the repair and test the fix before final payment.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page172_dryer-dryer-home-repair.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint trap and the vent path; a clogged vent is the top safety concern.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page172_dryer-dryer-home-repair.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Check that the dryer heats and that the vent is open and unobstructed.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page172_dryer-dryer-home-repair.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Test the heating element and thermal fuse if there is no heat.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page172_dryer-dryer-home-repair.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Inspect the drum rollers and belt for wear or noise.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page172_dryer-dryer-home-repair.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Replace failed parts or call a technician for gas or complex electrical issues.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page172_home-repair-services-home-repair-services-by-city.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Describe the problem clearly and ask for a diagnosis and estimate.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page172_home-repair-services-home-repair-services-by-city.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Compare quotes and understand what is covered.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page172_home-repair-services-home-repair-services-by-city.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Confirm parts, labor, and warranty before approving work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page172_home-repair-services-home-repair-services-by-city.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the repair and test the fix before final payment.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page172_watch-watch-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: For quartz, replace the battery and check the seal; a battery that dies fast can indicate a leakage issue.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page172_watch-watch-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For smart watches, update firmware and sync with the phone before assuming hardware failure.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page173_home-improvement-home-improvement.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Plan the sequence and gather materials and permits if needed.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page173_home-improvement-home-improvement.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Track progress, manage changes, and inspect the result.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page174_dryer-dryer-repair-guide.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint trap and the vent path; a clogged vent is the top safety concern.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page174_dryer-dryer-repair-guide.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Check that the dryer heats and that the vent is open and unobstructed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page174_dryer-dryer-repair-guide.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Test the heating element and thermal fuse if there is no heat.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page174_dryer-dryer-repair-guide.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Inspect the drum rollers and belt for wear or noise.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page174_dryer-dryer-repair-guide.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Replace failed parts or call a technician for gas or complex electrical issues.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page174_home-repair-services-home-repair-services-for-seniors.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Describe the problem clearly and ask for a diagnosis and estimate.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page174_home-repair-services-home-repair-services-for-seniors.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Compare quotes and understand what is covered.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page174_home-repair-services-home-repair-services-for-seniors.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Confirm parts, labor, and warranty before approving work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page174_home-repair-services-home-repair-services-for-seniors.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the repair and test the fix before final payment.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page174_maintenance-maintenance.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Do recurring tasks like filter changes, gutter cleaning, and inspections.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page174_maintenance-maintenance.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Schedule professional checks for systems like HVAC and septic as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page174_watch-watch-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For smart watches, update firmware and sync with the phone before assuming hardware failure.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page176_dryer-dryer-repair-cost.html",
+      "src": "pg0442.jpg",
+      "alt": "dryer cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page176_dryer-dryer-repair-cost.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint trap and the vent path; a clogged vent is the top safety concern.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page176_dryer-dryer-repair-cost.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Check that the dryer heats and that the vent is open and unobstructed.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page176_dryer-dryer-repair-cost.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Test the heating element and thermal fuse if there is no heat.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page176_dryer-dryer-repair-cost.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Inspect the drum rollers and belt for wear or noise.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page176_dryer-dryer-repair-cost.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Replace failed parts or call a technician for gas or complex electrical issues.",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page176_help-help-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the work and confirm follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page176_local-home-repairs-local-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page176_watch-watch-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: For quartz, replace the battery and check the seal; a battery that dies fast can indicate a leakage issue.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page176_watch-watch-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For smart watches, update firmware and sync with the phone before assuming hardware failure.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page178_dryer-dryer-repair-services.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Clean the lint trap and the vent path; a clogged vent is the top safety concern.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page178_dryer-dryer-repair-services.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Check that the dryer heats and that the vent is open and unobstructed.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page178_dryer-dryer-repair-services.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Test the heating element and thermal fuse if there is no heat.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page178_dryer-dryer-repair-services.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Inspect the drum rollers and belt for wear or noise.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page178_dryer-dryer-repair-services.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Replace failed parts or call a technician for gas or complex electrical issues.",
+      "page_topic": "services",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page178_help-help-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Choose the right level of help: a helper, handyman, or licensed professional.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page178_help-help-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the work and confirm follow-up.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page178_local-home-repairs-local-home-repair-near-me.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the work and search for local services with relevant experience.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page178_local-home-repairs-local-home-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page178_watch-watch-repair-cost.html",
+      "src": "pg0454.jpg",
+      "alt": "watch cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page178_watch-watch-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: For quartz, replace the battery and check the seal; a battery that dies fast can indicate a leakage issue.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page178_watch-watch-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For smart watches, update firmware and sync with the phone before assuming hardware failure.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page180_help-help-repairs.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the work and confirm follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page180_local-home-repairs-local-home-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check reviews, licensing, insurance, and references.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page180_local-home-repairs-local-home-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm follow-up.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page180_watch-watch-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: For quartz, replace the battery and check the seal; a battery that dies fast can indicate a leakage issue.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page182_help-help-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Choose the right level of help: a helper, handyman, or licensed professional.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page182_help-help-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the work and confirm follow-up.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page182_refrigerator-refrigerator-repair.html",
+      "src": "pg0509.jpg",
+      "alt": "Step 1: Clean the condenser coils and check the door seals for a good seal.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page182_refrigerator-refrigerator-repair.html",
+      "src": "pg0019.jpg",
+      "alt": "Step 2: Confirm the thermostat settings and check for error codes.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page182_refrigerator-refrigerator-repair.html",
+      "src": "pg0376.jpg",
+      "alt": "Step 4: Check for leaks or frost buildup and address the cause.",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page182_refrigerator-refrigerator-repair.html",
+      "src": "pg0503.jpg",
+      "alt": "Step 5: Call a technician for compressor, refrigerant, or major electrical issues.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page184_local-home-repairs-local-home-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check reviews, licensing, insurance, and references.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page184_local-home-repairs-local-home-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm follow-up.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page184_refrigerator-refrigerator-repair-near-me.html",
+      "src": "pg0019.jpg",
+      "alt": "Step 1: Clean the condenser coils and check the door seals for a good seal.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page184_refrigerator-refrigerator-repair-near-me.html",
+      "src": "pg0348.jpg",
+      "alt": "Step 2: Confirm the thermostat settings and check for error codes.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page184_refrigerator-refrigerator-repair-near-me.html",
+      "src": "pg0519.jpg",
+      "alt": "Step 4: Check for leaks or frost buildup and address the cause.",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page184_refrigerator-refrigerator-repair-near-me.html",
+      "src": "pg0694.jpg",
+      "alt": "Step 5: Call a technician for compressor, refrigerant, or major electrical issues.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page186_help-help-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the work and confirm follow-up.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page186_optical-optical-repair-near-me.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Have frames adjusted by a professional so they fit properly and do not stress the lenses.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page186_optical-optical-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Update your prescription regularly and replace lenses when needed.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page186_refrigerator-refrigerator-repair-tips.html",
+      "src": "pg0327.jpg",
+      "alt": "Step 1: Clean the condenser coils and check the door seals for a good seal.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page186_refrigerator-refrigerator-repair-tips.html",
+      "src": "pg0383.jpg",
+      "alt": "Step 2: Confirm the thermostat settings and check for error codes.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page186_refrigerator-refrigerator-repair-tips.html",
+      "src": "pg0334.jpg",
+      "alt": "Step 4: Check for leaks or frost buildup and address the cause.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page186_refrigerator-refrigerator-repair-tips.html",
+      "src": "pg0390.jpg",
+      "alt": "Step 5: Call a technician for compressor, refrigerant, or major electrical issues.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page188_help-help-repair-cost.html",
+      "src": "pg0485.jpg",
+      "alt": "home help cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page188_help-help-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Choose the right level of help: a helper, handyman, or licensed professional.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page188_help-help-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the work and confirm follow-up.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page188_local-home-repairs-local-home-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check reviews, licensing, insurance, and references.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page188_local-home-repairs-local-home-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm follow-up.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page188_optical-optical-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check screws and hinges and tighten or replace them; a jeweler or optician can help with tight cases.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page188_optical-optical-repair-tips.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Have frames adjusted by a professional so they fit properly and do not stress the lenses.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page188_optical-optical-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Update your prescription regularly and replace lenses when needed.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page188_refrigerator-refrigerator-repairs.html",
+      "src": "pg0489.jpg",
+      "alt": "A refrigerator with the rear panel removed to show the compressor and condenser coils",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page19-bed-bug-bites.html",
+      "src": "pg0467.jpg",
+      "alt": "Step 2: Strip the bed and wash bedding, curtains, and clothing hot, then dry on high heat for at least 30 minutes.",
+      "page_topic": "maintenance",
+      "image_topic": "dry_cleaning"
+    },
+    {
+      "page": "page19-bed-bug-bites.html",
+      "src": "pg0694.jpg",
+      "alt": "Step 3: Vacuum seams, the frame, and the area around the bed; seal the vacuum bag and put it outside.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page19-bed-bug-bites.html",
+      "src": "pg0334.jpg",
+      "alt": "Step 6: Repeat the cleaning and heat cycle every 7\u201310 days to catch newly hatched bugs.",
+      "page_topic": "maintenance",
+      "image_topic": "dry_cleaning"
+    },
+    {
+      "page": "page19-garden-bed.html",
+      "src": "img-wooden-stairs.jpg",
+      "alt": "Step 3: Set the box down, add cardboard on the bottom, and check that water can still drain.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page19-garden-bed.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 5: Plant, then mulch to hold moisture.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page190_help-help-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Choose the right level of help: a helper, handyman, or licensed professional.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page190_local-home-repairs-local-home-repair-cost.html",
+      "src": "pg0493.jpg",
+      "alt": "local home repairs cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page190_local-home-repairs-local-home-repair-cost.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the work and search for local services with relevant experience.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page190_local-home-repairs-local-home-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check reviews, licensing, insurance, and references.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page190_local-home-repairs-local-home-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the finished work and confirm follow-up.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page190_refrigerator-refrigerator-repair-checklist.html",
+      "src": "pg0524.jpg",
+      "alt": "Step 1: Clean the condenser coils and check the door seals for a good seal.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page190_refrigerator-refrigerator-repair-checklist.html",
+      "src": "pg0327.jpg",
+      "alt": "Step 2: Confirm the thermostat settings and check for error codes.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page190_refrigerator-refrigerator-repair-checklist.html",
+      "src": "pg0019.jpg",
+      "alt": "Step 4: Check for leaks or frost buildup and address the cause.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page190_refrigerator-refrigerator-repair-checklist.html",
+      "src": "pg0694.jpg",
+      "alt": "Step 5: Call a technician for compressor, refrigerant, or major electrical issues.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page192_local-home-repairs-local-home-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check reviews, licensing, insurance, and references.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page192_optical-optical-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check screws and hinges and tighten or replace them; a jeweler or optician can help with tight cases.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page192_optical-optical-repair-checklist.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Have frames adjusted by a professional so they fit properly and do not stress the lenses.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page192_optical-optical-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Update your prescription regularly and replace lenses when needed.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page194_fix-fix-repair.html",
+      "src": "pg0505.jpg",
+      "alt": "A homeowner comparing a toolbox, a stud finder, and a pipe wrench in a clean garage workshop",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page194_fix-fix-repair.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off the right breaker, valve, or gas supply, and label it so someone does not turn it back on.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page194_fix-fix-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Set a time limit. If the job passes your first serious attempt, stop and reassess.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page194_optical-optical-home-repair.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Have frames adjusted by a professional so they fit properly and do not stress the lenses.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page194_optical-optical-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Update your prescription regularly and replace lenses when needed.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page196_fix-fix-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a professional for major, dangerous, or specialized work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page196_optical-optical-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check screws and hinges and tighten or replace them; a jeweler or optician can help with tight cases.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page196_optical-optical-repair-guide.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Have frames adjusted by a professional so they fit properly and do not stress the lenses.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page196_optical-optical-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Update your prescription regularly and replace lenses when needed.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page196_refrigerator-refrigerator-repair-cost.html",
+      "src": "pg0514.jpg",
+      "alt": "refrigerator cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page196_refrigerator-refrigerator-repair-cost.html",
+      "src": "pg0496.jpg",
+      "alt": "Step 1: Clean the condenser coils and check the door seals for a good seal.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page196_refrigerator-refrigerator-repair-cost.html",
+      "src": "pg0467.jpg",
+      "alt": "Step 2: Confirm the thermostat settings and check for error codes.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page196_refrigerator-refrigerator-repair-cost.html",
+      "src": "pg0376.jpg",
+      "alt": "Step 4: Check for leaks or frost buildup and address the cause.",
+      "page_topic": "generic",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page196_refrigerator-refrigerator-repair-cost.html",
+      "src": "pg0503.jpg",
+      "alt": "Step 5: Call a technician for compressor, refrigerant, or major electrical issues.",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page198_fix-fix-repair-tips.html",
+      "src": "pg0516.jpg",
+      "alt": "fix tips \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page198_fix-fix-repair-tips.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify the problem and where it is happening.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page198_fix-fix-repair-tips.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Gather the right tools and materials before starting.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page198_fix-fix-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a professional for major, dangerous, or specialized work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page198_optical-optical-repair-cost.html",
+      "src": "pg0518.jpg",
+      "alt": "optical cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page198_optical-optical-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check screws and hinges and tighten or replace them; a jeweler or optician can help with tight cases.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page198_optical-optical-repair-cost.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Have frames adjusted by a professional so they fit properly and do not stress the lenses.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page198_optical-optical-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Update your prescription regularly and replace lenses when needed.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page198_refrigerator-refrigerator-repair-services.html",
+      "src": "pg0694.jpg",
+      "alt": "Step 1: Clean the condenser coils and check the door seals for a good seal.",
+      "page_topic": "services",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page198_refrigerator-refrigerator-repair-services.html",
+      "src": "pg0348.jpg",
+      "alt": "Step 2: Confirm the thermostat settings and check for error codes.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page198_refrigerator-refrigerator-repair-services.html",
+      "src": "pg0390.jpg",
+      "alt": "Step 4: Check for leaks or frost buildup and address the cause.",
+      "page_topic": "services",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page198_refrigerator-refrigerator-repair-services.html",
+      "src": "pg0362.jpg",
+      "alt": "Step 5: Call a technician for compressor, refrigerant, or major electrical issues.",
+      "page_topic": "services",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page20-toddler-bed.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Assemble the rail or panel exactly to the kit instructions.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page20-toddler-bed.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Set the mattress at the lowest height the frame allows.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page20-toddler-bed.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Add a guardrail on the side that faces open floor if the kit calls for one.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page200_fix-fix-repairs.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a professional for major, dangerous, or specialized work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page200_optical-optical-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check screws and hinges and tighten or replace them; a jeweler or optician can help with tight cases.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page200_optical-optical-repair-services.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Have frames adjusted by a professional so they fit properly and do not stress the lenses.",
+      "page_topic": "services",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page202_fix-fix-repair-checklist.html",
+      "src": "pg0526.jpg",
+      "alt": "fix checklist \u2014 Knox Demand home guide",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page202_fix-fix-repair-checklist.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify the problem and where it is happening.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page202_fix-fix-repair-checklist.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Gather the right tools and materials before starting.",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page202_fix-fix-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a professional for major, dangerous, or specialized work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page202_oven-oven-repair.html",
+      "src": "pg0529.jpg",
+      "alt": "A self-cleaning oven with the door open and the interior heating elements visible",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page204_oven-oven-repair-near-me.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Check the thermostat, sensor, and control settings; replace faulty parts as needed.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page204_oven-oven-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: If the problem involves wiring, a control board, or safety features, stop and call a pro.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page206_fix-fix-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a professional for major, dangerous, or specialized work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page206_jewelry-jewelry-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Polish and clean gently and store pieces separately to avoid scratches.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page206_oven-oven-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the heating element for continuity; a blown element usually needs replacement.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page206_oven-oven-repair-tips.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Check the thermostat, sensor, and control settings; replace faulty parts as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page206_oven-oven-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: If the problem involves wiring, a control board, or safety features, stop and call a pro.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page208_fix-fix-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a professional for major, dangerous, or specialized work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page208_jewelry-jewelry-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Have loose prongs checked so stones do not fall out.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page208_jewelry-jewelry-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Polish and clean gently and store pieces separately to avoid scratches.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page208_oven-oven-repairs.html",
+      "src": "pg0544.jpg",
+      "alt": "A freestanding oven with the door open and a baking tray inside",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page21-mattress.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Measure doorways, stairs, and hallways.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page21-mattress.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Buy from a retailer with a clear return policy.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page210_fix-fix-repair-services.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a professional for major, dangerous, or specialized work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page210_oven-oven-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the heating element for continuity; a blown element usually needs replacement.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page210_oven-oven-repair-checklist.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Check the thermostat, sensor, and control settings; replace faulty parts as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page210_oven-oven-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: If the problem involves wiring, a control board, or safety features, stop and call a pro.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page212_jewelry-jewelry-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Have loose prongs checked so stones do not fall out.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page212_jewelry-jewelry-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Polish and clean gently and store pieces separately to avoid scratches.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page212_oven-oven-home-repair.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Check the thermostat, sensor, and control settings; replace faulty parts as needed.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page212_oven-oven-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: If the problem involves wiring, a control board, or safety features, stop and call a pro.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page214_DIY-diy.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather the right tools, materials, and safety gear.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page214_DIY-diy.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Know when to hire a professional.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page214_jewelry-jewelry-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Polish and clean gently and store pieces separately to avoid scratches.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page214_oven-oven-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the heating element for continuity; a blown element usually needs replacement.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page214_oven-oven-repair-guide.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Check the thermostat, sensor, and control settings; replace faulty parts as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page214_oven-oven-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: If the problem involves wiring, a control board, or safety features, stop and call a pro.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page216_jewelry-jewelry-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Have loose prongs checked so stones do not fall out.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page216_jewelry-jewelry-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Polish and clean gently and store pieces separately to avoid scratches.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page216_oven-oven-repair-cost.html",
+      "src": "pg0560.jpg",
+      "alt": "oven cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page216_oven-oven-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the heating element for continuity; a blown element usually needs replacement.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page216_oven-oven-repair-cost.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Check the thermostat, sensor, and control settings; replace faulty parts as needed.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page216_oven-oven-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: If the problem involves wiring, a control board, or safety features, stop and call a pro.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page218_jewelry-jewelry-repair-cost.html",
+      "src": "pg0562.jpg",
+      "alt": "jewelry cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page218_jewelry-jewelry-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Have loose prongs checked so stones do not fall out.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page218_jewelry-jewelry-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Polish and clean gently and store pieces separately to avoid scratches.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page218_oven-oven-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the heating element for continuity; a blown element usually needs replacement.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page218_oven-oven-repair-services.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Check the thermostat, sensor, and control settings; replace faulty parts as needed.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page220_jewelry-jewelry-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Have loose prongs checked so stones do not fall out.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page226_electronics-electronics-repair-near-me.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Clean vents and dust to prevent overheating.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page226_electronics-electronics-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For internal repairs or complex issues, use a qualified technician.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page228_electronics-electronics-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check cables, power, and connections; replace damaged cables.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page228_electronics-electronics-repair-tips.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Clean vents and dust to prevent overheating.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page228_electronics-electronics-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For internal repairs or complex issues, use a qualified technician.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page230_electronics-electronics-repairs.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Clean vents and dust to prevent overheating.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page230_electronics-electronics-repairs.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For internal repairs or complex issues, use a qualified technician.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page232_electronics-electronics-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check cables, power, and connections; replace damaged cables.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page232_electronics-electronics-repair-checklist.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Clean vents and dust to prevent overheating.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page232_electronics-electronics-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For internal repairs or complex issues, use a qualified technician.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page236_electronics-electronics-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check cables, power, and connections; replace damaged cables.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page236_electronics-electronics-repair-guide.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Clean vents and dust to prevent overheating.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page236_electronics-electronics-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For internal repairs or complex issues, use a qualified technician.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page238_electronics-electronics-repair-cost.html",
+      "src": "pg0591.jpg",
+      "alt": "electronics cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page238_electronics-electronics-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check cables, power, and connections; replace damaged cables.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page238_electronics-electronics-repair-cost.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Clean vents and dust to prevent overheating.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page238_electronics-electronics-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For internal repairs or complex issues, use a qualified technician.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page240_electronics-electronics-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check cables, power, and connections; replace damaged cables.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page240_electronics-electronics-repair-services.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Clean vents and dust to prevent overheating.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page244_computer-computer-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Open the case only if the design allows it and the warranty is not a concern.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page244_computer-computer-repair.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clean the vents and fans, and check that the CPU fan spins when the machine is on.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page244_computer-computer-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: If the drive is failing and you have the data, install a new drive and clone or reinstall the system.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page246_computer-computer-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Back up important data before any hardware work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page248_computer-computer-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Listen for clicking or fan noise and check for overheating; clean vents and consider a fan or thermal paste serv",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page248_computer-computer-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Back up important data before any hardware work.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page250_computer-computer-repairs.html",
+      "src": "pg0609.jpg",
+      "alt": "A desktop computer tower with the side panel open and a cable visible",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page252_computer-computer-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Listen for clicking or fan noise and check for overheating; clean vents and consider a fan or thermal paste serv",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page252_computer-computer-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Back up important data before any hardware work.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page254_computer-computer-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Back up important data before any hardware work.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page256_computer-computer-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Listen for clicking or fan noise and check for overheating; clean vents and consider a fan or thermal paste serv",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page256_computer-computer-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Back up important data before any hardware work.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page258_computer-computer-repair-cost.html",
+      "src": "pg0619.jpg",
+      "alt": "computer cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page258_computer-computer-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Listen for clicking or fan noise and check for overheating; clean vents and consider a fan or thermal paste serv",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page258_computer-computer-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Back up important data before any hardware work.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page25_hvac-boiler-repair.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Look for visible leaks around fittings and the pressure relief valve.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page25_hvac-boiler-repair.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Listen for pumping or knocking noise and note whether the boiler is firing.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page25_hvac-boiler-repair.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Check the thermostat and power to the boiler.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page25_hvac-boiler-repair.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: If pressure is low, keep leaking, or there is an ignition or combustion issue, call a technician.",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page260_computer-computer-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Listen for clicking or fan noise and check for overheating; clean vents and consider a fan or thermal paste serv",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page266_mobile-mobile-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: After repair, test charging, calling, camera, and touch before leaving.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page268_mobile-mobile-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Back up data and note the device model so parts match.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page268_mobile-mobile-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: After repair, test charging, calling, camera, and touch before leaving.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page272_mobile-mobile-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Back up data and note the device model so parts match.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page272_mobile-mobile-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: After repair, test charging, calling, camera, and touch before leaving.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page274_mobile-mobile-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: After repair, test charging, calling, camera, and touch before leaving.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page276_carpet-carpet-repair-cost.html",
+      "src": "pg0637.jpg",
+      "alt": "carpet cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page276_mobile-mobile-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Back up data and note the device model so parts match.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page276_mobile-mobile-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: After repair, test charging, calling, camera, and touch before leaving.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page278_mobile-mobile-repair-cost.html",
+      "src": "pg0640.jpg",
+      "alt": "mobile cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page278_mobile-mobile-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Back up data and note the device model so parts match.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page278_mobile-mobile-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: After repair, test charging, calling, camera, and touch before leaving.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page27_hvac-boiler-repair.html",
+      "src": "img-boiler.jpg",
+      "alt": "A commercial-style boiler unit in a utility closet with pipes running to the radiators",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page280_mobile-mobile-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Back up data and note the device model so parts match.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page282_flooring-flooring-repair.html",
+      "src": "pg0643.jpg",
+      "alt": "A plank wood floor with a small lifted board near a doorway",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page286_phone-phone-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Install a case and screen protector to prevent repeat damage.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page288_phone-phone-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the specific problem: charge with different cables and ports, check battery health, and confirm water expos",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page288_phone-phone-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Install a case and screen protector to prevent repeat damage.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page292_phone-phone-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the specific problem: charge with different cables and ports, check battery health, and confirm water expos",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page292_phone-phone-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Install a case and screen protector to prevent repeat damage.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page294_phone-phone-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Install a case and screen protector to prevent repeat damage.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page296_flooring-flooring-repair-cost.html",
+      "src": "pg0657.jpg",
+      "alt": "flooring cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page296_phone-phone-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the specific problem: charge with different cables and ports, check battery health, and confirm water expos",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page296_phone-phone-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Install a case and screen protector to prevent repeat damage.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page298_phone-phone-repair-cost.html",
+      "src": "pg0660.jpg",
+      "alt": "phone cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page298_phone-phone-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the specific problem: charge with different cables and ports, check battery health, and confirm water expos",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page298_phone-phone-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Install a case and screen protector to prevent repeat damage.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page300_phone-phone-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Test the specific problem: charge with different cables and ports, check battery health, and confirm water expos",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page304_camera-camera-repair.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Confirm the light and the outlet or battery.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page304_camera-camera-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Reboot the camera, then the router, then the app.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page304_camera-camera-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Try a known-good adapter or cable.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page304_chimney-chimney-repair-near-me.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Look inside the firebox with a flashlight to spot a nest, heavy buildup, or a cracked liner.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page304_chimney-chimney-repair-near-me.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 2: Check the chimney cap for rust, damage, or a missing mesh screen.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page304_chimney-chimney-repair-near-me.html",
+      "src": "img-window.jpg",
+      "alt": "Step 3: Watch for water stains on the ceiling or walls near the chimney, which point to a leak or flashing issue.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page306_camera-camera-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Reboot the camera and update firmware if available.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page306_chimney-chimney-repair-tips.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Look inside the firebox with a flashlight to spot a nest, heavy buildup, or a cracked liner.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page306_chimney-chimney-repair-tips.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 2: Check the chimney cap for rust, damage, or a missing mesh screen.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page306_chimney-chimney-repair-tips.html",
+      "src": "img-window.jpg",
+      "alt": "Step 3: Watch for water stains on the ceiling or walls near the chimney, which point to a leak or flashing issue.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page308_camera-camera-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Confirm the camera is online by checking the app or recorder status.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page308_camera-camera-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Reboot the camera and update firmware if available.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page310_camera-camera-repairs.html",
+      "src": "pg0671.jpg",
+      "alt": "An outdoor security camera mounted under the eave with its lens facing a driveway",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page310_chimney-chimney-repair-checklist.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Look inside the firebox with a flashlight to spot a nest, heavy buildup, or a cracked liner.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page310_chimney-chimney-repair-checklist.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 2: Check the chimney cap for rust, damage, or a missing mesh screen.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page310_chimney-chimney-repair-checklist.html",
+      "src": "img-window.jpg",
+      "alt": "Step 3: Watch for water stains on the ceiling or walls near the chimney, which point to a leak or flashing issue.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page312_camera-camera-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Confirm the camera is online by checking the app or recorder status.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page312_camera-camera-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Reboot the camera and update firmware if available.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page312_chimney-chimney-home-repair.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Look inside the firebox with a flashlight to spot a nest, heavy buildup, or a cracked liner.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page312_chimney-chimney-home-repair.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 2: Check the chimney cap for rust, damage, or a missing mesh screen.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page312_chimney-chimney-home-repair.html",
+      "src": "img-window.jpg",
+      "alt": "Step 3: Watch for water stains on the ceiling or walls near the chimney, which point to a leak or flashing issue.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page314_camera-camera-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Reboot the camera and update firmware if available.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page314_chimney-chimney-repair-guide.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Look inside the firebox with a flashlight to spot a nest, heavy buildup, or a cracked liner.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page314_chimney-chimney-repair-guide.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 2: Check the chimney cap for rust, damage, or a missing mesh screen.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page314_chimney-chimney-repair-guide.html",
+      "src": "img-window.jpg",
+      "alt": "Step 3: Watch for water stains on the ceiling or walls near the chimney, which point to a leak or flashing issue.",
+      "page_topic": "maintenance",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page316_camera-camera-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Confirm the camera is online by checking the app or recorder status.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page316_camera-camera-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Reboot the camera and update firmware if available.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page316_chimney-chimney-repair-cost.html",
+      "src": "pg0678.jpg",
+      "alt": "chimney cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page316_chimney-chimney-repair-cost.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Look inside the firebox with a flashlight to spot a nest, heavy buildup, or a cracked liner.",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page316_chimney-chimney-repair-cost.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 2: Check the chimney cap for rust, damage, or a missing mesh screen.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page316_chimney-chimney-repair-cost.html",
+      "src": "img-window.jpg",
+      "alt": "Step 3: Watch for water stains on the ceiling or walls near the chimney, which point to a leak or flashing issue.",
+      "page_topic": "generic",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page318_camera-camera-repair-cost.html",
+      "src": "pg0679.jpg",
+      "alt": "camera cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page318_camera-camera-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Confirm the camera is online by checking the app or recorder status.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page318_camera-camera-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Reboot the camera and update firmware if available.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page318_chimney-chimney-repair-services.html",
+      "src": "img-chimney.jpg",
+      "alt": "Step 1: Look inside the firebox with a flashlight to spot a nest, heavy buildup, or a cracked liner.",
+      "page_topic": "services",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page318_chimney-chimney-repair-services.html",
+      "src": "img-siding.jpg",
+      "alt": "Step 2: Check the chimney cap for rust, damage, or a missing mesh screen.",
+      "page_topic": "services",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page318_chimney-chimney-repair-services.html",
+      "src": "img-window.jpg",
+      "alt": "Step 3: Watch for water stains on the ceiling or walls near the chimney, which point to a leak or flashing issue.",
+      "page_topic": "services",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page320_camera-camera-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Confirm the camera is online by checking the app or recorder status.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page322_garbage-garbage-repair.html",
+      "src": "pg0684.jpg",
+      "alt": "An under-sink garbage disposal with the mounting ring and drain pipes exposed",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page324_garbage-garbage-repair-near-me.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off power at the breaker and check the reset button for a jammed unit.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page324_garbage-garbage-repair-near-me.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clear drain issues if the disposal backs up.",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page324_garbage-garbage-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Replace the unit if it is old, repeatedly failing, or leaking from the housing.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page326_garbage-garbage-repair-tips.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off power at the breaker and check the reset button for a jammed unit.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page326_garbage-garbage-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Free the jam from the bottom with an Allen key or wrench, then test.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page326_garbage-garbage-repair-tips.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clear drain issues if the disposal backs up.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page326_garbage-garbage-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Replace the unit if it is old, repeatedly failing, or leaking from the housing.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page330_garbage-garbage-repair-checklist.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off power at the breaker and check the reset button for a jammed unit.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page330_garbage-garbage-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Free the jam from the bottom with an Allen key or wrench, then test.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page330_garbage-garbage-repair-checklist.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clear drain issues if the disposal backs up.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page330_garbage-garbage-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Replace the unit if it is old, repeatedly failing, or leaking from the housing.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page332_garbage-garbage-home-repair.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off power at the breaker and check the reset button for a jammed unit.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page332_garbage-garbage-home-repair.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clear drain issues if the disposal backs up.",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page332_garbage-garbage-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Replace the unit if it is old, repeatedly failing, or leaking from the housing.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page334_garbage-garbage-repair-guide.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off power at the breaker and check the reset button for a jammed unit.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page334_garbage-garbage-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Free the jam from the bottom with an Allen key or wrench, then test.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page334_garbage-garbage-repair-guide.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clear drain issues if the disposal backs up.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page334_garbage-garbage-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Replace the unit if it is old, repeatedly failing, or leaking from the housing.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page336_garbage-garbage-repair-cost.html",
+      "src": "pg0691.jpg",
+      "alt": "garbage cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page336_garbage-garbage-repair-cost.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off power at the breaker and check the reset button for a jammed unit.",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page336_garbage-garbage-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Free the jam from the bottom with an Allen key or wrench, then test.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page336_garbage-garbage-repair-cost.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clear drain issues if the disposal backs up.",
+      "page_topic": "generic",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page336_garbage-garbage-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Replace the unit if it is old, repeatedly failing, or leaking from the housing.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page338_garbage-garbage-repair-services.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Turn off power at the breaker and check the reset button for a jammed unit.",
+      "page_topic": "services",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page338_garbage-garbage-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Free the jam from the bottom with an Allen key or wrench, then test.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page338_garbage-garbage-repair-services.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Clear drain issues if the disposal backs up.",
+      "page_topic": "services",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page34_fireplace-fireplace-repair.html",
+      "src": "pg0029.jpg",
+      "alt": "A wood fireplace with a stone surround and a open hearth",
+      "page_topic": "handyman",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page36_fireplace-fireplace-repair-near-me.html",
+      "src": "img-security-camera.jpg",
+      "alt": "Step 1: Confirm the flue is open and the damper is working before lighting anything.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page38_fireplace-fireplace-repair-tips.html",
+      "src": "img-security-camera.jpg",
+      "alt": "Step 1: Confirm the flue is open and the damper is working before lighting anything.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page40_hvac-ac-repair.html",
+      "src": "pg0038.jpg",
+      "alt": "An outdoor air conditioning unit with a clean condenser coil and clear airflow around the fan",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page41_hvac-heat-recovery-ventilator.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Find the unit and read the maintenance label or manual.",
+      "page_topic": "hvac",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page42_fireplace-fireplace-repair-checklist.html",
+      "src": "img-security-camera.jpg",
+      "alt": "Step 1: Confirm the flue is open and the damper is working before lighting anything.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page42_hvac-hvac-maintenance.html",
+      "src": "img-heat-pump.jpg",
+      "alt": "Step 5: Keep records of maintenance and repairs.",
+      "page_topic": "hvac",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page43_hvac-boiler-repair.html",
+      "src": "pg0043.jpg",
+      "alt": "A gas boiler in a utility closet with its front panel open and a pressure gauge visible",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page44_fireplace-fireplace-home-repair.html",
+      "src": "img-security-camera.jpg",
+      "alt": "Step 1: Confirm the flue is open and the damper is working before lighting anything.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page46_fireplace-fireplace-repair-guide.html",
+      "src": "img-security-camera.jpg",
+      "alt": "Step 1: Confirm the flue is open and the damper is working before lighting anything.",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page48_fireplace-fireplace-repair-cost.html",
+      "src": "pg0050.jpg",
+      "alt": "fireplace cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page48_fireplace-fireplace-repair-cost.html",
+      "src": "img-security-camera.jpg",
+      "alt": "Step 1: Confirm the flue is open and the damper is working before lighting anything.",
+      "page_topic": "generic",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page50_fireplace-fireplace-repair-services.html",
+      "src": "img-security-camera.jpg",
+      "alt": "Step 1: Confirm the flue is open and the damper is working before lighting anything.",
+      "page_topic": "services",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page54_hvac-heat-recovery-ventilator.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Turn the unit off at the breaker or the control panel, following the manual.",
+      "page_topic": "hvac",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page56_pool-pool-repair-near-me.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify whether the issue is a leak, equipment failure, or water chemistry problem.",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page56_pool-pool-repair-near-me.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Service or replace the pump, filter, or heater as needed.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page56_pool-pool-repair-near-me.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Balance water chemistry and clean the filter to clear cloudiness.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page56_pool-pool-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a specialist for structural or major equipment leaks.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page57_service-plumbing-service-tips.html",
+      "src": "pg0067.jpg",
+      "alt": "plumbing tips \u2014 Knox Demand home guide",
+      "page_topic": "plumbing",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page58_pool-pool-repair-tips.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify whether the issue is a leak, equipment failure, or water chemistry problem.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page58_pool-pool-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check for leaks by observing water loss and using a leak detection method.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page58_pool-pool-repair-tips.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Service or replace the pump, filter, or heater as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page58_pool-pool-repair-tips.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Balance water chemistry and clean the filter to clear cloudiness.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page58_pool-pool-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a specialist for structural or major equipment leaks.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page60_hvac-security-system.html",
+      "src": "pg0072.jpg",
+      "alt": "Home security system keypad and control panel",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page60_hvac-security-system.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Replace the battery in the sensor named in the fault.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page60_hvac-security-system.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Clean and realign motion detectors; keep them away from heaters, vents, and direct sun.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page60_hvac-security-system.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Check Wi\u2011Fi or cellular signal at the panel and restart the keypad if the manual allows.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page60_hvac-security-system.html",
+      "src": "img-garage-heater.jpg",
+      "alt": "Step 6: Call the installer if the same zone keeps faulting or the panel will not communicate.",
+      "page_topic": "handyman",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page61_service-plumbing-service-checklist.html",
+      "src": "pg0075.jpg",
+      "alt": "plumbing checklist \u2014 Knox Demand home guide",
+      "page_topic": "plumbing",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page62_pool-pool-repair-checklist.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify whether the issue is a leak, equipment failure, or water chemistry problem.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page62_pool-pool-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check for leaks by observing water loss and using a leak detection method.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page62_pool-pool-repair-checklist.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Service or replace the pump, filter, or heater as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page62_pool-pool-repair-checklist.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Balance water chemistry and clean the filter to clear cloudiness.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page62_pool-pool-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a specialist for structural or major equipment leaks.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page64_clothing-clothing-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Sew on a button or repair a tear with the right stitch and thread.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page64_clothing-clothing-repair.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Reinforce or reseam loose seams to prevent further damage.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page64_clothing-clothing-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair and replacement based on extent and garment value.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page64_lighting-lighting-repair-near-me.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 3: Check connections and tighten or replace loose or damaged parts.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page64_pool-pool-home-repair.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify whether the issue is a leak, equipment failure, or water chemistry problem.",
+      "page_topic": "handyman",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page64_pool-pool-home-repair.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Service or replace the pump, filter, or heater as needed.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page64_pool-pool-home-repair.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Balance water chemistry and clean the filter to clear cloudiness.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page64_pool-pool-home-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a specialist for structural or major equipment leaks.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page66_clothing-clothing-repair-near-me.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Sew on a button or repair a tear with the right stitch and thread.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page66_clothing-clothing-repair-near-me.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Reinforce or reseam loose seams to prevent further damage.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page66_clothing-clothing-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair and replacement based on extent and garment value.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page66_lighting-lighting-repair-tips.html",
+      "src": "pg0090.jpg",
+      "alt": "lighting tips \u2014 Knox Demand home guide",
+      "page_topic": "electrical",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page66_lighting-lighting-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 3: Check connections and tighten or replace loose or damaged parts.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page66_pool-pool-repair-guide.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify whether the issue is a leak, equipment failure, or water chemistry problem.",
+      "page_topic": "maintenance",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page66_pool-pool-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check for leaks by observing water loss and using a leak detection method.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page66_pool-pool-repair-guide.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Service or replace the pump, filter, or heater as needed.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page66_pool-pool-repair-guide.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Balance water chemistry and clean the filter to clear cloudiness.",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page66_pool-pool-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a specialist for structural or major equipment leaks.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page66_windows-windows-repair-tips.html",
+      "src": "pg0092.jpg",
+      "alt": "windows tips \u2014 Knox Demand home guide",
+      "page_topic": "siding",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page67_hvac-energy-repair.html",
+      "src": "img-air-conditioner.jpg",
+      "alt": "Step 1: Seal obvious air leaks around doors, windows, and penetrations.",
+      "page_topic": "handyman",
+      "image_topic": "siding"
+    },
+    {
+      "page": "page67_hvac-energy-repair.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Maintain HVAC with clean filters and regular service.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page67_hvac-energy-repair.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Insulate key areas like the attic where appropriate.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page67_hvac-energy-repair.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Use efficient lighting and appliances and adjust habits like thermostat settings.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page68_clothing-clothing-repair-tips.html",
+      "src": "pg0095.jpg",
+      "alt": "clothing tips \u2014 Knox Demand home guide",
+      "page_topic": "dry_cleaning",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page68_clothing-clothing-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Sew on a button or repair a tear with the right stitch and thread.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page68_clothing-clothing-repair-tips.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Reinforce or reseam loose seams to prevent further damage.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page68_clothing-clothing-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair and replacement based on extent and garment value.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page68_pool-pool-repair-cost.html",
+      "src": "pg0097.jpg",
+      "alt": "pool cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page68_pool-pool-repair-cost.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify whether the issue is a leak, equipment failure, or water chemistry problem.",
+      "page_topic": "generic",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page68_pool-pool-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check for leaks by observing water loss and using a leak detection method.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page68_pool-pool-repair-cost.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Service or replace the pump, filter, or heater as needed.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page68_pool-pool-repair-cost.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Balance water chemistry and clean the filter to clear cloudiness.",
+      "page_topic": "generic",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page68_pool-pool-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a specialist for structural or major equipment leaks.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page69_hvac-insulation-repair.html",
+      "src": "img-air-filter.jpg",
+      "alt": "Step 2: Seal air leaks around penetrations and openings with appropriate materials.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page69_hvac-insulation-repair.html",
+      "src": "img-furnace.jpg",
+      "alt": "Step 3: Top up or replace settled or damaged insulation to the recommended level.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page69_hvac-insulation-repair.html",
+      "src": "img-thermostat.jpg",
+      "alt": "Step 4: Address moisture or pest damage before adding new insulation.",
+      "page_topic": "handyman",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page70_lighting-lighting-repair-checklist.html",
+      "src": "pg0102.jpg",
+      "alt": "lighting checklist \u2014 Knox Demand home guide",
+      "page_topic": "electrical",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page70_lighting-lighting-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 3: Check connections and tighten or replace loose or damaged parts.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page70_pool-pool-repair-services.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Identify whether the issue is a leak, equipment failure, or water chemistry problem.",
+      "page_topic": "services",
+      "image_topic": "plumbing"
+    },
+    {
+      "page": "page70_pool-pool-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check for leaks by observing water loss and using a leak detection method.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page70_pool-pool-repair-services.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Service or replace the pump, filter, or heater as needed.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page70_pool-pool-repair-services.html",
+      "src": "img-home-improvement.jpg",
+      "alt": "Step 4: Balance water chemistry and clean the filter to clear cloudiness.",
+      "page_topic": "services",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page70_windows-windows-repair-checklist.html",
+      "src": "pg0104.jpg",
+      "alt": "windows checklist \u2014 Knox Demand home guide",
+      "page_topic": "siding",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page72_clothing-clothing-repair-checklist.html",
+      "src": "pg0106.jpg",
+      "alt": "clothing checklist \u2014 Knox Demand home guide",
+      "page_topic": "dry_cleaning",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page72_clothing-clothing-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Sew on a button or repair a tear with the right stitch and thread.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page72_clothing-clothing-repair-checklist.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Reinforce or reseam loose seams to prevent further damage.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page72_clothing-clothing-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair and replacement based on extent and garment value.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page72_lighting-lighting-home-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 3: Check connections and tighten or replace loose or damaged parts.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page73_contractor-contractor.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the project scope and get multiple quotes from qualified contractors.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page73_contractor-contractor.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page73_contractor-contractor.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect progress and final work, and confirm payment terms.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page74_lighting-lighting-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 3: Check connections and tighten or replace loose or damaged parts.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page75_contractor-contractor-near-me.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page76_lighting-lighting-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 3: Check connections and tighten or replace loose or damaged parts.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page76_walking-walking-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Address structural issues with a professional if needed.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page77_contractor-contractor-tips.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the project scope and get multiple quotes from qualified contractors.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page77_contractor-contractor-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page77_contractor-contractor-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect progress and final work, and confirm payment terms.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page78_clothing-clothing-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Sew on a button or repair a tear with the right stitch and thread.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page78_clothing-clothing-repair-cost.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Reinforce or reseam loose seams to prevent further damage.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page78_clothing-clothing-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair and replacement based on extent and garment value.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page78_lighting-lighting-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 3: Check connections and tighten or replace loose or damaged parts.",
+      "page_topic": "electrical",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page78_walking-walking-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Improve lighting on stairs and walkways.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page78_walking-walking-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Address structural issues with a professional if needed.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page80_clothing-clothing-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Sew on a button or repair a tear with the right stitch and thread.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page80_clothing-clothing-repair-services.html",
+      "src": "img-home-repair.jpg",
+      "alt": "Step 3: Reinforce or reseam loose seams to prevent further damage.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page80_clothing-clothing-repair-services.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Decide between repair and replacement based on extent and garment value.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page80_walking-walking-repairs.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Address structural issues with a professional if needed.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page81_contractor-contractor-checklist.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the project scope and get multiple quotes from qualified contractors.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page81_contractor-contractor-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page81_contractor-contractor-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect progress and final work, and confirm payment terms.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page82_appliances-appliance-repair.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a technician for complex, electrical, or warranty-covered issues.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page82_walking-walking-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Improve lighting on stairs and walkways.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page82_walking-walking-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Address structural issues with a professional if needed.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page84_appliances-appliance-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a technician for complex, electrical, or warranty-covered issues.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page84_fabric-fabric-repair.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair tears and seams with appropriate stitching or fabric glue for minor fixes.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page85_contractor-contractor-guide.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Define the project scope and get multiple quotes from qualified contractors.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page85_contractor-contractor-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page85_contractor-contractor-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect progress and final work, and confirm payment terms.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page86_appliances-appliance-repair-tips.html",
+      "src": "pg0141.jpg",
+      "alt": "An open refrigerator with a technician checking the thermostat",
+      "page_topic": "maintenance",
+      "image_topic": "hvac"
+    },
+    {
+      "page": "page86_doors-doors-repair-tips.html",
+      "src": "pg0142.jpg",
+      "alt": "doors tips \u2014 Knox Demand home guide",
+      "page_topic": "siding",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page86_fabric-fabric-repair-near-me.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Repair tears and seams with appropriate stitching or fabric glue for minor fixes.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page86_fabric-fabric-repair-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: For valuable or complex fabric, consult a professional.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page86_walking-walking-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Improve lighting on stairs and walkways.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page86_walking-walking-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Address structural issues with a professional if needed.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page87_contractor-contractor-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page88_walking-walking-repair-cost.html",
+      "src": "pg0149.jpg",
+      "alt": "walking cost \u2014 Knox Demand home guide",
+      "page_topic": "generic",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page88_walking-walking-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Improve lighting on stairs and walkways.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page88_walking-walking-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Address structural issues with a professional if needed.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page89_contractor-contractor-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Verify licensing, insurance, and references; review contracts carefully.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page90_appliances-appliance-repair-checklist.html",
+      "src": "pg0151.jpg",
+      "alt": "A homeowner checking an appliance control panel before calling a repair technician",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page90_appliances-appliance-repair-checklist.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Model and serial number. Look on a plate inside the door, on the back, or behind a panel. Photograph the plate r",
+      "page_topic": "maintenance",
+      "image_topic": "electrical"
+    },
+    {
+      "page": "page90_appliances-appliance-repair-checklist.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: The symptom in one sentence, plus when it started and what changed. &quot;The washer fills, then stops mid-cycle",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page90_appliances-appliance-repair-checklist.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: What you have already tried, so nobody bills you to rediscover it.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page90_doors-doors-repair-checklist.html",
+      "src": "pg0152.jpg",
+      "alt": "doors checklist \u2014 Knox Demand home guide",
+      "page_topic": "siding",
+      "image_topic": "maintenance"
+    },
+    {
+      "page": "page90_walking-walking-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Improve lighting on stairs and walkways.",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page93_repair-service-repair-service.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the repair and test the fix before final payment.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page94_appliances-appliance-repair-guide.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Check power, water, and basic connections as applicable.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page94_appliances-appliance-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Call a technician for complex, electrical, or warranty-covered issues.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    },
+    {
+      "page": "page95_repair-service-repair-service-near-me.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Inspect the repair and test the fix before final payment.",
+      "page_topic": "handyman",
+      "image_topic": "services"
+    },
+    {
+      "page": "page96_appliances-appliance-repair-cost.html",
+      "src": "img-diy-tools.jpg",
+      "alt": "Step 1: Send the same written scope to each provider: symptom, model, age, and what you already tested.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page96_appliances-appliance-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Ask for parts and labor separated, plus the warranty in writing.",
+      "page_topic": "generic",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page96_appliances-appliance-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Ask what happens if the part is not in stock and how long the repair will take.",
+      "page_topic": "generic",
+      "image_topic": "services"
+    },
+    {
+      "page": "page96_fabric-fabric-repair-guide.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair under light tension before using the item. If it puckers, unpick and try a longer stitch or a di",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page98_appliances-appliance-repair-services.html",
+      "src": "pg0173.jpg",
+      "alt": "A repair service van and tools outside a Knoxville home for an appliance visit",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page98_appliances-appliance-repair-services.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Will the diagnostic be credited if I go ahead?",
+      "page_topic": "services",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page98_fabric-fabric-repair-cost.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Parts described and priced separately from labor.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page98_fabric-fabric-repair-cost.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: A warranty or guarantee, in writing, with a term.",
+      "page_topic": "dry_cleaning",
+      "image_topic": "services"
+    },
+    {
+      "page": "page98_home-repair-home-repair-tips.html",
+      "src": "img-handyman-tools.jpg",
+      "alt": "Step 2: Gather tools, materials, and any needed instructions.",
+      "page_topic": "maintenance",
+      "image_topic": "handyman"
+    },
+    {
+      "page": "page98_home-repair-home-repair-tips.html",
+      "src": "img-contractor.jpg",
+      "alt": "Step 5: Test the repair and address any follow-up issues.",
+      "page_topic": "maintenance",
+      "image_topic": "services"
+    }
+  ]
+}
