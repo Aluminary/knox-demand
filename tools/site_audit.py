@@ -21,7 +21,7 @@ from urllib.parse import urlparse
 
 ROOT = "content"
 JUNK = re.compile(r"^(dummy_check|live_|live_page)", re.I)
-EXCLUDE_DIRS = {".audit_scratch", "img2", "img"}
+EXCLUDE_DIRS = {".audit_scratch", "img2", "img", "image_fix_backup"}
 SKIP_URLS = {"/robots.txt", "/sitemap.xml"}
 
 
