@@ -3,11 +3,9 @@
   "duplicate_groups": 0,
   "pages_to_merge": 0,
   "pages_after_merge": 506,
-  "flags": {
-    "thin": 1
-  },
+  "flags": {},
   "orphans": 0,
-  "thin_under_300": 1,
+  "thin_under_300": 0,
   "no_image": 0,
   "live_urls": 506
 }
