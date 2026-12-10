@@ -1,13 +1,13 @@
 {
-  "pages": 505,
+  "pages": 506,
   "duplicate_groups": 0,
   "pages_to_merge": 0,
-  "pages_after_merge": 505,
+  "pages_after_merge": 506,
   "flags": {
     "thin": 1
   },
   "orphans": 0,
   "thin_under_300": 1,
   "no_image": 0,
-  "live_urls": 505
+  "live_urls": 506
 }
