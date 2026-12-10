@@ -1,5 +1,6 @@
-node_modules/
-workerd.exe
-*.log
-.DS_Store
-_legacy/
+content/image_fix_backup/
+tools/image_catalog2.py
+tools/image_plan.py
+tools/image_plan2.py
+tools/image_plan4.py
+tools/image_apply.py
