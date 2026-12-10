@@ -228,6 +228,114 @@ def module_cyber():
     )
 
 
+def module_structural():
+    return (
+        urgent("Immediate danger — falling debris or structural movement",
+               "If you hear cracking, see a new large crack, or notice a door/window suddenly sticking, get people away from the area and do not stand under the affected part. Call emergency services or a structural professional if the risk seems active."),
+        "<h3>Do this first</h3>",
+        ol([
+            "Move people and pets away from the area, especially under ceilings, decks, or stacked materials.",
+            "Do not stand or sleep under the affected structure if it is shifting.",
+            "If there is active movement, fire, or gas involvement, call emergency services.",
+            "Have a licensed professional assess before re-entering or making repairs.",
+        ]),
+        "<h3>What makes it worse</h3>",
+        '<div class="worst">' + ul([
+            "Do not prop, brace, or lean on a structurally compromised part.",
+            "Do not stand under a sagging ceiling or deck to 'look.'",
+            "Do not ignore a new crack or sudden change because it seems minor.",
+            "Do not run heavy loads or water against a failing structure.",
+        ]) + "</div>",
+        "<h3>Questions people ask</h3>",
+        qa("How do I know if a crack is serious?",
+           "Width, growth, and location matter. A new, widening, or horizontal crack in a foundation/wall, or one with sticking doors or sagging, deserves professional assessment. Small hairline cracks are often normal; when unsure, get it checked."),
+        qa("What should I do during a storm with a loose roof or tree?",
+           "Stay away from the area and downed power lines. Do not attempt to catch or move heavy limbs. Call emergency services for imminent danger and a professional for repairs."),
+        scenario("A homeowner notices a new diagonal crack and a sticking door after a storm. The safer response is to keep clear, avoid loads on the area, and get a professional assessment rather than hammer or brace it themselves."),
+    )
+
+
+def module_chemical():
+    return (
+        urgent("Immediate danger — chemical exposure or fumes",
+               "If you smell strong fumes, feel dizzy, or have skin/eye contact with a chemical, move to fresh air and call emergency services or a poison control center. Follow the product label and responder instructions."),
+        "<h3>Do this first</h3>",
+        ol([
+            "Get to fresh air and remove contaminated clothing if safe.",
+            "For skin/eye contact, flush with water per the label/emergency guidance and seek help.",
+            "Call emergency services or poison control for exposure; have the product label ready.",
+            "Do not mix cleaning products unless the label explicitly says to.",
+        ]),
+        "<h3>What makes it worse</h3>",
+        '<div class="worst">' + ul([
+            "Do not mix bleach with ammonia or acids — it can create toxic gas.",
+            "Do not use a flame or spark near flammable vapors.",
+            "Do not induce vomiting unless instructed by a professional.",
+            "Do not ignore symptoms like dizziness or breathing trouble.",
+        ]) + "</div>",
+        "<h3>Questions people ask</h3>",
+        qa("What if I mix cleaning products by mistake?",
+           "Leave the area, get fresh air, and call poison control or emergency services for guidance. Do not try to 'neutralize' it by mixing more chemicals."),
+        qa("What do I do after skin contact with a chemical?",
+           "Follow the product label and flush with water as directed, remove contaminated clothing, and seek medical/professional advice, especially for strong or unknown substances."),
+        scenario("A cleaning supply closet smells strongly after a bottle was knocked over. The safe response is ventilation, keeping sparks/flames away, and calling poison control or emergency services with the product info — not blending or neutralizing it."),
+    )
+
+
+def module_pest():
+    return (
+        urgent("Immediate danger — bite/sting or severe reaction",
+               "If someone has a severe allergic reaction (trouble breathing, swelling of the face/throat, collapse), call emergency services immediately. For bites/stings, move to a safe area and seek appropriate care."),
+        "<h3>Do this first</h3>",
+        ol([
+            "For a severe allergic reaction, call emergency services immediately and follow instructions (e.g., use an epinephrine auto-injector if prescribed and available).",
+            "Remove the stinger if present by scraping, wash the area, and reduce swelling; seek care for severe or spreading reactions.",
+            "Do not handle pests or nests yourself if you risk stings/bites or disturbed wildlife.",
+            "Follow label directions for any pesticide; do not misuse or over-apply.",
+        ]),
+        "<h3>What makes it worse</h3>",
+        '<div class="worst">' + ul([
+            "Do not spray pesticides near food, pets, or without following the label.",
+            "Do not swat or handle stinging insects bare-handed.",
+            "Do not ignore breathing trouble or swelling after a sting/bite.",
+            "Do not use pesticides indoors beyond labeled use.",
+        ]) + "</div>",
+        "<h3>Questions people ask</h3>",
+        qa("What is a severe reaction to a sting or bite?",
+           "Trouble breathing, throat/face swelling, dizziness, or collapse can be anaphylaxis — call emergency services immediately and use prescribed emergency medication if available."),
+        qa("How should I safely deal with rodents or bed bugs?",
+           "Avoid direct contact, use documented methods/products per label, and consider professional help for infestations. Do not misuse chemicals or handle rodents bare-handed."),
+        scenario("A child is stung near a nest and develops swelling and breathing difficulty. The priority is emergency services and prescribed medication if available, not trying to remove the nest or swat the insect."),
+    )
+
+
+def module_pool():
+    return (
+        urgent("Immediate danger — drowning or electrical hazard near water",
+               "If someone is in the water and not breathing/responsive, call emergency services and get trained help; do not become a victim yourself. For electrical hazards near pools (pumps, lights), do not touch; cut power if safe and call for help."),
+        "<h3>Do this first</h3>",
+        ol([
+            "Call emergency services for a drowning or unresponsive swimmer; do not enter unsafe water alone.",
+            "Reach or throw rather than go, if you are not trained, and keep others clear.",
+            "For electrical equipment near water, do not touch; shut off power at the source if safe, otherwise call for help.",
+            "Ensure barriers/fencing and supervision are in place for pools.",
+        ]),
+        "<h3>What makes it worse</h3>",
+        '<div class="worst">' + ul([
+            "Do not jump in after someone without training or a flotation/contact plan.",
+            "Do not touch electrical pool equipment if you suspect a hazard.",
+            "Do not rely on a drain/covers as the only supervision.",
+            "Do not swim alone or leave children unattended.",
+        ]) + "</div>",
+        "<h3>Questions people ask</h3>",
+        qa("What do I do if someone is drowning?",
+           "Call emergency services immediately. If trained and safe, provide rescue/CPR; otherwise reach/throw and keep others clear. Do not become a second victim."),
+        qa("Is it safe to use electrical equipment near a pool?",
+           "Only equipment designed and installed for wet locations, with proper grounding/GFCI protection. If you suspect a hazard, do not touch it and call a qualified professional."),
+        scenario("A swimmer goes quiet at the edge of a pool. The safe response is to call for help/emergency services and use a reach or throw tool rather than a blind swim-in, especially without training."),
+    )
+
+
 def module_generic():
     return (
         urgent("Immediate danger — emergency",
@@ -263,12 +371,25 @@ MODULES = {
     "food": module_food,
     "water_storage": module_water_storage,
     "cyber": module_cyber,
+    "structural": module_structural,
+    "chemical": module_chemical,
+    "pest": module_pest,
+    "pool": module_pool,
     "generic": module_generic,
 }
 
 
 def pick_module(page, h1):
     text = (page + " " + h1).lower()
+    # order matters: more specific hazards first
+    if any(k in text for k in ["pool", "drown", "swim"]):
+        return "pool"
+    if any(k in text for k in ["pest", "bed bug", "rodent", "rat", "mouse", "insect", "bee", "wasp", "tick", "infestation"]):
+        return "pest"
+    if any(k in text for k in ["dry-clean", "dry clean", "fabric", "paint", "solvent", "chemical", "cleaner", "stain", "thinner", "adhesive"]):
+        return "chemical"
+    if any(k in text for k in ["siding", "roof", "foundation", "ceiling", "stair", "deck", "chimney", "structural", "crack", "settle", "wall", "collapse", "fall", "ladder"]):
+        return "structural"
     if any(k in text for k in ["fire", "flame", "combust", "candle", "curtain", "space heater", "heater", "smoke", "extinguisher", "burn", "scald"]):
         return "fire"
     if any(k in text for k in ["gas", "propane", "boiler", "furnace", "odor", "rotten", "gas leak"]):
@@ -323,13 +444,15 @@ def make_section(page, h1, topic):
     )
 
 
-def main():
+def main(replace=False):
     pages = sorted(f for f in os.listdir(CONTENT) if f.endswith(".html"))
     report = {"updated": [], "skipped": []}
+    safety_re = re.compile(r'<section class="safety">.*?</section>\s*(?=</main>)', re.S | re.I)
     for page in pages:
         path = os.path.join(CONTENT, page)
         h = open(path, encoding="utf-8", errors="ignore").read()
-        if 'class="safety"' in h:
+        has_safety = 'class="safety"' in h
+        if has_safety and not replace:
             report["skipped"].append(page)
             continue
         if "</main>" not in h:
@@ -339,9 +462,17 @@ def main():
         h1 = re.sub(r"<[^>]+>", "", m.group(1)).strip() if m else ""
         topic = pick_module(page, h1)
         section = make_section(page, h1, topic)
-        h2 = h.replace("</main>", section + "\n</main>", 1)
+        if has_safety:
+            # replace the existing safety section that sits right before </main>
+            h2, n = safety_re.subn(section + "\n", h, count=1)
+            if n == 0:
+                # fallback: strip any safety section then insert before </main>
+                h2 = safety_re.sub("", h, count=1)
+                h2 = h2.replace("</main>", section + "\n</main>", 1)
+        else:
+            h2 = h.replace("</main>", section + "\n</main>", 1)
         open(path, "w", encoding="utf-8").write(h2)
-        report["updated"].append({"page": page, "topic": topic})
+        report["updated"].append({"page": page, "topic": topic, "replaced": has_safety})
     with open(REPORT, "w") as f:
         json.dump(report, f, indent=1)
     print("pages:", len(pages))
