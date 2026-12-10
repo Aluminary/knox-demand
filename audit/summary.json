@@ -4,10 +4,10 @@
   "pages_to_merge": 0,
   "pages_after_merge": 505,
   "flags": {
-    "thin": 2
+    "thin": 1
   },
   "orphans": 0,
-  "thin_under_300": 2,
+  "thin_under_300": 1,
   "no_image": 0,
   "live_urls": 505
 }
