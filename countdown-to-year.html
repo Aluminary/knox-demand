@@ -1,0 +1,131 @@
+<script id="year-end-countdown" type="application/json">
+{
+  "status": "Live countdown active",
+  "end_date": "December 31, 2026",
+  "timezone": "EST (UTC-5)",
+  "countdown_active": true
+}
+</script>
+
+<style>
+.countdown-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 40px;
+  padding: 24px;
+  background: linear-gradient(135deg, var(--orange), #E8560F);
+  border-radius: 16px;
+  margin: 20px 0;
+}
+
+.countdown-item {
+  text-align: center;
+  padding: 16px 24px;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 12px;
+  min-width: 80px;
+}
+
+.countdown-value {
+  font-size: 42px;
+  font-weight: bold;
+  color: var(--black);
+  line-height: 1;
+  display: block;
+}
+
+.countdown-label {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #5b6770;
+  margin-top: 4px;
+}
+
+.timer-notice {
+  background: var(--cream);
+  padding: 12px 20px;
+  border-radius: 8px;
+  margin: 16px 0;
+  text-align: center;
+  font-weight: 500;
+  color: #4A4A4A;
+}
+
+.timer-notice strong {
+  color: var(--orange);
+  font-size: 17px;
+}
+</style>
+
+<div class="countdown-container" id="year-end-countdown">
+  <div class="countdown-item">
+    <span class="countdown-value" id="days-left">0</span>
+    <span class="countdown-label">Days Left</span>
+  </div>
+  <div class="countdown-item">
+    <span class="countdown-value" id="hours-left">0</span>
+    <span class="countdown-label">Hours Left</span>
+  </div>
+  <div class="countdown-item">
+    <span class="countdown-value" id="minutes-left">0</span>
+    <span class="countdown-label">Minutes Left</span>
+  </div>
+  <div class="countdown-item">
+    <span class="countdown-value" id="seconds-left">0</span>
+    <span class="countdown-label">Seconds Left</span>
+  </div>
+</div>
+
+<div class="timer-notice" id="year-end-summary">
+  <strong>End of Year 2026 Countdown Active</strong><br/>
+  You have <span id="days-remaining-this-year">0</span> day(s) remaining until December 31, 2026.
+</div>
+
+<div style="margin: 24px 0; text-align: center;">
+  <p style="font-size: 16px; color: var(--black);">Year-end goal: <span id="year-end-goal" style="color: #E8560F;">December 31, 2026</span></p>
+</div>
+
+<script>
+(function() {
+  const END_OF_YEAR = new Date('2026-12-31T00:00:00').getTime();
+  
+  function updateCountdown() {
+    const now = new Date().getTime();
+    const distance = END_OF_YEAR - now;
+    
+    if (distance < 0) {
+      document.getElementById('days-left').textContent = 'Done';
+      document.getElementById('hours-left').textContent = 'Done';
+      document.getElementById('minutes-left').textContent = 'Done';
+      document.getElementById('seconds-left').textContent = 'Done';
+      return;
+    }
+    
+    const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+    const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+    const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+    const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    
+    document.getElementById('days-left').textContent = days.toString().padStart(2, '0');
+    document.getElementById('hours-left').textContent = hours.toString().padStart(2, '0');
+    document.getElementById('minutes-left').textContent = minutes.toString().padStart(2, '0');
+    document.getElementById('seconds-left').textContent = seconds.toString().padStart(2, '0');
+    
+    // Calculate days remaining this year
+    const today = new Date();
+    const daysInYear = 365; // Non-leap year calculation
+    const daysPassed = Math.floor(Date.now() / (1000 * 60 * 60 * 24));
+    const daysRemainingInYear = daysInYear - daysPassed;
+    
+    document.getElementById('days-remaining-this-year').textContent = daysRemainingInYear.toString().padStart(2, '0');
+  }
+  
+  // Initial update
+  updateCountdown();
+  
+  // Update every second
+  setInterval(updateCountdown, 1000);
+})();
+</script>
