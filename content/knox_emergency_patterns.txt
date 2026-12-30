@@ -1,0 +1,74 @@
+KNOXVILLED EMERGENCY SECTION - 9-1-1 FOCUS (DO NOT MODIFY EXISTING CONTENT)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📄 KNOX COUNTY DIRECTORY INFO: https://www.knoxcounty.org/directory/
+
+✅ VERIFIED DEPARTMENTS & CONTACTS:
+┌─────────────────────────────────────────────────────────────┐
+│ ID  │ SERVICE                     │ CONTACT                 │
+├─────────────────────────────────────────────────────────────┤
+│ 18  │ EMERGENCY COMMUNICATIONS  │ KNOXVILLE POLICE       │
+│ 43  │ SHERIFF'S DEPARTMENT      │ (931) 234-4700         │
+│ 23  │ HEALTH DEPARTMENT          │                        │
+│ 19  │ FIRE PREVENTION BUREAU    │ (931) 587-6700         │
+│ 50  │ STORMWATER MANAGEMENT     │ EMERGENCY HOTLINE      │
+└─────────────────────────────────────────────────────────────┘
+
+🔥 KNOXVILLED EMERGENCY CONTACTS:
+┌─────────────────────────────────────────────────────────────┐
+│ 📞 NATIONAL          │ 9-1-1 (ALL EMERGENCIES) │
+│ 🔪 FIRE RESCUE      │ (931) 587-6700           │
+│ 🔍 NON-EMERGENCY    │ (865) 234-2343 (KNOX C.T.)│
+└─────────────────────────────────────────────────────────────┘
+
+⚠️ CRITICAL WATERS/GASES/FLOODS: CALL 9-1-1 DIRECTLY
+   - NOT "FIRE RESCUE" for severe floods
+   - Use Knox County Emergency Hotline
+
+📍 KNOX COUNTY EMERGENCY DEPARTMENTS (LINK LIST):
+┌─────────────────────────────────────────────────────────────┐
+│ [Emergency Communications](https://www.knoxcounty.org/directory/details.php?id=18) │
+│ [Sheriff's Dept](https://www.knoxcounty.org/police/)              │
+│ [Fire Prevention Bureau](https://www.knoxcounty.org/fire-prevention-bureau/) │
+│ [Health Department](https://www.knoxcounty.org/directory/details.php?id=23)  │
+│ [Stormwater Mgmt](https://www.knoxcounty.org/directory/details.php?id=50)   │
+└─────────────────────────────────────────────────────────────┘
+
+📋 IMPLEMENTATION PATTERNS:
+
+STEP 1 — EMERGENCY SECTION (before closing </div>):
+<div class="emergency-first" style="margin:32px 0;padding:16px;background:#fff4e5;border:2px solid #f0c36d;">
+<h2>⚠️ EMERGENCY FIRST — Call 9-1-1 Immediately</h2>
+<p><strong>If anyone is in immediate danger:</strong> <span class="label">CALL 9-1-1 NOW. Do not wait.</span></p>
+<div style="font-size:14px;">
+<ul><li>[9-1-1](tel:911) — All emergencies</li>
+<li>[KNOXVILLE POLICE](https://www.knoxcounty.org/police/)</li>
+<li>[KNOXVILLE FIRE](https://www.knoxcounty.org/fire-prevention-bureau/)</li>
+<li><a href="tel:8652342343">Non-Emergency 911</a>: (865) 234-2343</li>
+</ul>
+<ul><li><strong>Flood/ELECTRICAL GASES:</strong> Call 9-1-1 — <em>Not "fire rescue"</em></li>
+</ul>
+</div>
+<p class="updated" style="margin:10px 0;font-size:13px;">Last verified December 2026.</p>
+</div>
+
+
+STEP 2 — KNOX COUNTY DIRECTORY (emergency sections only):
+<section class="emergency-directories" style="margin:24px 0;padding:14px;background:#f5f7f9;">
+<h3>Knox County Emergency Services (9-1-1 Dispatch)</h3>
+<div style="font-size:15px;line-height:1.6;margin-top:0;">
+<p><strong>Critical for emergency response:</strong></p>
+<ul style="margin-left:20px;">
+<li>[EMERGENCY COMMUNICATIONS](https://www.knoxcounty.org/directory/details.php?id=18)</li>
+<li>[HEALTH DEPT](https://www.knoxcounty.org/directory/details.php?id=23)</li>
+</ul>
+<p><em><strong>Severe water emergency:</strong> Call 9-1-1 directly — <a href="https://www.knoxcounty.org/stormwater-management/">Knox County Emergency Hotline</a>.</em></p>
+</div>
+</section>
+
+✅ FILE LIST (all 100 pages with boilerplate):
+/tmp/needs_cleaning.txt → /tmp/all_pages_100.txt (apply both patterns)
+
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+END OF PATTERN DOCUMENT
