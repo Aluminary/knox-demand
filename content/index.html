@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knox Demand — $5,000 Contractor Business Trial | Knoxville TN</title>
+    <meta name="description" content="Contractors in Knoxville get a complete business improvement trial: 7 tools + performance tracking. Flat $5,000 for 14 days. See results in Q2 before deciding on renewal.">
+    <link rel="canonical" href="https://knoxdemand.com">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Knox Demand Contractor Business Improvement Program",
+      "url": "https://knoxdemand.com",
+      "description": "$5,000 complete business improvement trial for Knoxville contractors. 14 days. Performance reviewed Q2.",
+      "price": "5000 USD",
+      "offers": {
+        "@type": "Offer",
+        "price": "5000",
+        "currency": "USD",
+        "priceValidUntil": "2027-12-31"
+      }
+    }
+    </script>
+    <style>
+        /* Reset & base styles */
+        *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+        
+        :root {
+            --text-primary: #FDF8F1;
+            --text-secondary: #E5D9C4;
+            --accent-orange: #FF6B35;
+            --border-color: #C4A782;
+            --bg-dark: #0A0A0A;
+            --card-bg: #141414;
+        }
+        
+        html { font-family: Inter, system-ui, -apple-system, sans-serif; line-height: 1.6; scroll-behavior: smooth; }
+        body { background: var(--bg-dark); color: var(--text-primary); font-size: 18px; padding-bottom: 4rem; }
+        
+        /* Typography */
+        h1, h2, h3, h4 { line-height: 1.25; margin-bottom: 1rem; letter-spacing: -0.02em; }
+        h1 { font-size: clamp(28px, 5vw, 48px); font-weight: 700; color: var(--text-primary); }
+        h2 { font-size: clamp(22px, 3.5vw, 32px); margin-top: 3rem; font-weight: 600; color: var(--accent-orange); border-bottom: 1px solid var(--border-color); padding-bottom: 1rem; }
+        h3 { font-size: 18px; font-weight: 600; margin-top: 1.5rem; }
+        p { margin-bottom: 1.25rem; line-height: 1.7; color: var(--text-secondary); max-width: 70ch; }
+        strong { color: var(--accent-orange); font-weight: 600; }
+        
+        /* Container */
+        .container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 2rem 0; }
+        
+        /* Header */
+        header { background: linear-gradient(to bottom, var(--bg-dark), #0F0F0F); position: sticky; top: 0; z-index: 50; border-bottom: 1px solid var(--border-color); padding: 1.25rem 0; }
+        .header-inner { display: flex; justify-content: space-between; align-items: center; }
+        .logo { font-size: 24px; font-weight: 700; color: var(--text-primary); text-decoration: none; }
+        .nav-links { display: flex; gap: 1.5rem; }
+        .nav-links a { color: var(--text-secondary); text-decoration: none; transition: color 0.2s; }
+        .nav-links a:hover { color: var(--accent-orange); }
+        .cta-button { background: var(--accent-orange); color: var(--text-primary); padding: 12px 28px; border-radius: 6px; font-weight: 600; text-decoration: none; transition: transform 0.2s, filter 0.2s; }
+        .cta-button:hover { transform: translateY(-2px); filter: brightness(1.15); }
+        
+        /* Hero section */
+        .hero { padding: 6rem 0 4rem; background: radial-gradient(circle at 50% 30%, #1A1A1A, var(--bg-dark)); border-radius: 24px; margin-bottom: 4rem; }
+        .hero h1 { max-width: 80ch; margin-bottom: 1.75rem; }
+        .hero p:first-child { font-size: 20px; color: var(--text-secondary); margin-bottom: 2rem; }
+        .price-tag { background: rgba(255,107,53,0.15); border: 1px solid var(--accent-orange); padding: 8px 16px; border-radius: 4px; display: inline-block; margin-bottom: 1.5rem; font-weight: 500; }
+        
+        /* Offer section */
+        .offer { background: #0F0F0F; padding: 3.5rem; border-radius: 16px; border: 1px solid var(--border-color); margin-bottom: 4rem; }
+        .offer h2 { text-align: center; }
+        .offer p { max-width: 70ch; margin-left: auto; margin-right: auto; font-size: 18px; }
+        .trial-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--border-color); }
+        .stat-item { text-align: center; }
+        .stat-label { color: var(--text-secondary); font-size: 14px; margin-bottom: 0.5rem; }
+        .stat-value { font-size: 28px; font-weight: 700; color: var(--accent-orange); }
+        
+        /* Bonuses section */
+        .bonuses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 1.75rem; margin-bottom: 4rem; }
+        .bonus-card { background: var(--card-bg); padding: 2rem; border-radius: 12px; transition: transform 0.2s, border-color 0.2s; border: 1px solid transparent; }
+        .bonus-card:hover { transform: translateY(-4px); border-color: var(--accent-orange); }
+        .bonus-icon { font-size: 36px; margin-bottom: 1rem; color: var(--accent-orange); }
+        .bonus-name { font-size: 18px; font-weight: 600; margin-bottom: 0.75rem; color: var(--text-primary); }
+        .bonus-desc { font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+        
+        /* How-to-use section */
+        .howto { background: #0F0F0F; padding: 3.5rem; border-radius: 16px; margin-bottom: 4rem; border: 1px solid var(--border-color); }
+        .hormozi-note { font-size: 17px; color: var(--text-secondary); margin-top: 2rem; padding: 1.5rem; background: rgba(255,255,255,0.03); border-left: 4px solid var(--accent-orange); border-radius: 0 8px 8px 0; }
+        .hormozi-note p { margin-bottom: 1rem; font-size: 16px; }
+        
+        /* CTA section */
+        .cta-section { padding: 5rem 0; background: linear-gradient(to bottom, var(--bg-dark), #0F0F0F); text-align: center; border-radius: 24px; margin-bottom: 4rem; }
+        .cta-section h2 { color: var(--accent-orange); font-size: clamp(28px, 5vw, 42px); margin-bottom: 1.5rem; }
+        .cta-button-large { background: var(--accent-orange); color: var(--text-primary); padding: 16px 48px; border-radius: 8px; font-size: 18px; font-weight: 700; text-decoration: none; transition: transform 0.2s, filter 0.2s; display: inline-block; }
+        .cta-button-large:hover { transform: translateY(-3px); filter: brightness(1.15); }
+        
+        /* Footer */
+        footer { border-top: 1px solid var(--border-color); padding: 2rem 0; text-align: center; color: var(--text-secondary); font-size: 14px; }
+        footer a { color: var(--text-primary); text-decoration: none; margin: 0 0.75rem; }
+        footer p { margin-top: 1rem; }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            h1 { font-size: clamp(24px, 4vw, 36px); }
+            .hero { padding: 4rem 0 3rem; }
+            .trial-stats { grid-template-columns: 1fr; gap: 1.5rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container header-inner">
+            <a href="#" class="logo">KNOX DEMAND</a>
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#bonuses">Bonuses</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+            <a href="tel:8652269254" class="cta-button">Call Now</a>
+        </div>
+    </header>
+    
+    <main>
+        <!-- HERO SECTION -->
+        <section class="container">
+            <div class="hero">
+                <h1>Knox Demand — The $5,000 Business Improvement Trial for Contractors</h1>
+                <p>Get a complete business improvement overhaul. 7 proven tools + performance tracking. See real results in 90 days.</p>
+                <p><strong>No hidden fees. No long-term contracts. Flat $5,000 upfront. Your 14-day trial starts the moment you onboard.</strong></p>
+                
+                <div class="trial-stats">
+                    <div class="stat-item">
+                        <div class="stat-label">Duration</div>
+                        <div class="stat-value">14 Days</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Performance Review</div>
+                        <div class="stat-value">Quarter 2</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-label">Results-Based</div>
+                        <div class="stat-value">Owner approval required</div>
+                    </div>
+                </div>
+                
+                <div style="margin-top: 2.5rem; display: flex; gap: 1.5rem; flex-wrap: wrap;">
+                    <a href="#" class="cta-button-large" id="book-now">Claim Your Spot →</a>
+                    <a href="tel:8652269254" class="cta-button-large" style="background: transparent; border: 2px solid var(--accent-orange); color: var(--accent-orange); font-size: 18px;">Call Now →</a>
+                </div>
+                
+                <p style="font-size: 14px; margin-top: 1.75rem; color: #666;">Limited to 5 onboarding spots per week. Applications reviewed within 24 hours.</p>
+            </div>
+        </section>
+
+        <!-- ABOUT SECTION -->
+        <section class="container offer" id="about">
+            <h2>The Complete Business Improvement Program</h2>
+            <p>Knox Demand doesn't sell one service or five packages. We deliver a complete business improvement system for contractors — built to fill your pipeline, close more deals, and cut through the noise.</p>
+            <p><strong>This isn't an upsell strategy. This is your quarter-long test drive into higher revenue, better margins, and a clearer picture of where your money goes.</strong></p>
+            
+            <div class="hormozi-note">
+                <strong>Hormozi-style positioning:</strong> No discounts. No vague promises. Just the $5,000 core offer — with bonuses that solve actual contractor problems, not marketing fluff. One project, complete improvement, performance measured in Q2. Next quarter's results determine whether the owner buys another year.
+            </div>
+        </section>
+
+        <!-- BONUSES SECTION -->
+        <section class="container" id="bonuses">
+            <h2>All 8 Bonuses Included</h2>
+            <p style="margin-bottom: 2.5rem;">These aren't add-ons. They're the difference between a contractor who gets stuck and one who actually scales. Every bonus is ready to deploy day one.</p>
+            
+            <div class="bonuses-grid">
+                <!-- Bonus 1 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">🔍</div>
+                    <div class="bonus-name">Competitor Intelligence Report</div>
+                    <div class="bonus-desc">See exactly what nearby competitors are doing right — their pricing, their offers, where they're missing money. Find the gaps between them and you. Actionable insights before your next strategy meeting.</div>
+                </div>
+
+                <!-- Bonus 2 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">📞</div>
+                    <div class="bonus-name">Lost Revenue Finder</div>
+                    <div class="bonus-desc">Identify missed calls, unclosed estimates, old leads, and customers who never booked. We'll map your revenue leaks so you can plug them immediately.</div>
+                </div>
+
+                <!-- Bonus 3 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">💰</div>
+                    <div class="bonus-name">Profit Leak Report</div>
+                    <div class="bonus-desc">Find unnecessary expenses, expensive suppliers, and avoidable costs. Where's your money disappearing without doing anything? We'll show you exactly.</div>
+                </div>
+
+                <!-- Bonus 4 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">📧</div>
+                    <div class="bonus-name">Customer Follow-Up System</div>
+                    <div class="bonus-desc">A ready-to-use process for following up with leads and estimates. Get from lead to customer faster, without the busywork or forgotten follow-ups.</div>
+                </div>
+
+                <!-- Bonus 5 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">🗺️</div>
+                    <div class="bonus-name">Business Opportunity Roadmap</div>
+                    <div class="bonus-desc">A prioritized plan showing what to improve next — ranked by financial impact. No more guessing where to invest time and dollars.</div>
+                </div>
+
+                <!-- Bonus 6 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">🤝</div>
+                    <div class="bonus-name">Contractor Partner Referrals</div>
+                    <div class="bonus-desc">Introductions to relevant suppliers and professionals when useful. Get the help you need from trusted partners, not random connections.</div>
+                </div>
+
+                <!-- Bonus 7 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">📊</div>
+                    <div class="bonus-name">Owner's Performance Dashboard</div>
+                    <div class="bonus-desc">A simple way to track leads, sales, revenue, savings, and progress. No dashboards that look complex. Just the metrics that matter.</div>
+                </div>
+
+                <!-- Bonus 8 -->
+                <div class="bonus-card">
+                    <div class="bonus-icon">📈</div>
+                    <div class="bonus-name">90-Day Improvement Review</div>
+                    <div class="bonus-desc">Review what changed and measure results the following quarter. This is when you see if the trial delivered or just added cost.</div>
+                </div>
+            </div>
+
+            <div class="hormozi-note" style="margin-top: 2.5rem; padding: 1.75rem; background: rgba(255,107,53,0.1); border-left-color: var(--accent-orange);">
+                <strong>Important:</strong> These are proposed bonuses — not promises of guaranteed financial results. The work and implementation still require your approval at each step.
+            </div>
+        </section>
+
+        <!-- HOW TO USE SECTION -->
+        <section class="container howto" id="how-to">
+            <h2>How to Use These Bonuses</h2>
+            <p style="margin-bottom: 1.75rem;">Follow Hormozi's approach. Don't discount the $5,000 core offer. Give each bonus a strong name and explain its value. Tie bonuses to your specific problems — contractor margins are tight, ROI is hard to prove.</p>
+            
+            <h3 style="color: var(--accent-orange);">The Rules</h3>
+            <div style="display: grid; gap: 1rem; margin-top: 1.5rem;">
+                <div><strong>DON'T:</strong> Discount the $5,000 core offer. Make the base price the anchor.</div>
+                <div><strong>DO:</strong> Sell the complete business improvement project. The bonuses make the offer more valuable.</div>
+                <div><strong>DON'T:</strong> Give vague guarantees like "we'll double your revenue."</div>
+                <div><strong>DO:</strong> Tie bonuses to the customer's specific concerns — missed calls, bleeding margins, lost leads.</div>
+            </div>
+
+            <p style="margin-top: 2rem;">Use bonuses to overcome objections. Add genuine deadlines or limited availability only when they're real.</p>
+        </section>
+
+        <!-- CTA SECTION -->
+        <section class="container">
+            <div class="cta-section">
+                <h2>Ready to Test Drive Your Business?</h2>
+                <p style="font-size: 18px; max-width: 65ch; margin: 0 auto 1.75rem;">Flat $5,000 upfront for a complete business improvement trial. Performance reviewed in Q2. Owner approval required at each step.</p>
+                <a href="#" class="cta-button-large" id="claim-spot">Claim Your Spot This Week</a>
+                
+                <div style="margin-top: 1.5rem; font-size: 16px; color: var(--text-secondary);">
+                    Applications reviewed within 24 hours. Only 5 spots available per week.
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="container" id="faq">
+            <h2>Frequently Asked Questions</h2>
+            
+            <div style="background: var(--card-bg); padding: 2rem; border-radius: 12px; margin-bottom: 1.75rem;">
+                <details style="width: 100%; border: none; cursor: pointer; text-align: left;">
+                    <summary style="font-weight: 600; color: var(--text-primary); padding-bottom: 0.75rem;"><strong>How long is the trial?</strong></summary>
+                    <div style="padding-top: 1.25rem; color: var(--text-secondary); line-height: 1.7;">14 days flat — from onboarding to completion. You'll see fast wins in the first week (missed calls recovered, follow-ups done), with deeper improvements unfolding over two weeks.</div>
+                </details>
+
+                <details style="width: 100%; border: none; cursor: pointer; text-align: left;">
+                    <summary style="font-weight: 600; color: var(--text-primary); padding-bottom: 0.75rem;"><strong>How is performance measured?</strong></summary>
+                    <div style="padding-top: 1.25rem; color: var(--text-secondary); line-height: 1.7;">Results are reviewed in Quarter 2 (3 months after trial start). We track leads generated, revenue impact, savings achieved, and system improvements. The owner then decides whether to purchase another year based on actual results.</div>
+                </details>
+
+                <details style="width: 100%; border: none; cursor: pointer; text-align: left;">
+                    <summary style="font-weight: 600; color: var(--text-primary); padding-bottom: 0.75rem;"><strong>Are there hidden fees?</strong></summary>
+                    <div style="padding-top: 1.25rem; color: var(--text-secondary); line-height: 1.7;">No. Flat $5,000 upfront. No monthly retainers. No hidden costs.</div>
+                </details>
+
+                <details style="width: 100%; border: none; cursor: pointer; text-align: left;">
+                    <summary style="font-weight: 600; color: var(--text-primary); padding-bottom: 0.75rem;"><strong>Do I need approval for changes?</strong></summary>
+                    <div style="padding-top: 1.25rem; color: var(--text-secondary); line-height: 1.7;">Yes. We're transparent — you approve each improvement at every step. This protects your business from unwanted changes and ensures you control the direction.</div>
+                </details>
+
+                <details style="width: 100%; border: none; cursor: pointer; text-align: left;">
+                    <summary style="font-weight: 600; color: var(--text-primary); padding-bottom: 0.75rem;"><strong>Do I get a full year included?</strong></summary>
+                    <div style="padding-top: 1.25rem; color: var(--text-secondary); line-height: 1.7;">The trial itself is 14 days, but the Q2 performance review helps you decide on Year One purchase if results were strong.</div>
+                </details>
+
+                <details style="width: 100%; border: none; cursor: pointer; text-align: left;">
+                    <summary style="font-weight: 600; color: var(--text-primary); padding-bottom: 0.75rem;"><strong>Who is this for?</strong></summary>
+                    <div style="padding-top: 1.25rem; color: var(--text-secondary); line-height: 1.7;">Contractors in Knoxville, TN who need help with their business side — getting more leads, higher revenue, better margins, and a clearer picture of where their money goes.</div>
+                </details>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer>
+            <div class="container">
+                <a href="#" class="logo" style="font-size: 20px;">KNOX DEMAND</a>
+                <nav class="nav-links" style="margin-top: 1rem; justify-content: center;">
+                    <a href="#about">About</a>
+                    <a href="#bonuses">Bonuses</a>
+                    <a href="#faq">FAQ</a>
+                </nav>
+                <p>Knox Demand — Knoxville, TN | knoxdemand.com</p>
+                <p style="font-size: 13px; margin-top: 0.75rem; color: #444;">© 2026 Knox Demand. All rights reserved.</p>
+            </div>
+        </footer>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

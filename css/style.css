@@ -1,0 +1,207 @@
+/* 
+Knox Demand — Clean, high-contrast design
+Focus on readability and conversion. No distracting colors.
+*/
+
+/* =============================================================================
+   Reset & Variables
+   ============================================================================= */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+    /* Primary colors - high contrast for maximum readability */
+    --text-primary: #FFFFFF;        /* White text on dark bg */
+    --text-secondary: #E8E8E8;      /* Light gray for secondary text */
+    --accent-orange: #FF6B35;       /* Brand orange */
+    --border-color: #333333;        /* Subtle borders */
+    
+    /* Backgrounds */
+    --bg-primary: #0D0D0D;          /* Main background */
+    --bg-secondary: #141414;        /* Secondary surfaces */
+    --card-bg: #1A1A1A;             /* Cards and containers */
+}
+
+/* =============================================================================
+   Base Styles
+   ============================================================================= */
+html { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; line-height: 1.6; scroll-behavior: smooth; }
+
+body { 
+    background-color: var(--bg-primary); 
+    color: var(--text-primary);
+    font-size: 17px;
+    padding-bottom: 4rem;
+}
+
+/* =============================================================================
+   Typography
+   ============================================================================= */
+h1, h2, h3, h4 { 
+    line-height: 1.3; 
+    margin-bottom: 1rem; 
+    letter-spacing: -0.02em;
+}
+
+h1 { font-size: clamp(28px, 5vw, 48px); font-weight: 700; }
+
+h2 { 
+    font-size: clamp(22px, 3.5vw, 32px); 
+    margin-top: 3rem; 
+    color: var(--accent-orange);
+}
+
+h3 { font-size: 18px; font-weight: 600; margin-top: 1.5rem; }
+
+p { margin-bottom: 1.25rem; line-height: 1.7; max-width: 68ch; color: var(--text-secondary); }
+
+strong { color: var(--accent-orange); font-weight: 600; }
+
+/* =============================================================================
+   Layout
+   ============================================================================= */
+.container { width: 90%; max-width: 1200px; margin: 0 auto; padding: 3rem 0; }
+
+/* =============================================================================
+   Header & Navigation
+   ============================================================================= */
+header { background: var(--bg-primary); position: sticky; top: 0; z-index: 50; border-bottom: 1px solid var(--border-color); padding: 1.25rem 0; box-shadow: 0 4px 20px rgba(0,0,0,0.3); }
+
+.header-inner { display: flex; justify-content: space-between; align-items: center; max-width: 1300px; margin: 0 auto; padding: 0 2rem; }
+
+.logo { font-size: 24px; font-weight: 700; color: var(--text-primary); text-decoration: none; letter-spacing: -0.5px; }
+
+.nav-links { display: flex; gap: 1.5rem; }
+
+.nav-links a { color: var(--text-secondary); text-decoration: none; transition: color 0.2s; font-weight: 500; }
+
+.nav-links a:hover { color: var(--accent-orange); }
+
+.cta-button { background: var(--accent-orange); color: var(--text-primary); padding: 10px 24px; border-radius: 6px; font-weight: 600; text-decoration: none; transition: transform 0.2s, filter 0.2s; }
+
+.cta-button:hover { transform: translateY(-2px); filter: brightness(1.15); }
+
+/* =============================================================================
+   Hero Section
+   ============================================================================= */
+.hero { background: linear-gradient(180deg, var(--bg-primary) 0%, #141414 60%); padding: 6rem 0 4rem; margin-bottom: 4rem; }
+
+.hero h1 { max-width: 75ch; margin-bottom: 1.75rem; color: var(--text-primary); }
+
+.hero p:first-child { font-size: 20px; color: var(--text-secondary); margin-bottom: 2rem; }
+
+.price-tag { background: rgba(255,107,53,0.15); border: 1px solid var(--accent-orange); padding: 8px 16px; border-radius: 4px; display: inline-block; margin-bottom: 1.5rem; font-weight: 500; color: var(--accent-orange); }
+
+/* =============================================================================
+   Offer Section (Trial Details)
+   ============================================================================= */
+.offer { background: var(--bg-secondary); padding: 3.5rem; border-radius: 16px; margin-bottom: 4rem; border: 1px solid var(--border-color); }
+
+.offer h2 { text-align: center; }
+
+.offer p { max-width: 70ch; margin-left: auto; margin-right: auto; font-size: 18px; color: var(--text-secondary); }
+
+.trial-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 2rem; margin-top: 3rem; padding-top: 2.5rem; border-top: 1px solid var(--border-color); }
+
+.stat-item { text-align: center; }
+
+.stat-label { color: var(--text-secondary); font-size: 14px; margin-bottom: 0.75rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.05em; }
+
+.stat-value { font-size: 28px; font-weight: 700; color: var(--accent-orange); }
+
+/* =============================================================================
+   Bonuses Grid
+   ============================================================================= */
+.bonuses-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(350px, 1fr)); gap: 2rem; margin-bottom: 4rem; }
+
+.bonus-card { background: var(--card-bg); padding: 2.25rem; border-radius: 12px; transition: transform 0.2s, border-color 0.2s; border: 1px solid transparent; }
+
+.bonus-card:hover { transform: translateY(-4px); border-color: var(--accent-orange); }
+
+.bonus-icon { font-size: 36px; margin-bottom: 1rem; color: var(--accent-orange); }
+
+.bonus-name { font-size: 18px; font-weight: 600; margin-bottom: 0.75rem; color: var(--text-primary); }
+
+.bonus-desc { font-size: 15px; line-height: 1.7; color: var(--text-secondary); }
+
+/* =============================================================================
+   Hormozi Note Style
+   ============================================================================= */
+.hormozi-note { font-size: 16px; color: var(--text-secondary); margin-top: 2rem; padding: 1.5rem; background: rgba(255,255,255,0.03); border-left: 4px solid var(--accent-orange); border-radius: 0 8px 8px 0; }
+
+.hormozi-note p { margin-bottom: 1rem; font-size: 16px; line-height: 1.7; }
+
+/* =============================================================================
+   CTA Section
+   ============================================================================= */
+.cta-section { background: linear-gradient(180deg, var(--bg-primary) 0%, #141414 50%); padding: 5rem 0; text-align: center; margin-bottom: 4rem; }
+
+.cta-section h2 { color: var(--accent-orange); font-size: clamp(28px, 5vw, 42px); margin-bottom: 1.5rem; }
+
+.cta-button-large { background: var(--accent-orange); color: var(--text-primary); padding: 16px 50px; border-radius: 8px; font-size: 18px; font-weight: 700; text-decoration: none; transition: transform 0.2s, filter 0.2s; display: inline-block; }
+
+.cta-button-large:hover { transform: translateY(-3px); filter: brightness(1.15); }
+
+/* =============================================================================
+   FAQ Section
+   ============================================================================= */
+details { background: var(--card-bg); padding: 1.5rem; border-radius: 8px; margin-bottom: 1.5rem; border: 1px solid transparent; transition: border-color 0.2s; cursor: pointer; text-align: left; }
+
+details:hover { border-color: var(--border-color); }
+
+summary { font-weight: 600; color: var(--text-primary); padding-bottom: 0.75rem; list-style: none; position: relative; }
+
+summary::after { content: ''; position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 6px; height: 6px; border-right: 2px solid var(--accent-orange); border-bottom: 2px solid var(--accent-orange); transform-origin: bottom right; }
+
+details[open] { background: var(--bg-secondary); border-color: var(--border-color); }
+
+details[open] summary::after { transform: rotate(45deg); border-right: none; border-top: 2px solid var(--accent-orange); }
+
+/* =============================================================================
+   Footer
+   ============================================================================= */
+footer { background: var(--bg-secondary); border-top: 1px solid var(--border-color); padding: 3rem 0; text-align: center; color: var(--text-secondary); font-size: 14px; margin-top: 6rem; }
+
+footer a { color: var(--text-primary); text-decoration: none; margin: 0 0.75rem; transition: color 0.2s; }
+
+footer a:hover { color: var(--accent-orange); }
+
+footer p { margin-top: 1.5rem; }
+
+/* =============================================================================
+   Utility Classes
+   ============================================================================= */
+.text-center { text-align: center; }
+
+/* =============================================================================
+   Responsive Styles
+   ============================================================================= */
+@media (max-width: 768px) {
+    .nav-links { display: none; }
+    h1 { font-size: clamp(24px, 4vw, 32px); }
+    h2 { font-size: 24px; }
+    
+    .hero { padding: 4rem 0 3rem; }
+    
+    .trial-stats { grid-template-columns: 1fr; gap: 1.5rem; }
+    
+    .bonuses-grid { grid-template-columns: 1fr; }
+    
+    .container { width: 94%; padding: 2rem 0; }
+}
+
+@media (max-width: 480px) {
+    body { font-size: 16px; }
+    h1 { font-size: 24px; }
+    h2 { font-size: 20px; }
+    
+    .stat-value { font-size: 22px; }
+}
+
+/* =============================================================================
+   Accessibility
+   ============================================================================= */
+:focus { outline: 2px solid var(--accent-orange); outline-offset: 4px; }
+
+img, video { max-width: 100%; height: auto; display: block; }
+
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); border: 0; }
