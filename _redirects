@@ -1,0 +1,3 @@
+/* Cloudflare Pages Proxy - Knox Demand Landing Page */
+index.html / static/* 301
+/ / index.html
