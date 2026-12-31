@@ -1,0 +1,23 @@
+{
+  "name": "knox-demand",
+  "version": "1.0.0",
+  "description": "Customer acquisition for Knoxville businesses",
+  "main": "index.js",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "dev": "python3 -m http.server 8080"
+  },
+  "keywords": [
+    "knoxville",
+    "tn",
+    "customer-acquisition",
+    "local-seo",
+    "lead-generation"
+  ],
+  "author": "Knox Demand",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Aluminary/knox-demand.git"
+  }
+}
